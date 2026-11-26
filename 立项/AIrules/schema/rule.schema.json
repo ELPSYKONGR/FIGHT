@@ -1,0 +1,130 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flashman.local/schema/rule.schema.json",
+  "title": "FlashMan rule registry entry",
+  "description": "一条规范规则的最小结构。规则正文可由本结构生成 Markdown；只读叙述不进入本结构。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "title",
+    "level",
+    "status",
+    "implementation",
+    "scope",
+    "statement",
+    "inputs",
+    "outputs",
+    "fallback",
+    "checks",
+    "milestone",
+    "version",
+    "updated"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z][A-Z0-9]{0,3}(-[A-Z0-9]{1,8}){0,2}$",
+      "description": "稳定 ID，例如 G01、B10、INT-01、QA-TIME-01。发布后不得复用。"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "level": {
+      "enum": ["MUST", "MUST_NOT", "SHOULD", "SHOULD_NOT", "MAY", "TBD"],
+      "description": "规范强度。只有 MUST/MUST_NOT 必须有检查并进入验收（自动或人工）。"
+    },
+    "status": {
+      "enum": ["draft", "structured", "reviewed", "implementable", "verified", "frozen", "deprecated"],
+      "description": "规则成熟度，不等于代码实现状态。"
+    },
+    "implementation": {
+      "enum": ["current", "partial", "planned", "none"],
+      "description": "代码实现状态；planned 不得在界面显示为可用。"
+    },
+    "scope": {
+      "enum": ["global", "music", "story", "space", "interaction", "cast", "group", "character", "weapon", "impact", "camera", "sound", "render", "text", "director", "implementation"]
+    },
+    "statement": {
+      "type": "string",
+      "minLength": 10,
+      "description": "一条规则只表达一个可判定的约束；不要把理由和示例混进来。"
+    },
+    "rationale": {
+      "type": "string",
+      "description": "为什么需要这条规则；可引用证据，但不承担规范作用。"
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "规则读取的字段/状态，使用术语表中的名字。"
+    },
+    "outputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "规则写出的字段/状态；必须是可观察的。"
+    },
+    "constraints": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "数值边界、单位、不变量；没有就留空数组。"
+    },
+    "fallback": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "约束不可满足时的回退顺序；最后一级必须是报告无解或询问用户。"
+    },
+    "conflicts": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "需要优先裁决的规则 ID；空数组表示无已知冲突。"
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "验收检查 ID；每个 MUST 至少一个。"
+    },
+    "evidence": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "证据 ID，例如 E1:06@8.1-10.75、E3:2026-11-26/sample-A。"
+    },
+    "code": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "逻辑模块标识（如 director.solver），用于指明规则由哪个能力承载。立项阶段不写文件路径；planned 规则可留空数组。"
+    },
+    "tests": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "验收测试点，每项应能独立判定通过或失败（如：给定锚点集合，pose_time(anchor)==anchor）。不写测试文件路径。"
+    },
+    "milestone": {
+      "type": "string",
+      "pattern": "^([A-E]|none)$",
+      "description": "对应立项书 §4 的交付阶段 A–E；与实现排期无关的纯设计条目用 none。"
+    },
+    "owner": {
+      "type": "string",
+      "description": "规则负责人/角色，例如 director、combat、sound。"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^\\d+\\.\\d+\\.\\d+$"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string",
+      "description": "实现缺口、例外、待校准项；不得写成新的规范规则。"
+    }
+  }
+}

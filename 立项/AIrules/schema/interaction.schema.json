@@ -1,0 +1,453 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://flashman.local/schema/interaction.schema.json",
+  "title": "FlashMan interaction template v2 (actor-agnostic)",
+  "description": "一次交互的最小结构。双人只是 actor_count=2 的特例；participants、teams、contacts、focus 允许 1..N 个演员与 0..N 个接触。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "id",
+    "name",
+    "version",
+    "template_type",
+    "actor_count",
+    "status",
+    "level",
+    "weapons",
+    "participants",
+    "teams",
+    "intent",
+    "derives_from",
+    "entry",
+    "timing_s",
+    "contacts",
+    "results",
+    "exit",
+    "focus",
+    "fallback",
+    "checks",
+    "owner",
+    "updated"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2,
+      "description": "模板结构版本；与 rules.yaml 的 schema_version 独立。"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^(INT|GRP)-\\d{2}[a-z]?$"
+    },
+    "name": { "type": "string", "minLength": 2, "maxLength": 60 },
+    "version": { "type": "string", "pattern": "^\\d+\\.\\d+\\.\\d+$" },
+    "template_type": {
+      "enum": ["solo", "pair", "group"],
+      "description": "solo=1人动作；pair=2人交互；group=3人及以上或团队交互。"
+    },
+    "actor_count": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max"],
+      "properties": {
+        "min": { "type": "integer", "minimum": 1 },
+        "max": { "type": "integer", "minimum": 1 }
+      }
+    },
+    "status": {
+      "enum": ["draft", "structured", "reviewed", "verified", "frozen", "deprecated"]
+    },
+    "level": {
+      "enum": ["MUST", "SHOULD", "MAY", "TBD"]
+    },
+    "weapons": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" },
+      "description": "适用武器 ID；混战可列多个。"
+    },
+    "participants": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["role", "actor"],
+        "properties": {
+          "role": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{1,20}$",
+            "description": "本次交互的职能，例如 attacker、defender、support、target。"
+          },
+          "actor": {
+            "type": "string",
+            "description": "ANY 表示任意 actor；具体值表示绑定某个 actor_id。"
+          },
+          "required": {
+            "type": "boolean",
+            "default": true,
+            "description": "该角色是否必须由真实 actor 填充；观察者可为 false。"
+          }
+        }
+      },
+      "description": "角色是本次交互的职能，不绑定角色编号。"
+    },
+    "teams": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "roles"],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]{1,20}$"
+          },
+          "roles": {
+            "type": "array",
+            "minItems": 1,
+            "items": { "type": "string" }
+          },
+          "label": { "type": "string" }
+        }
+      },
+      "description": "所有 participant role 必须恰好属于一个 team；自由混战可每个角色一队。"
+    },
+    "intent": {
+      "type": "string",
+      "minLength": 10,
+      "description": "观众应读出的一句话；用于选模板和评审，不参与求解。"
+    },
+    "derives_from": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "entry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["actors", "distances", "advantage"],
+      "properties": {
+        "actors": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "$ref": "#/$defs/entry_actor_state" },
+          "description": "role -> 入口状态；键必须与 participants.role 一致。"
+        },
+        "distances": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/distance" },
+          "description": "角色两两之间的根位置距离约束；双人一条，三人三条。"
+        },
+        "advantage": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "允许的主动权持有者：neutral 或 team id。"
+        }
+      }
+    },
+    "timing_s": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["window", "contact", "hitstop", "recovery", "cancel_after_s", "min_lead_s", "min_gap_to_next_anchor_s"],
+      "properties": {
+        "window": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number", "minimum": 0 },
+          "description": "整个交互从最早准备到最晚恢复的时长范围。"
+        },
+        "contact": {
+          "type": "number",
+          "description": "有接触时为主接触相对锚点的时刻；零接触时仅为目标锚点参考偏移，不产生接触事实。"
+        },
+        "hitstop": { "$ref": "#/$defs/pair_numbers" },
+        "recovery": { "$ref": "#/$defs/pair_numbers" },
+        "cancel_after_s": { "type": "number", "minimum": 0 },
+        "min_lead_s": { "type": "number", "minimum": 0 },
+        "min_gap_to_next_anchor_s": { "type": "number", "minimum": 0 }
+      }
+    },
+    "contacts": {
+      "type": "array",
+      "minItems": 0,
+      "items": { "$ref": "#/$defs/contact" },
+      "description": "0个表示挥空/蓄力/走位；N个表示多接触。每个接触必须引用 participants 里的角色。"
+    },
+    "results": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["contact", "outcomes"],
+        "properties": {
+          "contact": { "type": "string" },
+          "outcomes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["role", "result", "allowed"],
+              "properties": {
+                "role": { "type": "string" },
+                "result": { "$ref": "#/$defs/result" },
+                "allowed": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": { "$ref": "#/$defs/result" }
+                }
+              }
+            }
+          }
+        }
+      },
+      "description": "按真实接触记录结果；零接触时可为空，事件级 whiff/dodge 由确认事件契约记录。"
+    },
+    "exit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["actors", "distances", "advantage_delta", "pressure_delta"],
+      "properties": {
+        "actors": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": { "$ref": "#/$defs/exit_actor_state" },
+          "description": "role -> 出口状态；键必须与 participants.role 一致。"
+        },
+        "distances": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/distance" }
+        },
+        "advantage_delta": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["to"],
+          "properties": {
+            "to": {
+              "anyOf": [
+                { "type": "string" },
+                { "type": "null" }
+              ],
+              "description": "交互后主动权交给哪个 team；null 表示不转移。"
+            }
+          }
+        },
+        "pressure_delta": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "type": "number",
+            "minimum": -1,
+            "maximum": 1
+          },
+          "description": "role -> 压力增量；键必须与 participants.role 一致。"
+        }
+      }
+    },
+    "focus": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["primary", "secondary"],
+      "properties": {
+        "primary": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "type": "string" },
+          "description": "镜头/叙事首要关注的 role 或 actor_id。"
+        },
+        "secondary": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "次要关注；可为空。"
+        }
+      }
+    },
+    "fallback": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["when"],
+        "properties": {
+          "when": { "type": "string" },
+          "template": { "type": "string" },
+          "action": { "type": "string" },
+          "scope": { "enum": ["global", "role"] },
+          "reason": { "type": "string" }
+        },
+        "oneOf": [
+          { "required": ["when", "template"] },
+          { "required": ["when", "action"] }
+        ]
+      }
+    },
+    "checks": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "evidence": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "calibration": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status", "source", "notes"],
+      "properties": {
+        "status": { "enum": ["initial_from_baseline", "paper", "measured", "tbd"] },
+        "source": { "type": "string", "description": "初值来源：动作资产条目、参考片观察或设计判断；不写源码位置。" },
+        "notes": { "type": "string" }
+      }
+    },
+    "implementation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["code", "tests", "milestone"],
+      "properties": {
+        "code": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "逻辑模块标识，不写文件路径。"
+        },
+        "tests": {
+          "type": "array",
+          "items": { "type": "string" },
+          "description": "验收测试点，每项应能独立判定通过或失败。"
+        },
+        "milestone": { "type": "string", "pattern": "^([A-E]|none)$" }
+      }
+    },
+    "owner": { "type": "string" },
+    "updated": { "type": "string", "format": "date" },
+    "notes": { "type": "string" }
+  },
+  "$defs": {
+    "pair_numbers": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": { "type": "number", "minimum": 0 }
+    },
+    "support": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["foot", "weight"],
+      "properties": {
+        "foot": { "enum": ["L", "R", "both", "air"] },
+        "weight": { "enum": ["front", "back", "both"] }
+      }
+    },
+    "weapon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["grip", "blade_angle_deg", "height"],
+      "properties": {
+        "grip": { "enum": ["one_hand", "two_hand"] },
+        "blade_angle_deg": { "type": "number" },
+        "height": { "enum": ["H", "M", "L"] }
+      }
+    },
+    "entry_actor_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["facing", "velocity_px_s", "stance", "support", "weapon", "pressure"],
+      "properties": {
+        "facing": { "enum": ["toward_opponent", "away_from_opponent", "neutral"] },
+        "velocity_px_s": { "$ref": "#/$defs/pair_numbers" },
+        "stance": { "type": "string" },
+        "support": { "$ref": "#/$defs/support" },
+        "weapon": { "$ref": "#/$defs/weapon" },
+        "pressure": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "number", "minimum": 0, "maximum": 1 }
+        }
+      }
+    },
+    "exit_actor_state": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["facing", "velocity_px_s", "stance", "support", "weapon"],
+      "properties": {
+        "facing": { "enum": ["toward_opponent", "away_from_opponent", "neutral"] },
+        "velocity_px_s": { "$ref": "#/$defs/pair_numbers" },
+        "stance": { "type": "string" },
+        "support": { "$ref": "#/$defs/support" },
+        "weapon": { "$ref": "#/$defs/weapon" }
+      }
+    },
+    "distance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["between", "min_px", "max_px"],
+      "properties": {
+        "between": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": { "type": "string" }
+        },
+        "min_px": { "type": "number", "minimum": 0 },
+        "max_px": { "type": "number", "minimum": 0 }
+      }
+    },
+    "result": {
+      "enum": ["clash", "parry", "hit", "whiff", "dodge", "grind"]
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "between", "at", "type", "point", "tolerance_px", "primary"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^c[0-9]{1,2}$" },
+        "contact_group": {
+          "type": "string",
+          "pattern": "^g[0-9]{1,2}$",
+          "description": "同一接触组共享一个主反馈，避免多接触叠加火花与音效。"
+        },
+        "between": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "uniqueItems": true,
+          "items": { "type": "string" }
+        },
+        "at": { "type": "number" },
+        "type": { "enum": ["blade_blade", "blade_body", "body_body"], "description": "仅真实接触；零接触事件使用空 contacts。" },
+        "point": { "enum": ["shared", "attacker", "defender"] },
+        "tolerance_px": { "type": "number", "minimum": 0 },
+        "primary": { "type": "boolean" },
+        "sweep": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["shape", "height"],
+          "properties": {
+            "shape": { "enum": ["arc", "capsule", "point"] },
+            "radius_px": { "$ref": "#/$defs/pair_numbers" },
+            "arc_deg": { "$ref": "#/$defs/pair_numbers" },
+            "height": { "enum": ["H", "M", "L"] }
+          }
+        },
+        "hit_region": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["defender", "weapon"],
+          "properties": {
+            "defender": { "type": "string" },
+            "weapon": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

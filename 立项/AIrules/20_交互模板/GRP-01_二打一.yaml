@@ -1,0 +1,220 @@
+schema_version: 2
+id: GRP-01
+name: 二打一压制
+version: "0.1.1"
+template_type: group
+actor_count:
+  min: 3
+  max: 3
+status: draft
+level: SHOULD
+weapons: [saber_onehand]
+participants:
+  - role: lead
+    actor: ANY
+  - role: support
+    actor: ANY
+  - role: target
+    actor: ANY
+teams:
+  - id: team_a
+    roles: [lead, support]
+  - id: team_b
+    roles: [target]
+intent: "两名攻击者从两侧夹击；目标先挡主攻，再被副攻击中，主动权仍由攻击方保持。"
+derives_from: [G09, B05, B06, B08, W02, H02, K11, S11]
+entry:
+  actors:
+    lead:
+      facing: toward_opponent
+      velocity_px_s: [0, 60]
+      stance: open_mid
+      support:
+        foot: L
+        weight: front
+      weapon:
+        grip: one_hand
+        blade_angle_deg: 20
+        height: M
+      pressure: [0.0, 0.8]
+    support:
+      facing: toward_opponent
+      velocity_px_s: [0, 80]
+      stance: open_low
+      support:
+        foot: R
+        weight: front
+      weapon:
+        grip: one_hand
+        blade_angle_deg: 15
+        height: M
+      pressure: [0.0, 0.6]
+    target:
+      facing: toward_opponent
+      velocity_px_s: [0, 20]
+      stance: guard_mid
+      support:
+        foot: L
+        weight: front
+      weapon:
+        grip: one_hand
+        blade_angle_deg: 40
+        height: M
+      pressure: [0.0, 0.8]
+  distances:
+    - between: [lead, target]
+      min_px: 180
+      max_px: 260
+    - between: [support, target]
+      min_px: 200
+      max_px: 300
+    - between: [lead, support]
+      min_px: 100
+      max_px: 180
+  advantage: [neutral, team_a, team_b]
+timing_s:
+  window: [0.30, 0.65]
+  contact: 0.0
+  hitstop: [0.033, 0.050]
+  recovery: [0.14, 0.26]
+  cancel_after_s: 0.10
+  min_lead_s: 0.14
+  min_gap_to_next_anchor_s: 0.24
+contacts:
+  - id: c1
+    contact_group: g1
+    between: [lead, target]
+    at: 0.0
+    type: blade_blade
+    point: shared
+    tolerance_px: 12
+    primary: true
+    sweep:
+      shape: arc
+      radius_px: [150, 230]
+      arc_deg: [60, 100]
+      height: M
+    hit_region:
+      defender: torso_mid
+      weapon: blade_mid
+  - id: c2
+    contact_group: g2
+    between: [support, target]
+    at: 0.10
+    type: blade_body
+    point: defender
+    tolerance_px: 16
+    primary: false
+    sweep:
+      shape: arc
+      radius_px: [140, 220]
+      arc_deg: [50, 90]
+      height: M
+    hit_region:
+      defender: torso_low
+      weapon: blade_mid
+results:
+  - contact: c1
+    outcomes:
+      - role: lead
+        result: clash
+        allowed: [clash]
+      - role: target
+        result: clash
+        allowed: [clash]
+  - contact: c2
+    outcomes:
+      - role: support
+        result: hit
+        allowed: [hit]
+      - role: target
+        result: hit
+        allowed: [hit]
+exit:
+  actors:
+    lead:
+      facing: toward_opponent
+      velocity_px_s: [0, 80]
+      stance: low_guard
+      support:
+        foot: L
+        weight: front
+      weapon:
+        grip: one_hand
+        blade_angle_deg: -35
+        height: M
+    support:
+      facing: toward_opponent
+      velocity_px_s: [0, 60]
+      stance: guard_mid
+      support:
+        foot: R
+        weight: front
+      weapon:
+        grip: one_hand
+        blade_angle_deg: 30
+        height: M
+    target:
+      facing: away_from_opponent
+      velocity_px_s: [40, 120]
+      stance: staggered
+      support:
+        foot: both
+        weight: back
+      weapon:
+        grip: one_hand
+        blade_angle_deg: 70
+        height: M
+  distances:
+    - between: [lead, target]
+      min_px: 220
+      max_px: 320
+    - between: [support, target]
+      min_px: 240
+      max_px: 340
+    - between: [lead, support]
+      min_px: 120
+      max_px: 220
+  advantage_delta:
+    to: team_a
+  pressure_delta:
+    lead: 0.0
+    support: 0.0
+    target: 0.16
+focus:
+  primary: [lead, target]
+  secondary: [support]
+fallback:
+  - when: "support 无法在窗口内到达"
+    template: INT-01
+    scope: role
+    reason: "退回双人横斩—格挡，不把三人模板压成两人"
+  - when: "target 无法同时应对两个接触"
+    template: GRP-01b_target_hit
+    scope: role
+    reason: "目标只挡主攻，副攻直接命中"
+  - when: "distances 过近或重叠"
+    template: INT-01b_close
+    scope: global
+    reason: "先拉开或改用短距动作"
+  - when: "available < min_lead_s + min_gap_to_next_anchor_s"
+    template: INT-01c_tap
+    scope: global
+    reason: "时间不足，减少一次普通交手"
+  - when: "no feasible contact"
+    action: report_unsolvable
+    scope: global
+    reason: "报告约束 ID、缺口数值与候选替代"
+checks: [QA-CAST-01, QA-CAM-01, GEO-01, GEO-02, QA-TIME-01, FOOT-01, STATE-01, FX-01]
+evidence: ["E1:03", "E1:08"]
+calibration:
+  status: tbd
+  source: "design draft; no implementation"
+  notes: "三人模板，用于验证 schema 的 N 参与者能力；未实现、未校准。"
+implementation:
+  code: [simulation.transition]
+  tests: []
+  milestone: E
+owner: combat
+updated: "2026-11-25"
+notes: "三人=1个主接触+1个次接触；主接触使用主反馈，次接触降低粒子与音量。group 模板不是把双人模板复制两份，必须显式声明 teams、focus、contact_group 与并发预算。"

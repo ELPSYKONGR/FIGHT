@@ -1,0 +1,521 @@
+schema_version: 1
+rulebook_version: "1.1.2-draft"
+updated: "2026-11-26"
+status: draft
+description: "立项规则注册表 v1.1 草案。收录跨主题核心规则；规则的理由与示例见主题正文，本表只登记可判定字段。"
+normative_keywords: [MUST, MUST_NOT, SHOULD, SHOULD_NOT, MAY, TBD]
+evidence_levels: [E0, E1, E2, E3, E4]
+milestones: [A, B, C, D, E]
+
+checks:
+  - id: QA-TIME-01
+    title: 事件时间与人工锚点误差
+    method: manual
+    pass: "分别记录 t_event_s 与人工 t_anchor_s；候选限值为 2/60 秒，独立于输出 FPS；自动锚点误差另记，限值待 E3 标定"
+    evidence: E3
+  - id: QA-TIME-02
+    title: 停顿不移动锚点
+    method: auto
+    pass: "pose_time(anchor)=anchor；停顿区间外恢复时间不被截断；停顿不超过模板上限"
+    evidence: E3
+  - id: QA-CONFLICT-01
+    title: 冲突报告完整性
+    method: manual
+    pass: "无解时报告约束 ID、缺口数值、至少一个注明前置条件和锁定变化的替代提案；可执行候选可为空，不得静默降级"
+    evidence: E2
+  - id: QA-MUSIC-01
+    title: 音乐证据分层
+    method: manual
+    pass: "无可靠拍号或乐句证据时不得输出主歌副歌标签；旋律不可用时退化为节奏驱动"
+    evidence: E2
+  - id: GEO-01
+    title: 接触点可达
+    method: auto
+    pass: "接触点同时位于双方有效距离与扫掠范围内；误差不超过 tolerance_px"
+    evidence: E3
+  - id: GEO-02
+    title: 无穿身与非法扫掠
+    method: auto
+    pass: "武器或肢体不穿过躯干；扫掠方向与握持一致；接触点不在非攻击区"
+    evidence: E3
+  - id: FOOT-01
+    title: 支撑脚稳定
+    method: manual
+    pass: "接触窗口内支撑脚世界坐标不无声明切换；脚滑超过阈值时必须标注为主动滑步"
+    evidence: E3
+  - id: FX-01
+    title: 反馈与接触事实一致
+    method: auto
+    pass: "无接触不生成碰撞火花或碰撞声；一次接触只有一个主瞬态；闪避只留空气轨迹"
+    evidence: E3
+  - id: STATE-01
+    title: 导演状态增量
+    method: auto
+    pass: "优势与压力增量与模板一致；压力钳制在0到1；破防不自动触发"
+    evidence: E3
+  - id: QA-STORY-01
+    title: 结局与故事计划一致
+    method: auto
+    pass: "事件结果与 story.winner 和 story.turning_point 一致；不得固定主角获胜"
+    evidence: E2
+  - id: QA-REPRO-01
+    title: 确定性复现
+    method: auto
+    pass: "相同输入哈希、种子与引擎版本产生相同事件哈希；缓存失效键包含引擎版本"
+    evidence: E3
+  - id: QA-SCHEMA-01
+    title: 注册表结构
+    method: auto
+    pass: "唯一 ID、必填字段、检查引用与模板引用均通过校验"
+    evidence: E2
+  - id: QA-CAST-01
+    title: 参与者与角色完整
+    method: auto
+    pass: "每个 participant 的 role 唯一且被 team 覆盖；contacts/results 只引用已知 role；双人模板仅作为 actor_count=2 的特例通过"
+    evidence: E2
+  - id: QA-CAM-01
+    title: 多参与者构图与焦点
+    method: auto+manual
+    pass: "focus.primary 的演员与必要武器/接触点在画面内；secondary 出画需保留方向或地面参照；无无因换边"
+    evidence: E3
+  - id: QA-AUDIO-01
+    title: 音源分离与声道
+    method: auto
+    pass: "分析副本与成片音源分离；成片48kHz并保留源声道；混音有效瞬态 t_mix_s 与接触 t_event_s 误差候选限值为0.020秒；编码漂移另按 QA-AV-01 检查"
+    evidence: E3
+
+  - id: QA-MUSIC-02
+    title: 音乐输入与人工覆盖
+    method: manual
+    pass: "人工锚点可独立形成输入；未知层级留空；重分析保留作者覆盖与锁定；音源和片段时间可追溯"
+    evidence: E2
+  - id: QA-ROLLBACK-01
+    title: 候选回退与事件隔离
+    method: manual
+    pass: "拒绝候选后状态、随机状态与事件输出回到同一起点；重复试算保持事件一致；纯表现修改复用审定动作"
+    evidence: E2
+
+  - id: QA-CONTACT-01
+    title: 接触身份、结果与持续区间
+    method: manual
+    pass: "N01–N04 反例按 B13 拒绝；参与者解析后不同；零接触无碰撞反馈；持续接触 begin/maintain/end 不重复触发主瞬态或压力"
+    evidence: E2
+  - id: QA-AV-01
+    title: 编码后音画残差与漂移
+    method: auto+manual
+    pass: "解码后比较音画标记间隔与编码前基准，分别记录首/中/尾残差及首尾残差差值；采用样片预设的秒数限值，限值待 E3 标定"
+    evidence: E3
+
+rules:
+  - id: G01
+    title: 音乐是唯一主时钟
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: global
+    statement: "所有事件时间以所选音乐片段为唯一主时钟；停顿、镜头、粒子和字幕不得改变锚点时间。"
+    rationale: "音乐驱动视频的因果来自音画同拍；如果停顿或镜头能移动锚点，后续事件会整体漂移。"
+    inputs: [music_segment, anchors, events]
+    outputs: [event_time, pose_time_map]
+    constraints:
+      - "event_time 相对片段起点，单位秒"
+      - "pose_time(anchor)=anchor"
+    fallback:
+      - "缩短停顿"
+      - "换短招"
+      - "删除非关键事件"
+      - "report_unsolvable"
+    conflicts: [H04, K07]
+    checks: [QA-TIME-01, QA-TIME-02]
+    evidence: ["E1:06@8.1-10.75"]
+    code: [director.sequencing, presentation.clock]
+    tests: ["给定锚点集合，pose_time(anchor)==anchor", "停顿区间内锚点时间不变"]
+    milestone: B
+    owner: director
+    version: "1.0.3"
+    updated: "2026-11-26"
+    notes: "待实现：pose_time 映射尚未落到字段级。首个实现必须先给出锚点→姿态时间的单调映射，再排动作。"
+
+  - id: G04
+    title: 冲突裁决顺序
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: global
+    statement: "硬约束按以下顺序裁决：数据合法、时空可行（距离/可达/无瞬移）、用户锁定（仅可行时）、故事结局、音乐锚点、模板可达、表现偏好；硬约束冲突时报告无解，不静默牺牲。"
+    rationale: "没有统一裁决顺序时，不同模块会各自牺牲不同的约束，导致同一份规则排出不同结果。"
+    inputs: [constraints, user_locks, story_plan, anchors, candidates]
+    outputs: [solved_plan, unsolvable_report]
+    constraints:
+      - "每条硬约束有稳定 ID"
+      - "unsolvable_report 必须包含约束 ID、缺口类型及值、可执行候选和至少一个替代提案；未知缺口值附原因"
+    fallback:
+      - "report_unsolvable"
+      - "relax_soft_preferences"
+    conflicts: [B10, D01, M11]
+    checks: [QA-CONFLICT-01]
+    evidence: ["E2:TBD"]
+    code: [director.solver]
+    tests: ["三类无解输入均产出 unsolvable_report", "报告含约束 ID、缺口数值与至少一个候选"]
+    milestone: B
+    owner: director
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "待实现：冲突矩阵尚未合并；D01 的故事模板与 M11 的回退栈需要落到同一张裁决表。"
+
+  - id: G09
+    title: 演员集合与交互角色分离
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: global
+    statement: "规则不假定参与者数量；每个交互显式声明 participants、teams、focus 与 actor_count。双人是 actor_count=2 的特例，不得把角色编号、屏幕左右或固定两人数组写进通用规则。"
+    rationale: "未来可能出现3人混战、2v1、团队战或单人动作；如果契约先写死两人，后续每个模块都要重写。"
+    inputs: [cast, participants, teams]
+    outputs: [interaction_plan, actor_role_map]
+    constraints:
+      - "role 在一次交互内唯一"
+      - "所有 role 必须被 team 覆盖一次"
+      - "actor_count 与实际 participants 数量一致，或落在 min/max 内"
+    fallback:
+      - "报告超出双人首切片范围"
+      - "提出改为双人的待作者确认方案"
+      - "report_unsolvable"
+    conflicts: []
+    checks: [QA-CAST-01]
+    evidence: ["E2:TBD"]
+    code: [simulation.cast, director.casting]
+    tests: ["双人模板作为 actor_count=2 特例通过", "role 唯一且被 team 覆盖一次"]
+    milestone: B
+    owner: combat
+    version: "1.0.3"
+    updated: "2026-11-26"
+    notes: "已补总则主题的 G09 正文与反例，当前 structured，待主持人审定。新工程 planned；首切片支持 actor_count=2，超出范围须报告并等待作者选择。通用契约保留 N 参与者语义，GRP-01 仅为结构样张。"
+
+  - id: M01
+    title: 音乐证据分层
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: music
+    statement: "起音、拍点、强拍、小节、乐句分别记录；没有可靠证据时不得输出主歌或副歌标签，改用时间段与能量变化。"
+    rationale: "把四个起音当成一小节是最常见的伪结构；错误结构会直接污染故事阶段划分。"
+    inputs: [audio_analysis]
+    outputs: [music_evidence]
+    constraints:
+      - "每个证据带 confidence 与 source"
+      - "无证据的层级留空，不推断"
+    fallback:
+      - "降级为节奏驱动"
+      - "使用人工锚点"
+      - "禁用旋律选招"
+    conflicts: []
+    checks: [QA-MUSIC-01]
+    evidence: ["E1:09@9.75-13.24"]
+    code: [music.analysis]
+    tests: ["无拍号证据时不输出主歌/副歌标签", "无旋律时退化为节奏驱动"]
+    milestone: B
+    owner: music
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "待实现：证据层级与 confidence 必须随结果一起输出；缺证据的层级留空，不得用默认值补齐。"
+
+  - id: B05
+    title: 交互入口与出口状态
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: interaction
+    statement: "每个交互模板必须声明每个参与者的入口与出口的距离、朝向、速度、姿态、支撑脚、武器、主动权与压力；衔接按这些边界比较，不只用时间对齐。"
+    rationale: "只对齐接触时刻会在中间产生瞬移、滑步或姿态突变；入口出口是过渡求解的最小状态。"
+    inputs: [interaction_template, previous_exit]
+    outputs: [entry_match, transition_plan]
+    constraints:
+      - "距离用区间，不用单点"
+      - "支撑脚用世界坐标"
+      - "姿态差异超过阈值时使用过渡资产"
+    fallback:
+      - "插入过渡资产"
+      - "换招"
+      - "留白"
+      - "report_unsolvable"
+    conflicts: [B09, B11]
+    checks: [GEO-01, STATE-01, QA-CONTACT-01]
+    evidence: ["E1:06@8.1-10.75"]
+    code: [simulation.transition]
+    tests: ["入口与出口的距离/朝向/速度/支撑可比较", "姿态差超阈值时插入过渡资产"]
+    milestone: B
+    owner: combat
+    version: "1.0.3"
+    updated: "2026-11-26"
+    notes: "待实现：过渡求解必须先读入口出口边界，再决定直连、混合或换招；不得只对齐接触时刻。"
+
+  - id: B10
+    title: 胜负在编排前确定
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: story
+    statement: "短片结局（actor 或 team 的集合、draw 或 open）与转折点必须在编排前写入 StoryPlan；终结招必须与前段压力或破绽对应，不得由最后一帧临时决定。"
+    rationale: "先排动作再决定胜负只能得到固定主角获胜；故事状态必须作为编排输入。"
+    inputs: [user_lock, story_template, anchors]
+    outputs: [story.winner_set, story.turning_point, story.climax]
+    constraints:
+      - "winner_set 为 actor 或 team 的集合、draw 或 open"
+      - "turning_point 必须是事件时间"
+      - "climax 默认一个主峰，可包含多个接触"
+    fallback:
+      - "换故事模板"
+      - "调整锚点"
+      - "报告用户锁定冲突"
+    conflicts: [G04, D01]
+    checks: [QA-STORY-01]
+    evidence: ["E1:09@11.70-13.24"]
+    code: [director.story]
+    tests: ["结局在编排前写入 StoryPlan", "不得固定第一个 actor 获胜"]
+    milestone: B
+    owner: director
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "待实现：StoryPlan 尚未建模。结局与转折点必须是编排输入，不能由最后一帧补。"
+
+  - id: H04
+    title: 停顿只改局部姿态采样
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: impact
+    statement: "命中停顿保持接触姿态并压缩恢复，不移动音乐锚点；窗口不足时先缩短停顿或换招，不用跳帧补时间。"
+    rationale: "停顿是打击感的主要来源，但它一旦移动锚点，后面所有动作都会错拍。"
+    inputs: [impact_level, next_anchor, recovery_budget]
+    outputs: [pose_time_map, hitstop_range]
+    constraints:
+      - "hitstop 单位为秒"
+      - "L1到L4区间连续"
+      - "pose_time(anchor)=anchor"
+    fallback:
+      - "缩短停顿"
+      - "换短恢复动作"
+      - "删除非关键事件"
+      - "report_unsolvable"
+    conflicts: [G01, K07]
+    checks: [QA-TIME-02]
+    evidence: ["E1:09@10.00-10.40"]
+    code: [simulation.impact, presentation.sampling]
+    tests: ["hitstop 区间内锚点时间不变", "窗口不足时缩短停顿而非跳帧"]
+    milestone: B
+    owner: impact
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "待实现：hitstop 需按 L1–L4 分级。已知初值约 60ms，证据等级 E1，不得写进默认预设。"
+
+  - id: D03
+    title: 确定性复现
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: director
+    statement: "相同输入哈希、资源内容、模板版本与算法版本必须产生相同事件与关键帧；不要求不同编码环境的 MP4 字节一致。"
+    rationale: "不能复现就无法比较样片、定位回归，也无法安全地做局部重编排。"
+    inputs: [input_hash, engine_version, seed, asset_versions]
+    outputs: [manifest, event_hash]
+    constraints:
+      - "缓存键包含引擎与编排版本"
+      - "事件哈希基于稳定字段"
+    fallback:
+      - "重建缓存"
+      - "报告版本不匹配"
+    conflicts: []
+    checks: [QA-REPRO-01]
+    evidence: ["E3:TBD"]
+    code: [simulation.determinism, application.manifest]
+    tests: ["同输入两次运行事件哈希一致", "改一条规则后相关缓存失效"]
+    milestone: B
+    owner: engineering
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "待实现：引擎版本必须是可计算的标识（源码哈希或强制递增），不能是手填常量。"
+
+  - id: D07
+    title: 规则元数据
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: director
+    statement: "每条规范规则必须有 ID、level、status、implementation、输入输出、回退、检查、证据、版本与负责人；缺字段的规则不得进入冻结集。"
+    rationale: "没有元数据的规则无法被验收、引用、废弃或安全修改。"
+    inputs: [rule_registry]
+    outputs: [valid_rule, validation_report]
+    constraints:
+      - "ID 唯一"
+      - "MUST 至少一个 check"
+      - "planned 不得显示为可用"
+    fallback:
+      - "标 TBD"
+      - "退回 structured"
+    conflicts: []
+    checks: [QA-SCHEMA-01]
+    evidence: ["E2:TBD"]
+    code: [registry.validate]
+    tests: ["缺字段的规则被校验拒绝", "MUST 无 check 被校验拒绝"]
+    milestone: A
+    owner: engineering
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "本目录的 validate_rules.py 即该规则的实现样张，同时是新规则进入注册表的门槛。"
+
+  - id: S01
+    title: 分析音源与成片音源分离
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: sound
+    statement: "音乐分析可以使用低采样率单声道副本；成片必须使用独立的48kHz、保留源声道的音源，不能把分析 WAV 当交付音轨。"
+    rationale: "历史工程曾使用低采样率单声道分析副本出片；新工程设计分别管理分析音源与成片音源。"
+    inputs: [source_audio, segment]
+    outputs: [analysis_wav, master_audio]
+    constraints:
+      - "analysis 允许22050Hz单声道"
+      - "master 为48kHz并保留源声道"
+      - "混音有效瞬态与接触误差候选限值为20ms，编码残差单独检查；限值待标定"
+    fallback:
+      - "重新解码"
+      - "报告源文件不可用"
+    conflicts: []
+    checks: [QA-AUDIO-01, QA-AV-01]
+    evidence: ["E3:TBD"]
+    code: [presentation.audio, application.media]
+    tests: ["分析音源与成片音源分离", "成片 48kHz 并保留源声道"]
+    milestone: C
+    owner: sound
+    version: "1.0.3"
+    updated: "2026-11-26"
+    notes: "待实现：分析副本与成片音源必须是两份；把分析副本直接封装进成片视为未完成。"
+
+  - id: K11
+    title: 多参与者构图以焦点集合为准
+    level: MUST
+    status: draft
+    implementation: planned
+    scope: camera
+    statement: "三人及以上场景以 focus.primary 的并集为构图主体，包含必要武器与接触点；focus.secondary 可以出画，但必须保留方向或地面参照。不得用固定两人包围盒裁掉第三个参与者。"
+    rationale: "双人镜头语法默认画面里只有两个人；直接套到三人混战会切掉第三人的动作或接触。"
+    inputs: [focus, actor_bounds, contacts]
+    outputs: [camera_framing]
+    constraints:
+      - "primary focus 的演员与必要武器在画面内"
+      - "contact_point 与承重脚不被裁切"
+      - "secondary 出画必须保留可追踪参照"
+    fallback:
+      - "拉远到全景"
+      - "换建立镜头"
+      - "降低次要参与者细节"
+      - "report_unsolvable"
+    conflicts: [K01, K03]
+    checks: [QA-CAM-01]
+    evidence: ["E1:08", "E1:03"]
+    code: [presentation.camera]
+    tests: ["primary focus 的演员与必要武器在画面内", "secondary 出画保留方向或地面参照"]
+    milestone: E
+    owner: camera
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "无独立正文出处，降为 draft 待补正文后升为 structured 或撤回。三人及以上构图于 E 阶段审定；双人竖屏构图按主题正文和 QA-CAM-01 设计，当前均未实现。"
+
+  - id: S11
+    title: 多接触声音预算
+    level: MUST
+    status: draft
+    implementation: planned
+    scope: sound
+    statement: "同一接触组只产生一个主瞬态；并发接触按 primary 与 secondary 分配音量和声像，不得每个接触都播放全量碰撞声。"
+    rationale: "多人同时接触时，逐接触全量播放会瞬间堆满总线，反而听不出主结果。"
+    inputs: [contacts, contact_group, focus]
+    outputs: [sound_events, mix_budget]
+    constraints:
+      - "每个 contact_group 一个主瞬态"
+      - "并发突出瞬态不超过4个"
+      - "手机单声道下仍能分辨主结果"
+    fallback:
+      - "降级为单主瞬态"
+      - "删除次要尾音"
+      - "静默次要接触"
+    conflicts: [S04, FX-01]
+    checks: [FX-01, QA-AUDIO-01]
+    evidence: ["E1:09", "E1:06"]
+    code: [presentation.audio.mix]
+    tests: ["每个 contact_group 只有一个主瞬态", "并发突出瞬态不超过 4 个"]
+    milestone: C
+    owner: sound
+    version: "1.0.2"
+    updated: "2026-11-25"
+    notes: "无独立正文出处，降为 draft 待补正文后升为 structured 或撤回。待实现：音效总线与预算尚未建立；本规则先约束预算，混音实现后置。"
+
+  - id: M12
+    title: 音乐输入契约与人工覆盖
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: music
+    statement: "导演通过版本化音乐契约读取音乐证据，人工锚点及覆盖独立保存并优先于自动候选；无证据层级保留未知。"
+    inputs: [source_audio, segment, manual_anchors, analysis_candidates]
+    outputs: [music_manifest, effective_anchors]
+    constraints: ["片段相对秒数与原曲偏移分别保存", "人工选择来源与分析置信度分别记录", "首切片可仅使用人工确认锚点"]
+    fallback: ["保留人工锚点", "禁用缺乏证据的音乐层级", "报告契约或音源冲突"]
+    conflicts: []
+    checks: [QA-MUSIC-01, QA-MUSIC-02]
+    evidence: ["E0:2026-11-25/music-contract"]
+    code: [music.contract, director.music_input]
+    tests: ["仅人工锚点能完成纸面输入", "重分析不覆盖作者锁定"]
+    milestone: B
+    owner: music
+    version: "0.1.0"
+    updated: "2026-11-25"
+    notes: "当前为契约草案；字段语义见 10_决策流水线.md，待主持人审定。"
+
+  - id: D08
+    title: 导演试算与候选回退
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: director
+    statement: "导演可前瞻锚点并反复试算；回退同时恢复状态与事件输出，拒绝候选的事件不得进入审定修订。"
+    inputs: [candidate_commands, start_snapshot, user_locks, rule_versions]
+    outputs: [candidate_revision, confirmed_events, unsolvable_report]
+    constraints: ["各参与者命令从同一步输入快照评估，结果统一提交", "实体状态、随机状态、事件输出与版本共同构成回退边界", "纯表现修改按审定修订复用事件和姿态轨"]
+    fallback: ["从候选起点重试", "提出带锁定变化的替代方案", "保留旧审定修订并报告无解"]
+    conflicts: [G04]
+    checks: [QA-ROLLBACK-01, QA-REPRO-01, QA-CONFLICT-01]
+    evidence: ["E0:2026-11-25/director-rollback"]
+    code: [director.solver, simulation.snapshot, application.revision]
+    tests: ["拒绝候选不残留状态或事件", "同输入同种子重试事件一致"]
+    milestone: B
+    owner: director
+    version: "0.1.0"
+    updated: "2026-11-25"
+    notes: "状态与职责见 10_决策流水线.md 和 11_状态机.md；当前处于 A 阶段，仅设计，未实现。"
+
+  - id: B13
+    title: 双人接触事实与结果一致
+    level: MUST
+    status: structured
+    implementation: planned
+    scope: interaction
+    statement: "双人交互接触绑定不同出场者且具有真实接触类型；逐接触结果和持续区间必须与已确认事实一致。"
+    inputs: [participants, actor_role_map, contacts, results, contact_state]
+    outputs: [valid_contact_facts, contact_groups, constraint_report]
+    constraints:
+      - "不同 role 解析为不同 actor_id；contacts 不使用 none 类型"
+      - "whiff/dodge 在零接触事件层记录，不补造碰撞"
+      - "持续接触为正长度半开区间，begin/maintain/end 同一事实不重复提交"
+    fallback: ["拒绝候选并报告错误接触", "保留合法落空", "保留旧审定修订并报告无解"]
+    conflicts: []
+    checks: [QA-CONTACT-01, GEO-01, FX-01]
+    evidence: ["E0:2026-11-26/contact-contract"]
+    code: [simulation.contact, simulation.events]
+    tests: ["同一出场者自接触被拒绝", "none 类型接触与 clash 不可发布", "持续接触不逐帧累加反馈"]
+    milestone: B
+    owner: combat
+    version: "0.1.0"
+    updated: "2026-11-26"
+    notes: "设计预期见 12_首轮纸面用例.md；现有校验器尚未覆盖 N01–N04 的全部语义。"
