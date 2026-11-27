@@ -36,6 +36,7 @@ world.setPosition(a, moved);
 Check(before[0].Position == point && StageSnapshotSystem.capture(world)[0].Position == moved, "captured data stays frozen");
 Rejects<NotSupportedException>(() => ((IList<(EntityID, StagePositionComponent)>)before).Clear(), "view cannot mutate captured rows");
 NeonDuelChecks.run();
+MotionReviewChecks.run();
 Console.WriteLine("CORE_SMOKE_OK");
 
 // Fail immediately and name the contract that regressed.

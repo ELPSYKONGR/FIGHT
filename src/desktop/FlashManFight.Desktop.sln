@@ -7,6 +7,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashManFight.Desktop", "Fl
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashManFight.Core", "..\core\FlashManFight.Core.csproj", "{C05D8FEF-0590-4ECE-9346-2196D0799F00}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FlashManFight.Data", "..\data\FlashManFight.Data.csproj", "{FB4DDE4B-67F3-4F27-BCC8-60891DCF3A5C}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -16,6 +18,8 @@ Global
 		{5473F8FE-B3B5-4131-9107-70F36C8BDFC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{C05D8FEF-0590-4ECE-9346-2196D0799F00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{C05D8FEF-0590-4ECE-9346-2196D0799F00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB4DDE4B-67F3-4F27-BCC8-60891DCF3A5C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB4DDE4B-67F3-4F27-BCC8-60891DCF3A5C}.Debug|Any CPU.Build.0 = Debug|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

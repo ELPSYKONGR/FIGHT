@@ -1,5 +1,5 @@
 ﻿# Entry point for the project's portable toolchain, launched via fight.cmd.
-param([ValidateSet('setup', 'doctor', 'build', 'test', 'run', 'editor', 'media', 'duel', 'duel-film')][string]$command = 'test')
+param([ValidateSet('setup', 'doctor', 'build', 'test', 'run', 'editor', 'media', 'duel', 'duel-film', 'workbench')][string]$command = 'test', [string]$reviewDirectory)
 $ErrorActionPreference = 'Stop'
 if ($command -eq 'setup')
 {
@@ -11,6 +11,7 @@ $dotnet = GetToolPath 'dotnet'
 $godot = GetToolPath 'godot'
 $desktop = Join-Path $repoRoot 'src/desktop'
 $duelScene = 'res://samples/neon-duel/NeonDuel.tscn'
+$reviewScene = 'res://workbench/MotionWorkbench.tscn'
 if (!(Test-Path -LiteralPath $dotnet))
 {
     throw 'Portable SDK not found. Run scripts\fight.cmd setup first.'
@@ -77,6 +78,18 @@ try
                 throw 'The duel scene or its music stem did not load cleanly.'
             }
             Write-Host 'DUEL_PREVIEW_OK'
+            $smokeDir = Join-Path $scratch ('workbench-tests\' + [guid]::NewGuid().ToString('N'))
+            [void][IO.Directory]::CreateDirectory($smokeDir)
+            foreach ($check in @('WRITE', 'REOPEN'))
+            {
+                $log = Join-Path $smokeDir "$check.log"
+                $output = @(InvokeTool $godot @('--headless', '--path', $desktop, '--log-file', $log, '--quit-after', '600', '--script', "$repoRoot/tests/desktop/workbench-flow.gd", '--', '--review-dir', $smokeDir))
+                if ("WORKBENCH_${check}_OK" -notin $output -or "MOTION_WORKBENCH_READY neon-duel-r1 clips=6 dir=$smokeDir" -notin $output -or (Select-String -LiteralPath $log -Pattern '(?i)ERROR:|EXCEPTION:'))
+                {
+                    throw "Motion workbench $check failed: $log"
+                }
+            }
+            Write-Host 'MOTION_WORKBENCH_OK'
         }
         'run'
         {
@@ -97,6 +110,16 @@ try
         'duel-film'
         {
             & (Join-Path $PSScriptRoot 'duel-film.ps1')
+        }
+        'workbench'
+        {
+            if (!$reviewDirectory)
+            {
+                $reviewDirectory = Join-Path $repoRoot 'docs\motion-reviews'
+            }
+            $reviewDirectory = [IO.Path]::GetFullPath($reviewDirectory)
+            AssertProjectPath $reviewDirectory
+            InvokeTool $godot @('--path', $desktop, '--resolution', '1280x720', $reviewScene, '--', '--review-dir', $reviewDirectory)
         }
     }
 }

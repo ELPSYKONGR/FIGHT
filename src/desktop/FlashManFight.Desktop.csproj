@@ -6,5 +6,6 @@
   </PropertyGroup>
   <ItemGroup>
     <ProjectReference Include="../core/FlashManFight.Core.csproj" />
+    <ProjectReference Include="../data/FlashManFight.Data.csproj" />
   </ItemGroup>
 </Project>
