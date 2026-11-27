@@ -4,11 +4,16 @@
 
 | 时间（本地） | 类型 | 摘要 | 涉及模块 | 提交 |
 |---|---|---|---|---|
+| 11-27 11:52 | fix | PowerShell 模块缓存写入工程盘缓存目录 | `scripts/fight.cmd` | `5210c98` |
 | 11-27 11:44 | feat | 六段单人动作可逐帧评审并保存意见 | `src/core`、`src/data`、`src/desktop`、`tests`、`scripts` | `e2d679c` |
 | 11-27 10:59 | feat | 还原旧片三拍，支持逐帧预览、导出及声画校验 | `src/core/Samples`、`src/desktop/samples`、`scripts`、`tests` | `9fbc18c` |
 | 11-27 09:35 | feat | 接通 ECS 快照、桌面预览及录样 | `src/core`、`src/desktop`、`tests/core`、`scripts` | `5b5c29f` |
 | 11-27 09:34 | build | 固定便携工具与缓存到工程盘 | `config`、`scripts`、构建配置 | `1957f27` |
-| 11-26 23:03 | docs | 建立 V0.1 立项基线 | `立项`、仓库入口 | `f9bec17` |
+
+## 2026-11-27 启动器模块缓存路径
+
+- **提交**：`5210c98`。[统一入口](scripts/fight.cmd) 的 `PSModuleAnalysisCachePath` 缺少路径分隔符，导致模块分析缓存写到脚本旁。已改为在启动子进程之前指定 `.runtime/cache/ModuleAnalysisCache`。
+- **验证**：通过 `doctor` 核对四个工具在工程盘；独立进程运行 `test` 后确认该缓存文件已生成。工作台写入与重开测试通过，未使用正式意见目录。
 
 ## 2026-11-27 单角色动作评审工作台
 
