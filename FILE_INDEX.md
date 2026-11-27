@@ -2,7 +2,7 @@
 
 立项基线 V0.1。仓库入口见 [README](README.md)，版本标识见 [VERSION](VERSION)。
 
-更新日期：2026-11-27。阶段 A：已有 ECS 探针和可预览、可导出的双人手工编排样片；没有实现战斗规则。产品技术栈仍待主持人审定。
+更新日期：2026-11-27。阶段 A：已有 ECS 探针、可导出的双人手工编排样片和单角色动作评审工作台；没有实现战斗规则。类与函数调用关系见[当前架构图](docs/当前架构-类与函数.md)。
 
 ## 工程入口
 
@@ -16,7 +16,11 @@
 | [双人场景](src/desktop/samples/neon-duel/NeonDuel.tscn) · [播放与采集](src/desktop/samples/neon-duel/NeonDuelScene.cs) · [舞台](src/desktop/samples/neon-duel/NeonDuelStage.cs) · [灯光](src/desktop/samples/neon-duel/StageLight.gdshader) | 音频时钟预览或按帧号录制；绘制骨架、剑轨及对应接触特效 |
 | [DuelSound](src/desktop/samples/neon-duel/DuelSound.cs) · [旋律片段](src/desktop/samples/neon-duel/melody.wav) | 由单声道 PCM 计算频谱；预览与导出共用旋律、砸地声、格挡声和挥空气声的混音 |
 | [双人导出](scripts/duel-film.ps1) · [媒体校验](tests/media/check-duel.py) | 完整解码、核对帧时间戳，比较编码前后的两处接触标记；合格后才将临时 MP4 命名为成片 |
-| [核心项目](src/core/FlashManFight.Core.csproj) · [桌面项目](src/desktop/FlashManFight.Desktop.csproj) · [解决方案](src/desktop/FlashManFight.Desktop.sln) | 桌面宿主引用纯 C# 核心；核心不引用 Godot |
+| [工作台启动](workbench.cmd) · [工作台场景](src/desktop/workbench/MotionWorkbench.tscn) · [正式评审指南](docs/motion-reviews/README.md) | 双击进入正式评审；六段动作范围、观察重点、意见位置和备份方式 |
+| [MotionWorkbench](src/desktop/workbench/MotionWorkbench.cs) · [控件布局](src/desktop/workbench/MotionWorkbench.Layout.cs) · [WorkbenchStyle](src/desktop/workbench/WorkbenchStyle.cs) · [图标与许可](src/desktop/workbench/icons/) | 同一控制器负责动作选择、播放及逐帧意见；布局与样式不写存储 |
+| [MotionReviewClip](src/core/Samples/MotionReviewClip.cs) · [MotionReviewStage](src/desktop/workbench/MotionReviewStage.cs) · [DuelActorDrawing](src/desktop/samples/neon-duel/DuelActorDrawing.cs) | 按源帧取单人姿态，画握点、脚位和可选剑尖轨迹；与双人舞台共用角色画法 |
+| [MotionReviewFile](src/data/MotionReviewFile.cs) · [评审数据测试](tests/core/MotionReview.test.cs) · [窗口回归](tests/desktop/workbench-flow.gd) | `save` 按动作和修订保存；数据测试覆盖备份与冲突，窗口测试在独立目录写入和重开 |
+| [核心项目](src/core/FlashManFight.Core.csproj) · [数据项目](src/data/FlashManFight.Data.csproj) · [桌面项目](src/desktop/FlashManFight.Desktop.csproj) · [解决方案](src/desktop/FlashManFight.Desktop.sln) | 桌面宿主引用核心与数据层，数据层引用核心；核心与数据层均不引用 Godot |
 | [核心契约测试](tests/core/ECSWorld.test.cs) · [测试项目](tests/core/FlashManFight.Core.Smoke.csproj) | 脱离引擎验证身份、排序、写入错误和快照隔离 |
 | [命令入口](scripts/fight.cmd) · [命令分派](scripts/dev.ps1) · [媒体探针](scripts/media-probe.ps1) | 构建、测试、运行和录制；录制后完整解码并检查首帧三处标记 |
 | [环境隔离](scripts/environment.ps1) · [安装脚本](scripts/setup.ps1) · [工具锁](config/toolchain-lock.json) | `AssertProjectPath` 拒绝系统盘和越界路径；下载后先校验摘要再解包 |
@@ -26,23 +30,30 @@
 
 ```mermaid
 flowchart TD
-    Desktop[src/desktop · 桌面宿主] -->|编译引用| Core[src/core · ECS 核心]
+    Desktop[src/desktop · 桌面宿主] -->|编译引用| Core[src/core · ECS 与样片姿态]
+    Desktop -->|读写评审| Data[src/data · 意见存储]
+    Data -->|动作定义与来源修订| Core
     Tests[tests/core · 契约测试] -->|编译引用| Core
-    Scripts[scripts · 本地命令] -->|读取版本与摘要| Config[config · 工具锁]
+    Tests -->|编译引用| Data
+    Scripts[scripts · 本地命令] -->|隔离目录、写入后重开| Flow[tests/desktop · 窗口回归]
+    Flow -->|加载场景、发控件信号| Desktop
+    Scripts -->|读取版本与摘要| Config[config · 工具锁]
     Scripts -->|构建、启动与录制| Desktop
     Scripts -->|运行| Tests
     Scripts -->|比对成片与原始帧、混音| Media[tests/media · 双人样片验片]
     Scripts -->|调用校验器| Rules[立项 · 文档及规则包]
-    Core -. 舞台快照或只读双人姿态 .-> Desktop
+    Core -. 舞台快照或只读角色姿态 .-> Desktop
 ```
 
 实线从使用方指向依赖方，标注区分编译引用和命令调用。虚线仅表示数据去向：核心返回快照，由宿主传给视图，不存在核心对宿主的反向引用。
 
 | 模块 | 职责与对外入口 | 依赖 | 改动后检查 |
 |---|---|---|---|
-| `src/core` | ECS 世界只由 `ECSWorld` 写入；样片姿态轨独立且只读 | .NET 标准库 | 核心契约、姿态采样、宿主预览及录制 |
-| `src/desktop` | 主场景展示三个标记；样片场景按时间绘制双人动作并播放配乐 | 核心、Godot .NET | 无头启动、三标记画面、双人样片 |
-| `tests/core` | 可执行契约检查，失败返回非零退出码 | 核心 | `test` 中的 `CORE_SMOKE_OK` |
+| `src/core` | ECS 世界只由 `ECSWorld` 写入；样片姿态和单人切片只读 | .NET 标准库 | 核心契约、同源帧姿态、宿主预览及录制 |
+| `src/data` | `MotionReviewFile` 校验文件与修订，保存结论、帧意见、每日备份 | 核心、.NET 标准库 | `MOTION_REVIEW_DATA_OK` |
+| `src/desktop` | 三个独立入口：三标记、双人样片、单人评审；不持有可跨层写入的世界 | 核心、数据层、Godot .NET | 三场景启动、GPU 窗口及双人出片 |
+| `tests/core` | ECS、双人几何、切片和数据层的契约检查 | 核心、数据层 | `test` 中的 `CORE_SMOKE_OK` |
+| `tests/desktop` | 在两个独立进程读取和编辑单人意见，不碰正式记录 | 工作台场景、Godot | `test` 中的 `MOTION_WORKBENCH_OK` |
 | `tests/media` | 校验双人样片的像素、音频和时间戳 | Python 标准库、FFmpeg、ffprobe | `duel-film` 中的 `DUEL_FILM_OK` |
 | `scripts` | `fight.cmd` 统一安装、启动及验证 | 工具锁、宿主、测试、立项校验器 | `setup`、`doctor`、`test`、`media`、`duel-film` |
 | `config` | 固定工具下载来源、摘要及入口 | 无程序模块 | 包校验、离线还原与工具落盘 |
@@ -59,7 +70,7 @@ flowchart TD
 | [框架搭建前置评估](立项/框架搭建前置评估.md) | 2026-11-26 的前置条件和技术验证建议 | 本次实测另见 ADR-001 |
 | [CHANGELOG.md](CHANGELOG.md) | 立项与工程变更 | 最近更改摘要、提交与验证 |
 
-`scratch/` 用于本地评审记录、运行日志、`media-probe/` 探针和 `neon-duel/` 双人样片。`.runtime/` 用于安装包、依赖和临时目录。两者不入库。规则包校验只读取包内文件，历史资料链接用于人工追溯。
+`scratch/` 存历史立项评审、隔离测试意见、运行日志及可重建样片；`.runtime/` 存安装包、依赖和临时目录。**正式动作意见**在 `docs/motion-reviews/<修订>/`，不是缓存；只有[目录说明](docs/motion-reviews/README.md)和[忽略规则](docs/motion-reviews/.gitignore)入库。规则包校验只读取包内文件，历史资料链接用于人工追溯。
 
 ## 本轮规则设计入口
 

@@ -4,10 +4,17 @@
 
 | 时间（本地） | 类型 | 摘要 | 涉及模块 | 提交 |
 |---|---|---|---|---|
+| 11-27 11:44 | feat | 六段单人动作可逐帧评审并保存意见 | `src/core`、`src/data`、`src/desktop`、`tests`、`scripts` | `e2d679c` |
 | 11-27 10:59 | feat | 还原旧片三拍，支持逐帧预览、导出及声画校验 | `src/core/Samples`、`src/desktop/samples`、`scripts`、`tests` | `9fbc18c` |
 | 11-27 09:35 | feat | 接通 ECS 快照、桌面预览及录样 | `src/core`、`src/desktop`、`tests/core`、`scripts` | `5b5c29f` |
 | 11-27 09:34 | build | 固定便携工具与缓存到工程盘 | `config`、`scripts`、构建配置 | `1957f27` |
 | 11-26 23:03 | docs | 建立 V0.1 立项基线 | `立项`、仓库入口 | `f9bec17` |
+
+## 2026-11-27 单角色动作评审工作台
+
+- **提交**：`e2d679c`。**文件与区块**：[MotionReviewClip.sample](src/core/Samples/MotionReviewClip.cs)、[MotionWorkbench.selectClip / seek / flush](src/desktop/workbench/MotionWorkbench.cs)、[MotionReviewStage._Draw](src/desktop/workbench/MotionReviewStage.cs)、[DuelActorDrawing.drawActor](src/desktop/samples/neon-duel/DuelActorDrawing.cs)、[MotionReviewFile.save](src/data/MotionReviewFile.cs)、[窗口回归](tests/desktop/workbench-flow.gd)。
+- **改动**：原样片两条角色轨拆成六段静音单人预览，共用双人样片的角色画法。可慢放、逐帧、跳关键姿态；按源帧保存文字、按整段保存结论。正式记录与试评目录分开，备份和并发写保护由独立数据层负责。不写 ECS，不升级立项规则状态。
+- **验证**：便携工具链构建 0 警告、0 错误，`test` 报 `MOTION_WORKBENCH_OK`；两次独立窗口进程验证自动保存、同帧异角色隔离、切换与重开。1280×720 和 960×550 两档 GPU 窗口均通过写入和重开。共享画法变更后，同机重新导出的 99 帧 MP4 与原版本 SHA-256 一致。命令和操作见[评审指南](docs/motion-reviews/README.md)与[类和函数架构图](docs/当前架构-类与函数.md)。
 
 ## 2026-11-27 阶段 A：《霓虹交锋》双人光剑样片
 
