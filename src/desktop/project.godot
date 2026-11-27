@@ -1,0 +1,19 @@
+; Desktop infrastructure probe. The dimensions below are not delivery presets.
+config_version=5
+
+[application]
+config/name="FlashManFight Stage Probe"
+run/main_scene="res://ProbeScene.tscn"
+config/features=PackedStringArray("4.6", "C#", "GL Compatibility")
+
+[display]
+window/size/viewport_width=480
+window/size/viewport_height=270
+window/stretch/mode="canvas_items"
+
+[dotnet]
+project/assembly_name="FlashManFight.Desktop"
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.065, 0.071, 0.075, 1)

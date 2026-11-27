@@ -1,0 +1,54 @@
+root = true
+
+[*.cs]
+end_of_line = lf
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+csharp_new_line_before_open_brace = all
+csharp_preserve_single_line_blocks = false
+csharp_preserve_single_line_statements = false
+csharp_prefer_braces = true:error
+dotnet_diagnostic.IDE0011.severity = error
+dotnet_diagnostic.IDE1006.severity = error
+
+# Engineering standard v2.4, section 13.6. Overrides follow the engine contract.
+dotnet_naming_rule.methods.symbols = methods
+dotnet_naming_rule.methods.style = camel
+dotnet_naming_rule.methods.severity = error
+dotnet_naming_symbols.methods.applicable_kinds = method
+dotnet_naming_style.camel.capitalization = camel_case
+
+dotnet_naming_rule.variables.symbols = variables
+dotnet_naming_rule.variables.style = camel
+dotnet_naming_rule.variables.severity = error
+dotnet_naming_symbols.variables.applicable_kinds = local, parameter
+
+dotnet_naming_rule.fields.symbols = fields
+dotnet_naming_rule.fields.style = member
+dotnet_naming_rule.fields.severity = error
+dotnet_naming_symbols.fields.applicable_kinds = field
+dotnet_naming_style.member.required_prefix = m_
+dotnet_naming_style.member.capitalization = camel_case
+
+dotnet_naming_rule.statics.symbols = statics
+dotnet_naming_rule.statics.style = shared
+dotnet_naming_rule.statics.severity = error
+dotnet_naming_symbols.statics.applicable_kinds = field
+dotnet_naming_symbols.statics.required_modifiers = static
+dotnet_naming_style.shared.required_prefix = s_
+dotnet_naming_style.shared.capitalization = camel_case
+
+dotnet_naming_rule.constants.symbols = constants
+dotnet_naming_rule.constants.style = upper
+dotnet_naming_rule.constants.severity = error
+dotnet_naming_symbols.constants.applicable_kinds = field, local
+dotnet_naming_symbols.constants.required_modifiers = const
+dotnet_naming_style.upper.capitalization = all_upper
+dotnet_naming_style.upper.word_separator = _
+
+dotnet_naming_rule.contracts.symbols = contracts
+dotnet_naming_rule.contracts.style = pascal
+dotnet_naming_rule.contracts.severity = error
+dotnet_naming_symbols.contracts.applicable_kinds = class, struct, interface, enum, property, local_function
+dotnet_naming_style.pascal.capitalization = pascal_case
