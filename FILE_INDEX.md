@@ -1,8 +1,48 @@
 # FlashManFight 文件索引
 
-当前提交版本 V0.1。仓库入口见[README](README.md)，版本标识见[VERSION](VERSION)。
+立项基线 V0.1。仓库入口见 [README](README.md)，版本标识见 [VERSION](VERSION)。
 
-更新日期 2026-11-26。当前目录为独立立项材料，产品实现尚待技术审定。
+更新日期：2026-11-27。阶段 A：已有可运行的 ECS、桌面预览与录制探针；没有实现战斗规则。产品技术栈仍待主持人审定。
+
+## 工程入口
+
+| 文件 | 作用与关键区块 |
+|---|---|
+| [工程开发通用标准](立项/AIrules/工程开发通用标准ENGINEERING_STANDARD_ENHANCED_v2.1.md) · [ADR-001](docs/ADR-001-技术栈与ECS边界.md) | 标准按正文 v2.4，§13.6 优先于语言惯例；ADR 说明本次选型、类职责和验证边界 |
+| [EntityID](src/core/ECS/EntityID.cs) · [StagePositionComponent](src/core/ECS/StagePositionComponent.cs) | 逻辑身份与不可变世界坐标，不依赖 Godot 节点或视口 |
+| [ECSWorld](src/core/ECS/ECSWorld.cs) · [StageSnapshotSystem](src/core/ECS/StageSnapshotSystem.cs) | `addEntity` / `setPosition` 是写入口；`capture` 按 ID 排序并复制快照 |
+| [Godot 工程](src/desktop/project.godot) · [主场景](src/desktop/ProbeScene.tscn) · [ProbeScene](src/desktop/ProbeScene.cs) · [StageView](src/desktop/StageView.cs) | `_Ready` 装配夹具；`showSnapshot` 接收快照，`_Draw` 只绘制 |
+| [核心项目](src/core/FlashManFight.Core.csproj) · [桌面项目](src/desktop/FlashManFight.Desktop.csproj) · [解决方案](src/desktop/FlashManFight.Desktop.sln) | 桌面宿主引用纯 C# 核心；核心不引用 Godot |
+| [核心契约测试](tests/core/ECSWorld.test.cs) · [测试项目](tests/core/FlashManFight.Core.Smoke.csproj) | 脱离引擎验证身份、排序、写入错误和快照隔离 |
+| [命令入口](scripts/fight.cmd) · [命令分派](scripts/dev.ps1) · [媒体探针](scripts/media-probe.ps1) | 构建、测试、运行和录制；录制后完整解码并检查首帧三处标记 |
+| [环境隔离](scripts/environment.ps1) · [安装脚本](scripts/setup.ps1) · [工具锁](config/toolchain-lock.json) | `AssertProjectPath` 拒绝系统盘和越界路径；下载后先校验摘要再解包 |
+| [SDK 锁](global.json) · [NuGet 源](NuGet.Config) · [环境说明](.env.example) | 选择固定 SDK，只从便携 Godot 的包目录还原，不需填写凭据 |
+| [C# 风格](.editorconfig) · [编译策略](Directory.Build.props) · [换行约定](.gitattributes) | 编译时检查命名，`test` 复核 Allman 格式 |
+| [忽略规则](.gitignore) · [Skill 清单](SKILLS_USED.md) | 工具、缓存、构建产物及样片不入库；运行与测试无需 Agent Skill |
+
+```mermaid
+flowchart TD
+    Desktop[src/desktop · 桌面宿主] -->|编译引用| Core[src/core · ECS 核心]
+    Tests[tests/core · 契约测试] -->|编译引用| Core
+    Scripts[scripts · 本地命令] -->|读取版本与摘要| Config[config · 工具锁]
+    Scripts -->|构建、启动与录制| Desktop
+    Scripts -->|运行| Tests
+    Scripts -->|调用校验器| Rules[立项 · 文档及规则包]
+    Core -. 只读舞台快照 .-> Desktop
+```
+
+实线从使用方指向依赖方，标注区分编译引用和命令调用。虚线仅表示数据去向：核心返回快照，由宿主传给视图，不存在核心对宿主的反向引用。
+
+| 模块 | 职责与对外入口 | 依赖 | 改动后检查 |
+|---|---|---|---|
+| `src/core` | 实体、位置、快照；只由 `ECSWorld` 写入 | .NET 标准库 | 核心契约、宿主预览及录制 |
+| `src/desktop` | 主场景装配夹具；视图显示同一套快照数据 | 核心、Godot .NET | 无头启动、三标记画面、样片 |
+| `tests/core` | 可执行契约检查，失败返回非零退出码 | 核心 | `test` 中的 `CORE_SMOKE_OK` |
+| `scripts` | `fight.cmd` 统一安装、启动及验证 | 工具锁、宿主、测试、立项校验器 | `setup`、`doctor`、`test`、`media` |
+| `config` | 固定工具下载来源、摘要及入口 | 无程序模块 | 包校验、离线还原与工具落盘 |
+| `立项` | 设计约束、规则注册表、校验器 | Python；规则校验另需 PyYAML | 两项立项校验、相关用例审定；运行时不加载规则草案 |
+
+## 立项与评审入口
 
 | 路径 | 职责 | 关联入口 |
 |---|---|---|
@@ -10,9 +50,10 @@
 | [立项/需求与规则汇编.md](立项/需求与规则汇编.md) | 原始需求追溯及 16 份主题规则索引 | rules、AIrules |
 | [立项/资料与研究索引.md](立项/资料与研究索引.md) | 历史参考材料、外部依据与证据边界 | 历史工程仅作参考 |
 | [立项/AIrules/README.md](立项/AIrules/README.md) | 结构化规则包、工程标准与评审入口 | 注册表、模板、Schema、验收矩阵 |
-| [CHANGELOG.md](CHANGELOG.md) | 本目录变更记录 | 本轮文档修订 |
+| [框架搭建前置评估](立项/框架搭建前置评估.md) | 2026-11-26 的前置条件和技术验证建议 | 本次实测另见 ADR-001 |
+| [CHANGELOG.md](CHANGELOG.md) | 立项与工程变更 | 最近更改摘要、提交与验证 |
 
-scratch 保存本次评审的原文备份、临时脚本和验证记录。规则包校验只读取包内文件，历史资料链接用于人工追溯。
+`scratch/` 用于本地评审记录、运行日志和 `media-probe/` 样片；`.runtime/` 用于安装包、依赖和临时目录。两者不入库。规则包校验只读取包内文件，历史资料链接用于人工追溯。
 
 ## 本轮规则设计入口
 

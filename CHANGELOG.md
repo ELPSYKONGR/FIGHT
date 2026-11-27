@@ -1,5 +1,25 @@
 # FlashManFight 改动记录
 
+## 最近更改摘要
+
+| 时间（本地） | 类型 | 摘要 | 涉及模块 | 提交 |
+|---|---|---|---|---|
+| 11-27 09:35 | feat | 接通 ECS 快照、桌面预览及录样 | `src/core`、`src/desktop`、`tests/core`、`scripts` | `5b5c29f` |
+| 11-27 09:34 | build | 固定便携工具与缓存到工程盘 | `config`、`scripts`、构建配置 | `1957f27` |
+| 11-26 23:03 | docs | 建立 V0.1 立项基线 | `立项`、仓库入口 | `f9bec17` |
+
+## 2026-11-27 阶段 A：桌面与 ECS 技术探针
+
+- **提交**：`5b5c29f`。**文件与区块**：[ECS 类型](src/core/ECS)、[宿主主场景](src/desktop/ProbeScene.cs)、[只读视图](src/desktop/StageView.cs)、[核心测试](tests/core/ECSWorld.test.cs)、[测试分派](scripts/dev.ps1)、[媒体检查](scripts/media-probe.ps1)、[命名配置](.editorconfig)。
+- **改动**：`ECSWorld.addEntity` / `setPosition` 管写入，`StageSnapshotSystem.capture` 生成与世界隔离的快照。Godot 展示三个标记，录制调用同一场景；没有实现或升级任何业务规则。
+- **验证**：11 项核心契约及 C# 格式检查通过，Debug 构建 0 警告、0 错误。无头宿主打印三个标记 ID；测试脚本确认 ID 及用户目录后报告 `DESKTOP_SMOKE_OK`。反例 `WrongMethod` 触发 IDE1006。GPU 样片为 480×270、12 FPS、1 秒，H.264 与 AAC 双流完整解码，首帧三个标记均可检出。两项立项检查仍为 4 条路径告警、31 条规则引用告警。完整证据与未测项见 [ADR-001](docs/ADR-001-技术栈与ECS边界.md)。
+
+## 2026-11-27 工程盘便携工具链
+
+- **提交**：`1957f27`。**文件与区块**：[工具锁](config/toolchain-lock.json)、[安装与校验](scripts/setup.ps1)、[路径及环境](scripts/environment.ps1)、[本地 NuGet 源](NuGet.Config)、[SDK 版本](global.json)。
+- **改动**：在工程目录下载并校验五个归档；SDK、编辑器、媒体工具、校验解释器与依赖缓存就地使用，不需要全局安装。`AssertProjectPath` 在写入前检查目标盘和路径。
+- **验证**：再次执行安装时，五个归档都通过摘要校验并复用；C 盘目标被拒绝。本机还原源、四项 NuGet 缓存、Godot 编辑器数据与项目 `user://` 均位于工程盘。
+
 ## 2026-11-26 V0.1 首次版本提交
 
 - 当前项目提交版本暂定 V0.1，完整工作台的 V1.0 目标与规则包版本分别保留。
