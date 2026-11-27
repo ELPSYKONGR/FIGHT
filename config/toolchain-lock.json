@@ -1,0 +1,32 @@
+{
+  "dotnet": {
+    "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/10.0.404/dotnet-sdk-10.0.404-win-x64.zip",
+    "algorithm": "SHA512",
+    "hash": "330ddd2665b43cd2e428216a0d8ea1ac7bb19b5434fdc530e62010dc3b52823a620bf95489d628e1ed6f5122401793ee4887cca4a019122361a1231497f632ee",
+    "entry": "dotnet.exe"
+  },
+  "godot": {
+    "url": "https://github.com/godotengine/godot-builds/releases/download/4.6.3-stable/Godot_v4.6.3-stable_mono_win64.zip",
+    "algorithm": "SHA256",
+    "hash": "0015a6f2fab16e255919380864e8b5320017b1258c01121d5521b133dbe705f6",
+    "entry": "Godot_v4.6.3-stable_mono_win64/Godot_v4.6.3-stable_mono_win64_console.exe"
+  },
+  "ffmpeg": {
+    "url": "https://github.com/GyanD/codexffmpeg/releases/download/8.1.1/ffmpeg-8.1.1-essentials_build.zip",
+    "algorithm": "SHA256",
+    "hash": "6f58ce889f59c311410f7d2b18895b33c03456463486f3b1ebc93d97a0f54541",
+    "entry": "ffmpeg-8.1.1-essentials_build/bin/ffmpeg.exe"
+  },
+  "python": {
+    "url": "https://www.python.org/ftp/python/3.14.4/python-3.14.4-embed-amd64.zip",
+    "algorithm": "SHA256",
+    "hash": "cda80a9b1e75c0f1b4f9872ca1b417f0d19bce32facc811aea9180e70fad5fb9",
+    "entry": "python.exe"
+  },
+  "pyyaml": {
+    "url": "https://files.pythonhosted.org/packages/23/20/bb6982b26a40bb43951265ba29d4c246ef0ff59c9fdcdf0ed04e0687de4d/pyyaml-6.0.3-cp314-cp314-win_amd64.whl",
+    "algorithm": "SHA256",
+    "hash": "4a2e8cebe2ff6ab7d1050ecd59c25d4c8bd7e6f400f5f82b96557ac0abafd0ac",
+    "entry": "yaml/__init__.py"
+  }
+}

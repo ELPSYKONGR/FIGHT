@@ -8,3 +8,7 @@ __pycache__/
 !.env.example
 .DS_Store
 Thumbs.db
+**/bin/
+**/obj/
+**/.godot/
+**/.vs/
