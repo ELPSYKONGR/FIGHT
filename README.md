@@ -1,6 +1,6 @@
 # FlashManFight V0.1
 
-音乐驱动的双人火柴人对战创作工具。V0.1 仍是 A 阶段立项基线。本分支在基线上增加能实际运行的桌面技术探针：三个舞台标记走通了纯 C# 核心、Godot 预览和离线编码；还没有可玩战斗或时间轴编辑器。
+音乐驱动的双人火柴人对战创作工具。V0.1 仍是 A 阶段立项基线。本分支能播放并导出[《霓虹交锋》双人光剑样片](docs/样片-霓虹交锋.md)：还原旧 demo 实际可见的 1.65 秒，包含砸地、低位格挡和反挥落空。动作是手工编排的，还没有自动导演、可玩战斗或时间轴编辑器。原三标记 ECS 技术探针保留。
 
 ## 本地启动（Windows x64）
 
@@ -8,18 +8,21 @@
 
 ```powershell
 .\scripts\fight.cmd setup    # 初次下载、核对哈希、解包；再次运行离线复核
-.\scripts\fight.cmd run      # 打开舞台窗口，应看到 M01、M02、M03 三个标记；关闭窗口即退出
+.\scripts\fight.cmd duel     # 循环预览双人样片；空格暂停，左右键逐帧，R 重播，B 切换频谱
+.\scripts\fight.cmd duel-film # 导出已校验的 MP4 和关键帧图；终端会显示成片路径
 ```
 
 | 命令（同一入口） | 做什么 |
 |---|---|
 | `doctor` | 显示工具实际路径、版本、NuGet 缓存、临时目录 |
 | `build` | 构建 Debug 宿主及其纯 C# 核心 |
-| `test` | 核心正反例、两项立项校验、C# 格式、无头启动及用户目录断言；成功标志 `DESKTOP_SMOKE_OK` |
+| `test` | ECS 契约、样片姿态与剑身几何、两项立项校验、C# 格式和两场景无头启动；末项 `DUEL_PREVIEW_OK` |
+| `run` | 打开原三标记舞台 M01、M02、M03 |
 | `editor` | 用同一环境打开 Godot 工程 |
 | `media` | 打开短时 GPU 录制窗口，生成 1 秒 MP4、解码首帧、媒体报告和渲染日志；成功标志 `MEDIA_SMOKE_OK` |
+| `duel-film` | 用真实 GPU 渲染 1280×720、60 FPS、99 帧，与预览共用混音；完整解码、检查两处声画标记后报告 `DUEL_FILM_OK` |
 
-只通过上述入口启动，不用管理员权限，不用改全局 PATH，也不要直接双击编辑器或用系统 `dotnet` 构建。安装包在 `.runtime/archives`，工具在 `.runtime/tools`，依赖和临时文件在 `.runtime/cache`、`.runtime/tmp`。Godot 编辑器使用便携 `editor_data`；项目用户目录位于 `.runtime/profile`；构建产物在各项目的 `bin`、`obj` 或 `.godot`，样片在 `scratch/media-probe/<运行时间>/`。以上均相对本仓库，均不提交。哈希不符会停止，请按[工具锁定清单](config/toolchain-lock.json)复核归档，勿跳过校验。
+只通过上述入口启动，不用管理员权限，不用改全局 PATH，也不要直接双击编辑器或用系统 `dotnet` 构建。安装包在 `.runtime/archives`，工具在 `.runtime/tools`，依赖和临时文件在 `.runtime/cache`、`.runtime/tmp`。Godot 编辑器使用便携 `editor_data`；项目用户目录位于 `.runtime/profile`；构建产物在各项目的 `bin`、`obj` 或 `.godot`。双人样片在 `scratch/neon-duel/<运行时间>/neon-duel.mp4`，三标记录制在 `scratch/media-probe/<运行时间>/`。以上均相对本仓库，均不提交。哈希不符会停止，请按[工具锁定清单](config/toolchain-lock.json)复核归档，勿跳过校验。
 
 ## 阅读入口
 

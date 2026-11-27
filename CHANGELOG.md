@@ -4,9 +4,16 @@
 
 | 时间（本地） | 类型 | 摘要 | 涉及模块 | 提交 |
 |---|---|---|---|---|
+| 11-27 10:59 | feat | 还原旧片三拍，支持逐帧预览、导出及声画校验 | `src/core/Samples`、`src/desktop/samples`、`scripts`、`tests` | `9fbc18c` |
 | 11-27 09:35 | feat | 接通 ECS 快照、桌面预览及录样 | `src/core`、`src/desktop`、`tests/core`、`scripts` | `5b5c29f` |
 | 11-27 09:34 | build | 固定便携工具与缓存到工程盘 | `config`、`scripts`、构建配置 | `1957f27` |
 | 11-26 23:03 | docs | 建立 V0.1 立项基线 | `立项`、仓库入口 | `f9bec17` |
+
+## 2026-11-27 阶段 A：《霓虹交锋》双人光剑样片
+
+- **提交**：`9fbc18c`。**文件与区块**：[姿态轨 `DuelActorTrack.sample`](src/core/Samples/NeonDuelTake.cs)、[预览和采帧](src/desktop/samples/neon-duel/NeonDuelScene.cs)、[舞台绘制](src/desktop/samples/neon-duel/NeonDuelStage.cs)、[混音](src/desktop/samples/neon-duel/DuelSound.cs)、[导出入口](scripts/duel-film.ps1)、[几何测试](tests/core/NeonDuelTake.test.cs)、[成片校验 `Verify`](tests/media/check-duel.py)。
+- **改动**：按旧片可见的 1.65 秒手工编排砸地、低刺格挡和反挥落空。窗口可暂停、逐帧与重播；离线导出与预览使用同一套姿态和混音。落空不触发命中特效，通用 ECS 与立项规则状态不变。
+- **验证**：1280×720、60 FPS、99 帧的成片及 48 kHz AAC 音轨完整解码。两次接触的编码音画残差分别为 −1 ms 和约 0 ms；延后音轨 60 ms 的反例被拒绝。480 Hz 姿态采样仅在格挡停姿检出两剑相交。复验命令、关键帧号及测量口径见[样片说明](docs/样片-霓虹交锋.md)。
 
 ## 2026-11-27 阶段 A：桌面与 ECS 技术探针
 
