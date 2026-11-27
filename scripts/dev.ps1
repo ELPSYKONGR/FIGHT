@@ -1,5 +1,5 @@
 ﻿# Entry point for the project's portable toolchain, launched via fight.cmd.
-param([ValidateSet('setup', 'doctor', 'build', 'test', 'run', 'editor', 'media')][string]$command = 'test')
+param([ValidateSet('setup', 'doctor', 'build', 'test', 'run', 'editor', 'media', 'duel', 'duel-film')][string]$command = 'test')
 $ErrorActionPreference = 'Stop'
 if ($command -eq 'setup')
 {
@@ -10,6 +10,7 @@ if ($command -eq 'setup')
 $dotnet = GetToolPath 'dotnet'
 $godot = GetToolPath 'godot'
 $desktop = Join-Path $repoRoot 'src/desktop'
+$duelScene = 'res://samples/neon-duel/NeonDuel.tscn'
 if (!(Test-Path -LiteralPath $dotnet))
 {
     throw 'Portable SDK not found. Run scripts\fight.cmd setup first.'
@@ -70,6 +71,12 @@ try
                 throw "Godot user data outside the private profile: $userPath"
             }
             Write-Host 'DESKTOP_SMOKE_OK'
+            $duelOutput = @(InvokeTool $godot @('--headless', '--path', $desktop, '--log-file', "$scratch/duel-headless.log", '--quit-after', '4', $duelScene))
+            if ('DUEL_READY revision=neon-duel-r1' -notin $duelOutput -or (Select-String -Path "$scratch/duel-headless.log" -Pattern '(?i)ERROR:|EXCEPTION:'))
+            {
+                throw 'The duel scene or its music stem did not load cleanly.'
+            }
+            Write-Host 'DUEL_PREVIEW_OK'
         }
         'run'
         {
@@ -82,6 +89,14 @@ try
         'media'
         {
             & (Join-Path $PSScriptRoot 'media-probe.ps1')
+        }
+        'duel'
+        {
+            InvokeTool $godot @('--path', $desktop, '--resolution', '1280x720', $duelScene)
+        }
+        'duel-film'
+        {
+            & (Join-Path $PSScriptRoot 'duel-film.ps1')
         }
     }
 }
