@@ -80,6 +80,39 @@ internal static class ReferenceSaberDrawing
         }
     }
 
+    /// <summary>Follow actual historical grip positions and blade axes, including hand translation.</summary>
+    internal static void drawReferenceSaberTrail(this CanvasItem canvas,
+        IReadOnlyList<(Vector2 Grip, Vector2 Axis)> history, float diameter)
+    {
+        for (var i = 1; i < history.Count; i++)
+        {
+            var old = history[i - 1];
+            var current = history[i];
+            var oldTip = old.Grip + old.Axis * (BLADE_END * diameter);
+            var tip = current.Grip + current.Axis * (BLADE_END * diameter);
+            var speed = oldTip.DistanceTo(tip) / diameter;
+            var visibility = Mathf.SmoothStep(.025f, .25f, speed) * i / (history.Count - 1f);
+            if (visibility <= .001f)
+            {
+                continue;
+            }
+            Vector2[] area = [old.Grip + old.Axis * (BLADE_START * diameter), oldTip,
+                tip, current.Grip + current.Axis * (BLADE_START * diameter)];
+            Vector2[] edge = [.. area, area[0]];
+            canvas.DrawPolyline(edge, new Color(s_red, visibility * .12f), diameter * .25f, true);
+            canvas.DrawPolyline(edge, new Color(s_red, visibility * .45f), diameter * .08f, true);
+            // Moving grips can make a twisted quad. Explicit triangles also handle
+            // a reversing swing; skip zero-area triangles instead of invalid polygons.
+            foreach (var triangle in new[] { new[] { area[0], area[1], area[2] }, new[] { area[0], area[2], area[3] } })
+            {
+                if (Mathf.Abs((triangle[1] - triangle[0]).Cross(triangle[2] - triangle[0])) > .01f)
+                {
+                    canvas.DrawColoredPolygon(triangle, new Color(s_core, visibility * .85f));
+                }
+            }
+        }
+    }
+
     private static void drawSweep(CanvasItem canvas, Vector2 grip, Vector2 axis, float diameter,
         float angle, float intensity)
     {

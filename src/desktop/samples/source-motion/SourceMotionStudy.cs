@@ -15,6 +15,7 @@ public partial class SourceMotionStudy : Node2D
     private int m_index;
     private bool m_paused;
     private bool m_capture;
+    private bool m_dimensions;
     private float m_floor;
 
     public override async void _Ready()
@@ -69,6 +70,14 @@ public partial class SourceMotionStudy : Node2D
                 {
                     throw new System.IO.IOException("Unable to write captured frame.");
                 }
+            }
+            m_index = 0;
+            m_dimensions = true;
+            QueueRedraw();
+            await ToSignal(RenderingServer.Singleton, RenderingServer.SignalName.FramePostDraw);
+            if (GetViewport().GetTexture().GetImage().SavePng(System.IO.Path.Combine(args[2], "dimensions.png")) != Error.Ok)
+            {
+                throw new System.IO.IOException("Unable to write design dimensions.");
             }
             GD.Print("SOURCE_CAPTURE_OK frames=97");
             GetTree().Quit();
@@ -172,6 +181,32 @@ public partial class SourceMotionStudy : Node2D
         return result;
     }
 
+    private float toeDirection(string side)
+    {
+        // Establish stance order once; anatomical IDs must not be swapped during motion.
+        var leftDirection = sole(0, "L").X < sole(0, "R").X ? -1f : 1f;
+        return side == "L" ? leftDirection : -leftDirection;
+    }
+
+    private Vector2 shoulder(int index, string side)
+    {
+        // The source's shoulder width is absent from the stylized torso. Attach each
+        // arm to the actual rendered torso centreline, not the free-floating source joint.
+        var head = project((bone(index, "B-head") + bone(index, "B-head", "tail")) / 2);
+        var body = limbPoints(head, project(bone(index, "B-chest")), project(bone(index, "B-hips")));
+        var target = project(bone(index, "B-upperArm." + side));
+        var nearest = body[0];
+        for (var i = 1; i < body.Length; i++)
+        {
+            var point = Geometry2D.GetClosestPointToSegment(target, body[i - 1], body[i]);
+            if (target.DistanceSquaredTo(point) < target.DistanceSquaredTo(nearest))
+            {
+                nearest = point;
+            }
+        }
+        return nearest;
+    }
+
     public override void _Draw()
     {
         DrawRect(new(0, 0, 768, 448), new Color("181519"));
@@ -182,9 +217,9 @@ public partial class SourceMotionStudy : Node2D
         }
         DrawSetTransform(new(360, 404));
         var (grip, axis) = sword(m_index);
-        var previous = sword(Math.Max(0, m_index - 3)).Axis.Angle();
-        var sweep = Mathf.RadToDeg(Mathf.Wrap(previous - axis.Angle(), -Mathf.Pi, Mathf.Pi));
-        this.drawReferenceSaber(grip, axis, DIAMETER, sweep, 1);
+        var history = Enumerable.Range(Math.Max(0, m_index - 4), Math.Min(4, m_index) + 1).Select(sword).ToArray();
+        this.drawReferenceSaberTrail(history, DIAMETER);
+        this.drawReferenceSaber(grip, axis, DIAMETER, 0, 0);
         var hip = project(bone(m_index, "B-hips"));
         var chest = project(bone(m_index, "B-chest"));
         var head = project((bone(m_index, "B-head") + bone(m_index, "B-head", "tail")) / 2);
@@ -193,7 +228,7 @@ public partial class SourceMotionStudy : Node2D
             var foot = sole(m_index, side);
             var heel = foot + Vector2.Up * (.22f * DIAMETER / 2);
             limb(hip, project(bone(m_index, "B-shin." + side)), heel, .21f * DIAMETER);
-            var toe = heel + new Vector2(side == "L" ? -7 : 7, 0);
+            var toe = heel + new Vector2(toeDirection(side) * .12f * DIAMETER, 0);
             DrawLine(heel, toe, s_ink, .22f * DIAMETER, true);
             DrawCircle(heel, .11f * DIAMETER, s_ink, true, -1, true);
             DrawCircle(toe, .11f * DIAMETER, s_ink, true, -1, true);
@@ -201,15 +236,58 @@ public partial class SourceMotionStudy : Node2D
         limb(head, chest, hip, .25f * DIAMETER);
         foreach (var side in new[] { "L", "R" })
         {
-            var shoulder = project(bone(m_index, "B-upperArm." + side));
-            var hand = side == "R" ? grip : grip - axis * SECOND_GRIP;
-            limb(shoulder, project(bone(m_index, "B-forearm." + side)), hand, .20f * DIAMETER);
+            var anchor = shoulder(m_index, side);
+            // The original .29D reference grip now belongs to the rear hand. Move
+            // the front hand up the existing hilt, rather than resizing the weapon.
+            var hand = side == "R" ? grip + axis * SECOND_GRIP : grip;
+            limb(anchor, project(bone(m_index, "B-forearm." + side)), hand, .20f * DIAMETER);
         }
         DrawCircle(head, DIAMETER / 2, s_ink, true, -1, true);
+        if (m_dimensions)
+        {
+            dimensions(head, grip, axis);
+        }
         DrawSetTransform(Vector2.Zero);
     }
 
+    private void dimensions(Vector2 head, Vector2 grip, Vector2 axis)
+    {
+        var normal = axis.Orthogonal();
+        if (normal.X < 0)
+        {
+            normal = -normal;
+        }
+        var pommel = grip - axis * (.29f * DIAMETER);
+        var font = ThemeDB.FallbackFont;
+        var color = new Color("d6d6d6");
+        foreach (var (start, end, offset, label) in new[]
+        {
+            (0f, .91f, 48f, "hilt .91D = 52.05 px"),
+            (.91f, 2.72f, 48f, "blade 1.81D = 103.53 px"),
+            (0f, 2.72f, 100f, "total 2.72D = 155.58 px"),
+        })
+        {
+            var a = pommel + axis * (start * DIAMETER) + normal * offset;
+            var b = pommel + axis * (end * DIAMETER) + normal * offset;
+            DrawLine(a, b, color, 1, true);
+            DrawLine(a - normal * 4, a + normal * 4, color, 1, true);
+            DrawLine(b - normal * 4, b + normal * 4, color, 1, true);
+            DrawString(font, a.Lerp(b, .5f) + normal * 7, label, fontSize: 12, modulate: color);
+        }
+        var top = head + Vector2.Up * (DIAMETER / 2 + 14);
+        DrawLine(top + Vector2.Left * DIAMETER / 2, top + Vector2.Right * DIAMETER / 2, color, 1, true);
+        DrawString(font, top + new Vector2(-35, -7), "D = 57.2 px", fontSize: 12, modulate: color);
+        DrawString(font, new(-320, 22), "Rear grip .29D / front grip .51D from pommel", fontSize: 14, modulate: color);
+    }
+
     private void limb(Vector2 from, Vector2 bend, Vector2 to, float width)
+    {
+        DrawPolyline(limbPoints(from, bend, to), s_ink, width, true);
+        DrawCircle(from, width / 2, s_ink, true, -1, true);
+        DrawCircle(to, width / 2, s_ink, true, -1, true);
+    }
+
+    private static Vector2[] limbPoints(Vector2 from, Vector2 bend, Vector2 to)
     {
         var entry = bend.Lerp(from, .4f);
         var exit = bend.Lerp(to, .4f);
@@ -221,9 +299,7 @@ public partial class SourceMotionStudy : Node2D
             var u = i / 12f;
             points[i + 1] = entry.Lerp(bend, u).Lerp(bend.Lerp(exit, u), u);
         }
-        DrawPolyline(points, s_ink, width, true);
-        DrawCircle(from, width / 2, s_ink, true, -1, true);
-        DrawCircle(to, width / 2, s_ink, true, -1, true);
+        return points;
     }
 
     private bool check()
@@ -231,7 +307,7 @@ public partial class SourceMotionStudy : Node2D
         for (var i = 0; i < m_samples.Length; i++)
         {
             var (grip, axis) = sword(i);
-            var second = grip - axis * SECOND_GRIP;
+            var second = grip + axis * SECOND_GRIP;
             if (MathF.Abs(grip.DistanceTo(second) - SECOND_GRIP) > .001f || !sole(i, "L").IsFinite() || !sole(i, "R").IsFinite())
             {
                 GD.PushError($"Source constraint failed at {i}");
@@ -243,6 +319,15 @@ public partial class SourceMotionStudy : Node2D
             {
                 GD.PushError($"Blade intersects finalized head at {i}");
                 return false;
+            }
+            var centre = (sole(i, "L").X + sole(i, "R").X) / 2;
+            foreach (var side in new[] { "L", "R" })
+            {
+                if ((sole(i, side).X - centre) * toeDirection(side) <= 0 || !shoulder(i, side).IsFinite())
+                {
+                    GD.PushError($"Foot direction or shoulder attachment failed at {i}: {side}");
+                    return false;
+                }
             }
         }
         GD.Print("SOURCE_DESIGN_CHECK_OK frames=97 diameter=57.2 hilt=.91 blade=1.81 two-hands=true");

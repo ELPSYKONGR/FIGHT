@@ -8,6 +8,8 @@
 
 [设计适配与运行入口](docs/motion-design/source-twohand-20261129/README.md)：`SourceMotionStudy.cs`与同名场景负责真实源动作的RedStickman/Lightsaber双手适配，`scripts/source-motion.ps1`负责检查、预览、采帧和分段导出；复用`ReferenceSaberDrawing`，不更改旧单手与双人样片。
 
+单人轮廓回归：`tests/media/check-source-silhouette.py`检查实际97帧红色连通区域；`source-motion.ps1 export`自动执行，并输出尺寸对照图及渲染错误日志。
+
 ## 工程入口
 
 | 文件 | 作用与关键区块 |
