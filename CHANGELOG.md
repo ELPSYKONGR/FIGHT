@@ -1,5 +1,11 @@
 # FlashManFight 改动记录
 
+## 2026-11-29 单人源动作按定稿适配
+
+- **改动**：增加独立SourceMotionStudy场景，读取真实FBX采样，按RedStickman纯红实心连续轮廓与固定比例绘制；复用Lightsaber定稿画法，保留用户确认的双手共握，增加副手固定握位和接地段锁定。原单手基础动作与双人场景不变。
+- **入口**：`scripts/source-motion.ps1`提供check/preview/export；设计与来源记录在`docs/motion-design/source-twohand-20261129/`。原始数据和输出只保存在scratch，不入Git。
+- **验证**：构建、动作约束、实际画面、媒体与完整工程测试结果见该目录检查记录。
+
 ## 最近更改摘要
 
 | 时间（本地） | 类型 | 摘要 | 涉及模块 | 提交 |

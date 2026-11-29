@@ -4,6 +4,10 @@
 
 更新日期：2026-11-27。阶段 A：已有 ECS 探针、可导出的双人手工编排样片和单角色动作评审工作台；没有实现战斗规则。类与函数调用关系见[当前架构图](docs/当前架构-类与函数.md)。
 
+## 本次单人双手源动作
+
+[设计适配与运行入口](docs/motion-design/source-twohand-20261129/README.md)：`SourceMotionStudy.cs`与同名场景负责真实源动作的RedStickman/Lightsaber双手适配，`scripts/source-motion.ps1`负责检查、预览、采帧和分段导出；复用`ReferenceSaberDrawing`，不更改旧单手与双人样片。
+
 ## 工程入口
 
 | 文件 | 作用与关键区块 |
