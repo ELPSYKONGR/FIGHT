@@ -181,13 +181,6 @@ public partial class SourceMotionStudy : Node2D
         return result;
     }
 
-    private float toeDirection(string side)
-    {
-        // Establish stance order once; anatomical IDs must not be swapped during motion.
-        var leftDirection = sole(0, "L").X < sole(0, "R").X ? -1f : 1f;
-        return side == "L" ? leftDirection : -leftDirection;
-    }
-
     private Vector2 shoulder(int index, string side)
     {
         // The source's shoulder width is absent from the stylized torso. Attach each
@@ -228,7 +221,8 @@ public partial class SourceMotionStudy : Node2D
             var foot = sole(m_index, side);
             var heel = foot + Vector2.Up * (.22f * DIAMETER / 2);
             limb(hip, project(bone(m_index, "B-shin." + side)), heel, .21f * DIAMETER);
-            var toe = heel + new Vector2(toeDirection(side) * .12f * DIAMETER, 0);
+            // Both feet point along the actor's forward direction in this side-view take.
+            var toe = heel + new Vector2(.12f * DIAMETER, 0);
             DrawLine(heel, toe, s_ink, .22f * DIAMETER, true);
             DrawCircle(heel, .11f * DIAMETER, s_ink, true, -1, true);
             DrawCircle(toe, .11f * DIAMETER, s_ink, true, -1, true);
@@ -320,12 +314,11 @@ public partial class SourceMotionStudy : Node2D
                 GD.PushError($"Blade intersects finalized head at {i}");
                 return false;
             }
-            var centre = (sole(i, "L").X + sole(i, "R").X) / 2;
             foreach (var side in new[] { "L", "R" })
             {
-                if ((sole(i, side).X - centre) * toeDirection(side) <= 0 || !shoulder(i, side).IsFinite())
+                if (!shoulder(i, side).IsFinite())
                 {
-                    GD.PushError($"Foot direction or shoulder attachment failed at {i}: {side}");
+                    GD.PushError($"Shoulder attachment failed at {i}: {side}");
                     return false;
                 }
             }

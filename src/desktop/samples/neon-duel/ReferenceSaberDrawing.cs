@@ -84,31 +84,71 @@ internal static class ReferenceSaberDrawing
     internal static void drawReferenceSaberTrail(this CanvasItem canvas,
         IReadOnlyList<(Vector2 Grip, Vector2 Axis)> history, float diameter)
     {
-        for (var i = 1; i < history.Count; i++)
+        if (history.Count < 2)
         {
-            var old = history[i - 1];
-            var current = history[i];
-            var oldTip = old.Grip + old.Axis * (BLADE_END * diameter);
-            var tip = current.Grip + current.Axis * (BLADE_END * diameter);
-            var speed = oldTip.DistanceTo(tip) / diameter;
-            var visibility = Mathf.SmoothStep(.025f, .25f, speed) * i / (history.Count - 1f);
-            if (visibility <= .001f)
+            return;
+        }
+        const int TIME_STEPS = 6;
+        const int RADIAL_STEPS = 10;
+        var angles = new float[history.Count];
+        var weights = new float[history.Count];
+        angles[0] = history[0].Axis.Angle();
+        for (var i = 0; i < history.Count; i++)
+        {
+            if (i > 0)
             {
-                continue;
+                angles[i] = angles[i - 1] + Mathf.Wrap(history[i].Axis.Angle() - angles[i - 1], -Mathf.Pi, Mathf.Pi);
             }
-            Vector2[] area = [old.Grip + old.Axis * (BLADE_START * diameter), oldTip,
-                tip, current.Grip + current.Axis * (BLADE_START * diameter)];
-            Vector2[] edge = [.. area, area[0]];
-            canvas.DrawPolyline(edge, new Color(s_red, visibility * .12f), diameter * .25f, true);
-            canvas.DrawPolyline(edge, new Color(s_red, visibility * .45f), diameter * .08f, true);
-            // Moving grips can make a twisted quad. Explicit triangles also handle
-            // a reversing swing; skip zero-area triangles instead of invalid polygons.
-            foreach (var triangle in new[] { new[] { area[0], area[1], area[2] }, new[] { area[0], area[2], area[3] } })
+            var previous = history[Math.Max(0, i - 1)];
+            var next = history[Math.Min(history.Count - 1, i + 1)];
+            var speed = (next.Grip + next.Axis * (BLADE_END * diameter))
+                .DistanceTo(previous.Grip + previous.Axis * (BLADE_END * diameter)) / diameter;
+            weights[i] = Mathf.SmoothStep(.05f, .5f, speed);
+        }
+        // Smooth grip and angle between source samples, then feather in time and
+        // along the blade. No outlines on internal cells: they caused the hard facets.
+        foreach (var glow in new[] { true, false })
+        {
+            for (var i = 0; i < history.Count - 1; i++)
             {
-                if (Mathf.Abs((triangle[1] - triangle[0]).Cross(triangle[2] - triangle[0])) > .01f)
+                for (var step = 0; step < TIME_STEPS; step++)
                 {
-                    canvas.DrawColoredPolygon(triangle, new Color(s_core, visibility * .85f));
+                    for (var radial = 0; radial < RADIAL_STEPS; radial++)
+                    {
+                        var a = Vertex(i, step / (float)TIME_STEPS, radial / (float)RADIAL_STEPS, glow);
+                        var b = Vertex(i, (step + 1f) / TIME_STEPS, radial / (float)RADIAL_STEPS, glow);
+                        var c = Vertex(i, (step + 1f) / TIME_STEPS, (radial + 1f) / RADIAL_STEPS, glow);
+                        var d = Vertex(i, step / (float)TIME_STEPS, (radial + 1f) / RADIAL_STEPS, glow);
+                        Triangle(a, b, c);
+                        Triangle(a, c, d);
+                    }
                 }
+            }
+        }
+
+        (Vector2 Point, Color Ink) Vertex(int index, float time, float radius, bool glow)
+        {
+            var before = Math.Max(0, index - 1);
+            var after = Math.Min(history.Count - 1, index + 2);
+            var grip = history[index].Grip.CubicInterpolate(history[index + 1].Grip,
+                history[before].Grip, history[after].Grip, time);
+            var angle = Mathf.CubicInterpolate(angles[index], angles[index + 1], angles[before], angles[after], time);
+            var ray = Vector2.FromAngle(angle);
+            var distance = glow ? Mathf.Lerp(-.08f, 1.1f, radius) : radius;
+            var point = grip + ray * ((BLADE_START + BLADE_LENGTH * distance) * diameter);
+            var age = (index + time) / (history.Count - 1);
+            var fade = age * age * Mathf.Lerp(weights[index], weights[index + 1], time);
+            var feather = glow ? Mathf.Sin(Mathf.Pi * radius) :
+                Mathf.SmoothStep(0, .18f, radius) * (1 - Mathf.SmoothStep(.7f, 1, radius));
+            return (point, new Color(glow ? s_red : s_core, fade * feather * (glow ? .22f : .65f)));
+        }
+
+        void Triangle((Vector2 Point, Color Ink) a, (Vector2 Point, Color Ink) b, (Vector2 Point, Color Ink) c)
+        {
+            if (Mathf.Abs((b.Point - a.Point).Cross(c.Point - a.Point)) > .001f &&
+                MathF.Max(a.Ink.A, MathF.Max(b.Ink.A, c.Ink.A)) > .001f)
+            {
+                canvas.DrawPrimitive([a.Point, b.Point, c.Point], [a.Ink, b.Ink, c.Ink], []);
             }
         }
     }

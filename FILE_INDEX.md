@@ -10,6 +10,8 @@
 
 单人轮廓回归：`tests/media/check-source-silhouette.py`检查实际97帧红色连通区域；`source-motion.ps1 export`自动执行，并输出尺寸对照图及渲染错误日志。
 
+源动作光剑残影由`ReferenceSaberDrawing.drawReferenceSaberTrail`按历史握点/角度连续插值，顶点颜色实现时间及刃向渐隐；双脚按最新反馈统一前向。最新输出与核验见[单人适配记录](docs/motion-design/source-twohand-20261129/README.md)。
+
 ## 工程入口
 
 | 文件 | 作用与关键区块 |
