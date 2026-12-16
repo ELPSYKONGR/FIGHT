@@ -92,4 +92,4 @@ flowchart TD
 | [决策流水线](立项/AIrules/10_决策流水线.md) · [状态机](立项/AIrules/11_状态机.md) · [纸面用例](立项/AIrules/12_首轮纸面用例.md) | 后续规则实现边界 |
 | [游戏概念验证](立项/游戏概念验证方案.md) · [验收矩阵](立项/AIrules/30_验收矩阵.md) | E 阶段储备及离线输出目标 |
 
-唯一视觉与动作基准为本地 `reference/01_BV1WV411R7Rk_光剑决斗.mp4`，原始素材不入库。`scratch/` 保存临时脚本、清理核对清单与日志；`.runtime/` 保存工具和缓存。历史改动见 [CHANGELOG](CHANGELOG.md)，退役文件名仅用于追溯。
+光剑试作参考片位于 `reference/01_BV1WV411R7Rk_光剑决斗.mp4`，视频和 FBX 使用 Git LFS。`scratch/` 保存临时脚本、清理核对清单与日志。`.runtime/` 保存工具和缓存。历史改动见 [CHANGELOG](CHANGELOG.md)，退役文件名用于追溯。
