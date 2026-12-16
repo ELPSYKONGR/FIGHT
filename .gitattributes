@@ -1,3 +1,5 @@
 # Keep Roslyn's whitespace gate reproducible on Windows checkouts (core.autocrlf).
 *.cs text eol=lf
 *.cmd text eol=crlf
+/reference/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
+/reference/**/*.fbx filter=lfs diff=lfs merge=lfs -text

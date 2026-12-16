@@ -9,6 +9,6 @@
 | 双人音乐编排 | 音乐提示表和双人动作块组成时间表，按帧取样得到双方姿态，桌面场景绘制并可采帧、生成音轨 | [编排核心](../src/core/Duel/README.md) · [双人场景](../src/desktop/experiments/duel-choreo/README.md) |
 | FBX 同屏对比 | 桌面端加载 FBX 并取骨骼，核心投影为 2D 姿态并分析武器，场景在同一时间点绘制模型与火柴人 | [重定向核心](../src/core/Motion3D/README.md) · [同屏场景](../src/desktop/experiments/motion3d-demo/README.md) |
 
-[两套单人光剑试作](../src/desktop/experiments/README.md) 直接对各自的关键帧取样。[数据层](../src/data/README.md) 预留持久化边界。独立动作工作台是 scratch 下的另一个 Godot 工程，有自己的 GDScript 转换与预览流程。
+[两套单人光剑试作](../src/desktop/experiments/README.md) 直接对各自的关键帧取样。[数据层](../src/data/README.md) 预留持久化边界。独立动作工作台是 tools/motion3d-workbench 下的另一个 Godot 工程，有自己的 GDScript 转换与预览流程。
 
 逐函数调用见[当前架构](当前架构-类与函数.md)。规则草案及验收条件见[立项入口](../立项/README.md)，构建、验证与缓存位置见[工具链](../scripts/README.md)。

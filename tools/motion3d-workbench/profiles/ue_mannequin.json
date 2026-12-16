@@ -1,0 +1,27 @@
+﻿{
+    "source_up":  "auto",
+    "profile_version":  1,
+    "bones":  {
+                  "hips":  "pelvis",
+                  "spine":  "spine_01",
+                  "chest":  "spine_03",
+                  "neck":  "neck_01",
+                  "head":  "head",
+                  "upper_arm_l":  "upperarm_l",
+                  "forearm_l":  "lowerarm_l",
+                  "hand_l":  "hand_l",
+                  "upper_arm_r":  "upperarm_r",
+                  "forearm_r":  "lowerarm_r",
+                  "hand_r":  "hand_r",
+                  "thigh_l":  "thigh_l",
+                  "shin_l":  "calf_l",
+                  "foot_l":  "foot_l",
+                  "toe_l":  "ball_l",
+                  "thigh_r":  "thigh_r",
+                  "shin_r":  "calf_r",
+                  "foot_r":  "foot_r",
+                  "toe_r":  "ball_r",
+                  "weapon_prop":  ""
+              },
+    "id":  "ue_mannequin"
+}

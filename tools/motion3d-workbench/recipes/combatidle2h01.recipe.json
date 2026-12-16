@@ -1,0 +1,19 @@
+{
+    "recipe_version":  1,
+    "id":  "combatidle2h01",
+    "fbx_root": "res://../../reference/human-melee-free",
+    "model_fbx":  "Models/HumanM_Model.fbx",
+    "animation_fbx":  "Animations/Male/Combat/2H/HumanM@CombatIdle2H01.fbx",
+    "weapon_fbx":  "Models/Weapons/Human_Greatsword.fbx",
+    "profile":  "profiles/blender_human.json",
+    "fps":  60,
+    "yaw_degrees":  0,
+    "mirror_x":  false,
+    "trim_start_frame":  0,
+    "trim_end_frame":  -1,
+    "weapon_override":  null,
+    "phases":  [
+
+               ],
+    "contact_frame":  null
+}

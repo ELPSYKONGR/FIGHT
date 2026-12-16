@@ -1,0 +1,27 @@
+﻿{
+    "source_up":  "auto",
+    "profile_version":  1,
+    "bones":  {
+                  "hips":  "B-hips",
+                  "spine":  "B-spine",
+                  "chest":  "B-chest",
+                  "neck":  "B-neck",
+                  "head":  "B-head",
+                  "upper_arm_l":  "B-upperArm.L",
+                  "forearm_l":  "B-forearm.L",
+                  "hand_l":  "B-hand.L",
+                  "upper_arm_r":  "B-upperArm.R",
+                  "forearm_r":  "B-forearm.R",
+                  "hand_r":  "B-hand.R",
+                  "thigh_l":  "B-thigh.L",
+                  "shin_l":  "B-shin.L",
+                  "foot_l":  "B-foot.L",
+                  "toe_l":  "B-toe.L",
+                  "thigh_r":  "B-thigh.R",
+                  "shin_r":  "B-shin.R",
+                  "foot_r":  "B-foot.R",
+                  "toe_r":  "B-toe.R",
+                  "weapon_prop":  "B-handProp.R"
+              },
+    "id":  "blender_human"
+}

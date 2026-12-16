@@ -46,7 +46,7 @@
 | [公共武器绘制](src/desktop/drawing/) | [ReferenceSaberDrawing](src/desktop/drawing/ReferenceSaberDrawing.cs)（光剑与大扇面残影）· [GreatswordDrawing](src/desktop/drawing/GreatswordDrawing.cs)（无特效冷兵器重剑） |
 | [双人音乐编排场景](src/desktop/experiments/duel-choreo/) | `DuelChoreoScene`、`DuelAudioSynth`：实时切换原片还原（Song A）与新音乐重编排（Song B）并导出同源带声视频 |
 | [原 FBX 3D 转 2D 同屏对比场景](src/desktop/experiments/motion3d-demo/) | `Motion3DFbx`、`Motion3DDemoScene`：原生加载 FBX 模型与动作，自动识别武器类型并左右同屏实时对比 3D 原模型与 2D 火柴人 |
-| 本地动作素材与工作台 | `reference/fbx-library/` 存放 FBX 副本、总索引和片段表；根目录 `启动动作工作台.cmd` 启动 `scratch/motion3d-workbench/`，其中 `fbx_viewer.gd` 负责读文件、选片、骨架与 3D 预览 |
+| 本地动作素材与工作台 | `reference/fbx-library/` 存放 FBX 副本、总索引和片段表；根目录 `启动动作工作台.cmd` 启动 `tools/motion3d-workbench/`，其中 `fbx_viewer.gd` 负责读文件、选片、骨架与 3D 预览 |
 | [SaberFlow](src/desktop/experiments/saber-flow/) · [SaberFlowV2](src/desktop/experiments/saber-flow-v2/) | 各含场景、控制器、Keys、Rig、Check；独立动作串接与几何检查 |
 | [核心项目](src/core/FlashManFight.Core.csproj) · [数据项目](src/data/FlashManFight.Data.csproj) · [桌面项目](src/desktop/FlashManFight.Desktop.csproj) · [解决方案](src/desktop/FlashManFight.Desktop.sln) | 核心与数据层无 Godot 依赖；数据层为空占位 |
 | [ECS 契约](tests/core/ECSWorld.test.cs) · [双人编排契约](tests/core/DuelChoreographerTests.cs) · [测试项目](tests/core/FlashManFight.Core.Smoke.csproj) | 仅引用核心，验证 ECS、双人物理守恒、接触精度与跨歌曲重排复用 |

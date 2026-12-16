@@ -46,9 +46,9 @@ FlashManFight 是火柴人动作短片的本地开发工程。主工程包含 EC
 
 ## 本地动作工作台与搬迁
 
-双击根目录的 `启动动作工作台.cmd` 打开独立工作台。右栏 FBX 查看器默认浏览 `reference/fbx-library/`。转换示例使用 `scratch/motion3d-workbench/recipes/` 中两份配方，各自的 `fbx_root` 指向相邻 flashMan 工程中的 Human Melee 解包目录。搬迁后若能打开查看器却无法转换，先核对配方目录下的模型、武器与动画文件。
+双击根目录的 `启动动作工作台.cmd` 打开 [独立工作台](tools/motion3d-workbench/README.md)。右栏 FBX 查看器默认浏览 `reference/fbx-library/`。
 
-工作台工程和素材库分别位于 Git 忽略的 `scratch/` 和 `reference/`。恢复已有工作环境时需要随项目携带它们。C# 同屏场景的素材查找顺序见[场景说明](src/desktop/experiments/motion3d-demo/README.md)。
+`reference/` 随仓库分发。视频与 FBX 通过 Git LFS 下载，已有检出可执行 `git lfs pull` 取得素材。C# 同屏场景的素材查找顺序见[场景说明](src/desktop/experiments/motion3d-demo/README.md)。
 
 ## 阅读入口
 

@@ -81,7 +81,7 @@
 | 事件 → 画面与声音 | CompiledDuel 已携带双方姿态曲线、事件和片段跨度。桌面场景采帧、混音可复用编排结果。默认 ECS 仍是三标记探针。 | 导出每次交手的稳定身份、接触区间和结果，再让镜头、音效、特效各自引用。先复用已有纯 C# 编排，不必把整段动作复制进 ECS。 |
 | 作者编辑 → 可交付修订 | 规则草案已描述人工锁定、候选试算、失败回退和审定。当前数据项目为空占位，本地工作台能编辑配方、预览与导出。 | 首先保存一次作者修改，关闭再开、重排再开都能找回。作品修订与人工修改放入独立数据边界；自动生成的轨迹、缓存和渲染可以重建。 |
 
-代码依据：[音乐提示表](../src/core/Duel/MusicCueSheet.cs) · [编排与事件生成](../src/core/Duel/DuelChoreographer.cs) · [几何检查](../src/core/Duel/DuelVerifier.cs) · [3D 重定向](../src/core/Motion3D/Motion3DRetarget.cs) · [动作配方，本地](../scratch/motion3d-workbench/recipes/attack2h01.recipe.json) · [数据层](../src/data/README.md)。
+代码依据：[音乐提示表](../src/core/Duel/MusicCueSheet.cs) · [编排与事件生成](../src/core/Duel/DuelChoreographer.cs) · [几何检查](../src/core/Duel/DuelVerifier.cs) · [3D 重定向](../src/core/Motion3D/Motion3DRetarget.cs) · [动作配方，本地](../tools/motion3d-workbench/recipes/attack2h01.recipe.json) · [数据层](../src/data/README.md)。
 
 **优先修正证据最容易被高估的一环。** 验证器里的 12 像素是现有试作对事件帧双刃距离的容差。若两把刃在作者锁定时刻相交，但在此前已经穿过，那么该帧检查仍可能通过。反过来，只在落空锚帧看到剑尖离开头部，也不足以证明整个有效段内没有接触。应把预期结果保留为导演输入，由前向查询输出接触双方、时刻、位置与持续区间，再对照期望判定候选。持续格挡只产生一次起始碰撞瞬态，解除后再次相遇才产生新的接触组。[当前检查](../src/core/Duel/DuelVerifier.cs) · [既有 P01-E 与 P02 反例](../立项/AIrules/12_首轮纸面用例.md) · [持续接触语义](../立项/AIrules/11_状态机.md)
 
