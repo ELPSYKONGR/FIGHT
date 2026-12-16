@@ -1,6 +1,8 @@
 /scratch/
 /.runtime/
 /.venv/
+/reference/
+/reference_重复文件清单.txt
 __pycache__/
 *.py[cod]
 .env

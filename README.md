@@ -1,57 +1,60 @@
 # FlashManFight V0.1
 
-音乐驱动的双人火柴人对战创作工具。V0.1 仍是 A 阶段立项基线。本分支能播放并导出[《霓虹交锋》双人光剑样片](docs/样片-霓虹交锋.md)，也能把片中的六段单人动作拆开逐帧评审。样片还原旧 demo 实际可见的 1.65 秒，包含砸地、低位格挡和反挥落空。动作是手工编排的，还没有自动导演、可玩战斗或时间轴编辑器。原三标记 ECS 技术探针保留。
+FlashManFight 是火柴人动作短片的本地开发工程。主工程包含 ECS 舞台探针、两套单人光剑试作、音乐驱动的双人编排，以及原始 FBX 与 2D 火柴人同屏对照。通用战斗裁决、自动导演和成片时间轴仍在立项范围内。
 
-**开始单角色评审：** 环境已就绪时，双击根目录的 [workbench.cmd](workbench.cmd)，认准标题中的「正式记录」。建议先看青方「腾空下砸」的 F043 最高点、F057 下劈、F060 落地和 F069 回收。在右栏写帧意见，切动作或重开后可从「已标注帧」跳回。操作、六段范围和记录位置见[单角色评审指南](docs/motion-reviews/README.md)。
+当前角色形象以首次 Flow 双人 GIF 的光滑剪影为准。[形象基准和共用提示词](src/desktop/experiments/flow/提示词.md) · [核心问题](docs/核心问题.md)
+
+本地 `reference/01_BV1WV411R7Rk_光剑决斗.mp4` 与 [RedStickman](docs/role-design/RedStickman.md)、[Lightsaber](docs/weapon-design/Lightsaber.md) 保留作光剑试作参考。
 
 ## 本地启动（Windows x64）
 
-将仓库放在 **D 盘等非系统本地盘**，使用 64 位 Windows PowerShell 5.1 和系统自带的 `tar.exe`。在仓库根目录运行：
+仓库须位于非系统本地盘，使用 64 位 Windows PowerShell 5.1 和系统自带的 `tar.exe`。在仓库根目录运行：
 
 ```powershell
-.\scripts\fight.cmd setup    # 初次下载、核对哈希、解包；再次运行离线复核
-.\scripts\fight.cmd workbench # 单角色动作评审；同根目录 workbench.cmd
-.\scripts\fight.cmd duel     # 循环预览双人样片；空格暂停，左右键逐帧，R 重播，B 切换频谱
-.\scripts\fight.cmd duel-film # 导出已校验的 MP4 和关键帧图；终端会显示成片路径
+.\scripts\fight.cmd setup
+.\scripts\fight.cmd test
+.\scripts\fight.cmd run
 ```
 
-| 命令（同一入口） | 做什么 |
+| 命令 | 作用 |
 |---|---|
-| `doctor` | 显示工具实际路径、版本、NuGet 缓存、临时目录 |
-| `build` | 构建 Debug 宿主及其纯 C# 核心 |
-| `test` | ECS、样片几何、评审存储契约、两项立项校验、C# 格式及三个场景；工作台在两个独立进程验证写入和重开，末项 `MOTION_WORKBENCH_OK` |
-| `run` | 打开原三标记舞台 M01、M02、M03 |
-| `editor` | 用同一环境打开 Godot 工程 |
-| `media` | 打开短时 GPU 录制窗口，生成 1 秒 MP4、解码首帧、媒体报告和渲染日志；成功标志 `MEDIA_SMOKE_OK` |
-| `duel-film` | 用真实 GPU 渲染 1280×720、60 FPS、99 帧，与预览共用混音；完整解码、检查两处声画标记后报告 `DUEL_FILM_OK` |
+| `setup` | 下载、核对 SHA-256 并解包；再次运行复核已有归档 |
+| `doctor` | 显示工具路径、版本、缓存与临时目录 |
+| `build` | 构建桌面宿主、核心与空数据层 |
+| `test` | ECS 契约、两项立项校验、C# 格式和桌面探针；标志为 `CORE_SMOKE_OK`、`DESKTOP_SMOKE_OK` |
+| `run` | 打开 M01、M02、M03 三标记探针 |
+| `solo` | 打开[单人基础运动试验场](src/desktop/experiments/solo-motion/README.md)，按 1、2 切换动作顺序 |
+| `solo-media` | 导出两条路线的 60 FPS 视频与六姿态图到 scratch |
+| `reversal` | 打开[反向启动原片复现](src/desktop/experiments/solo-motion/README.md#反向启动原片复现) |
+| `reversal-media` | 导出反向启动复现的原速、半速视频和六姿态图 |
+| `sparky` | 打开[单人动作对照](src/desktop/experiments/solo-motion/README.md)，需要本地 `reference/mov/*BV1Ny4y147J2.mp4` |
+| `sparky-media` | 导出原片与两套角色比例的同屏视频、逐帧轮廓对比 CSV |
+| `editor` | 使用便携环境打开工程，可选择独立试作场景运行 |
+| `media` | 三标记 GPU 录制、完整解码与像素检查，标志为 `MEDIA_SMOKE_OK` |
 
-只通过上述入口启动，不用管理员权限，不用改全局 PATH，也不要直接双击编辑器或用系统 `dotnet` 构建。安装包在 `.runtime/archives`，工具在 `.runtime/tools`，依赖和临时文件在 `.runtime/cache`、`.runtime/tmp`。Godot 编辑器使用便携 `editor_data`；项目用户目录位于 `.runtime/profile`；构建产物在各项目的 `bin`、`obj` 或 `.godot`。双人样片在 `scratch/neon-duel/<运行时间>/neon-duel.mp4`，三标记录制在 `scratch/media-probe/<运行时间>/`。以上均相对本仓库，均不提交。哈希不符会停止，请按[工具锁定清单](config/toolchain-lock.json)复核归档，勿跳过校验。
+仅通过统一入口构建、测试与启动，不使用系统全局 SDK。归档、工具、缓存和私有用户目录在 `.runtime/`；临时脚本、日志和媒体输出在 `scratch/`；构建产物在项目的 `bin/`、`obj/` 或 `.godot/`，均不提交。不得跳过[工具锁定校验](config/toolchain-lock.json)。
+
+## 独立动作试作
+
+- [SaberFlow](src/desktop/experiments/saber-flow/SaberFlow.tscn)：起剑、步法、直刺、斜劈与防守串接。
+- [SaberFlowV2](src/desktop/experiments/saber-flow-v2/SaberFlowV2.tscn)：脊柱微弯、连招与锁剑反击试作。
+
+两者共用公共光剑绘制，保持现有命名空间兼容调用，均未接入 ECS 或战斗裁决。场景参数 `check` 运行现有几何断言；`capture <已存在目录>` 导出逐帧 PNG。
+
+- [双人音乐编排](src/desktop/experiments/duel-choreo/README.md)可切换两份音乐提示表，观察同一动作库如何重新组合。
+- [FBX 同屏对照](src/desktop/experiments/motion3d-demo/README.md)显示同一时刻的 3D 模型、2D 骨架与武器。
+
+## 本地动作工作台与搬迁
+
+双击根目录的 `启动动作工作台.cmd` 打开独立工作台。右栏 FBX 查看器默认浏览 `reference/fbx-library/`。转换示例使用 `scratch/motion3d-workbench/recipes/` 中两份配方，各自的 `fbx_root` 指向相邻 flashMan 工程中的 Human Melee 解包目录。搬迁后若能打开查看器却无法转换，先核对配方目录下的模型、武器与动画文件。
+
+工作台工程和素材库分别位于 Git 忽略的 `scratch/` 和 `reference/`。恢复已有工作环境时需要随项目携带它们。C# 同屏场景的素材查找顺序见[场景说明](src/desktop/experiments/motion3d-demo/README.md)。
 
 ## 阅读入口
 
-- [项目立项书](立项/项目立项书.md)说明目标、范围、技术候选及里程碑。
-- [文件索引](FILE_INDEX.md)含源码入口、模块依赖图和立项材料导航。
-- [当前架构：类与函数](docs/当前架构-类与函数.md)画出单人预览、意见保存、双人出片和 ECS 探针的调用路径。
-- [工程开发通用标准](立项/AIrules/工程开发通用标准ENGINEERING_STANDARD_ENHANCED_v2.1.md)以正文 v2.4 为准，§13.6 约束 ECS 类命名与花括号格式。
-- [ADR-001：技术栈与 ECS 边界](docs/ADR-001-技术栈与ECS边界.md)记录框架类的写入权、命名、验证结果及进入业务实现的条件。
-- [规则包](立项/AIrules/README.md)提供注册表、交互模板、Schema 与验收矩阵。
-- [变更记录](CHANGELOG.md)记录设计演进。
+- [文件索引](FILE_INDEX.md)按目录查职责，[架构总览](docs/ARCHITECTURE.md)按数据流查模块，[类与函数](docs/当前架构-类与函数.md)列出调用链。
+- [ADR-001](docs/ADR-001-技术栈与ECS边界.md)：技术栈、写入权与历史证据。
+- [立项书](立项/项目立项书.md)与[规则包](立项/AIrules/README.md)：产品范围、规则、模板与验收矩阵。
+- [工程规范](AGENTS.md)与[变更记录](CHANGELOG.md)。
 
-## 版本与范围
-
-本次提交版本为 V0.1。既有材料中的 V1.0 表示完整工作台的远期目标，规则包独立使用自身版本号。当前技术路线待审定，游戏概念验证归入 E 扩展阶段。
-
-离线出片需求覆盖横版16:9与竖版9:16、1080p与4K UHD、60/120 FPS。各档当前为待实现、待测试的能力目标。
-
-## 设计期检查
-
-通常运行 `.\scripts\fight.cmd test` 即可。只查立项时，从仓库根目录直接使用 `setup` 已安装的解释器（无需系统 Python 或 pip）：
-
-```powershell
-.\.runtime\tools\python\python.exe -I -X utf8 -B 立项/check_docs.py
-.\.runtime\tools\python\python.exe -I -X utf8 -B 立项/AIrules/validate_rules.py
-```
-
-文档检查使用 Python 标准库；规则检查另需 PyYAML。两项工具的职责和覆盖差异见规则包入口。Schema 与纸面用例还包含后续工具须补齐的语义检查。
-
-标注为“本机”的历史参考路径按原出处留存。未搬迁的资料和未编写的回退模板会产生告警；校验通过不等于规则通过主持人审定。
+当前版本为 V0.1；材料中的 V1.0 是远期目标。横竖屏、1080p/4K UHD、60/120 FPS 为待实现、待验证需求。规则校验通过不代表规则获主持人审定；现有校验器对跨主题引用和尚未编写的回退模板仍输出告警。

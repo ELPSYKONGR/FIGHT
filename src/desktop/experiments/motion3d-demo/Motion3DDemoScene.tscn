@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://experiments/motion3d-demo/Motion3DDemoScene.cs" id="1_script"]
+
+[node name="Motion3DDemoScene" type="Node2D"]
+script = ExtResource("1_script")

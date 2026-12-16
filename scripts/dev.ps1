@@ -1,5 +1,5 @@
 ﻿# Entry point for the project's portable toolchain, launched via fight.cmd.
-param([ValidateSet('setup', 'doctor', 'build', 'test', 'run', 'editor', 'media', 'duel', 'duel-film', 'workbench')][string]$command = 'test', [string]$reviewDirectory)
+param([ValidateSet('setup', 'doctor', 'build', 'test', 'run', 'editor', 'media', 'solo', 'solo-media', 'branch-media', 'sparky', 'sparky-media', 'reversal', 'reversal-media')][string]$command = 'test')
 $ErrorActionPreference = 'Stop'
 if ($command -eq 'setup')
 {
@@ -10,8 +10,6 @@ if ($command -eq 'setup')
 $dotnet = GetToolPath 'dotnet'
 $godot = GetToolPath 'godot'
 $desktop = Join-Path $repoRoot 'src/desktop'
-$duelScene = 'res://samples/neon-duel/NeonDuel.tscn'
-$reviewScene = 'res://workbench/MotionWorkbench.tscn'
 if (!(Test-Path -LiteralPath $dotnet))
 {
     throw 'Portable SDK not found. Run scripts\fight.cmd setup first.'
@@ -72,24 +70,10 @@ try
                 throw "Godot user data outside the private profile: $userPath"
             }
             Write-Host 'DESKTOP_SMOKE_OK'
-            $duelOutput = @(InvokeTool $godot @('--headless', '--path', $desktop, '--log-file', "$scratch/duel-headless.log", '--quit-after', '4', $duelScene))
-            if ('DUEL_READY revision=neon-duel-r1' -notin $duelOutput -or (Select-String -Path "$scratch/duel-headless.log" -Pattern '(?i)ERROR:|EXCEPTION:'))
+            foreach ($sample in @('saber-flow/SaberFlow.tscn', 'saber-flow-v2/SaberFlowV2.tscn'))
             {
-                throw 'The duel scene or its music stem did not load cleanly.'
+                InvokeTool $godot @('--headless', '--path', $desktop, "res://experiments/$sample", '--', 'check')
             }
-            Write-Host 'DUEL_PREVIEW_OK'
-            $smokeDir = Join-Path $scratch ('workbench-tests\' + [guid]::NewGuid().ToString('N'))
-            [void][IO.Directory]::CreateDirectory($smokeDir)
-            foreach ($check in @('WRITE', 'REOPEN'))
-            {
-                $log = Join-Path $smokeDir "$check.log"
-                $output = @(InvokeTool $godot @('--headless', '--path', $desktop, '--log-file', $log, '--quit-after', '600', '--script', "$repoRoot/tests/desktop/workbench-flow.gd", '--', '--review-dir', $smokeDir))
-                if ("WORKBENCH_${check}_OK" -notin $output -or "MOTION_WORKBENCH_READY neon-duel-r1 clips=6 dir=$smokeDir" -notin $output -or (Select-String -LiteralPath $log -Pattern '(?i)ERROR:|EXCEPTION:'))
-                {
-                    throw "Motion workbench $check failed: $log"
-                }
-            }
-            Write-Host 'MOTION_WORKBENCH_OK'
         }
         'run'
         {
@@ -103,23 +87,67 @@ try
         {
             & (Join-Path $PSScriptRoot 'media-probe.ps1')
         }
-        'duel'
+        { $_ -in 'sparky', 'sparky-media' }
         {
-            InvokeTool $godot @('--path', $desktop, '--resolution', '1280x720', $duelScene)
+            & (Join-Path $PSScriptRoot 'sparky.ps1') -capture:($command -eq 'sparky-media')
         }
-        'duel-film'
+        { $_ -in 'solo', 'solo-media', 'branch-media', 'reversal', 'reversal-media' }
         {
-            & (Join-Path $PSScriptRoot 'duel-film.ps1')
-        }
-        'workbench'
-        {
-            if (!$reviewDirectory)
+            $scene = @('--path', $desktop, '--resolution', '1280x720', 'res://experiments/solo-motion/SoloMotionScene.tscn')
+            $sample = 'solo'
+            $mode = 'capture'
+            $stills = '21,82,121,155,186,239'
+            if ($command -eq 'branch-media')
             {
-                $reviewDirectory = Join-Path $repoRoot 'docs\motion-reviews'
+                $sample = 'branches'
+                $mode = 'branch-capture'
+                $stills = '48,100,134,180,266,410'
             }
-            $reviewDirectory = [IO.Path]::GetFullPath($reviewDirectory)
-            AssertProjectPath $reviewDirectory
-            InvokeTool $godot @('--path', $desktop, '--resolution', '1280x720', $reviewScene, '--', '--review-dir', $reviewDirectory)
+            if ($command -like 'reversal*')
+            {
+                $sample = 'reversal'
+                $mode = 'reversal-capture'
+                $stills = '0,7,13,18,26,33'
+            }
+            if ($command -eq 'solo')
+            {
+                InvokeTool $godot $scene
+            }
+            elseif ($command -eq 'reversal')
+            {
+                InvokeTool $godot ($scene + @('--', 'reversal'))
+            }
+            else
+            {
+                $outputRoot = 'solo-motion'
+                if ($sample -eq 'branches')
+                {
+                    $outputRoot = 'solo-motion/branches'
+                }
+                if ($sample -eq 'reversal')
+                {
+                    $outputRoot = 'solo-motion/reversal'
+                }
+                $outDir = Join-Path $scratch ($outputRoot + '/' + (Get-Date -Format 'yyyyMMdd-HHmmss-fff'))
+                AssertProjectPath $outDir
+                [void][IO.Directory]::CreateDirectory($outDir)
+                $ffmpeg = GetToolPath 'ffmpeg'
+                Write-Host "SOLO_OUTPUT $outDir"
+                $movie = Join-Path $outDir "$sample.mp4"
+                $select = (($stills.Split(',') | ForEach-Object { "eq(n\,$_)" }) -join '+')
+                InvokeTool $godot ($scene + @('--audio-driver', 'Dummy', '--disable-vsync', '--log-file', "$outDir/scene.log", '--', $mode, $outDir))
+                InvokeTool $ffmpeg @('-nostdin', '-v', 'error', '-framerate', '60', '-i', "$outDir/f%04d.png", '-c:v', 'libx264', '-crf', '16', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', $movie)
+                InvokeTool $ffmpeg @('-nostdin', '-v', 'error', '-xerror', '-i', $movie, '-vf', "select=$select,crop=1280:592:0:0,scale=480:222,tile=3x2:padding=3:color=white", '-frames:v', '1', "$outDir/grid.png")
+                $probe = Join-Path (Split-Path $ffmpeg) 'ffprobe.exe'
+                $info = InvokeTool $probe @('-v', 'error', '-count_frames', '-show_entries', 'stream=width,height,r_frame_rate,nb_read_frames', '-of', 'json', $movie) | Out-String
+                $video = ($info | ConvertFrom-Json).streams[0]
+                if ($video.width -ne 1280 -or $video.height -ne 720 -or $video.r_frame_rate -ne '60/1' -or
+                    [int]$video.nb_read_frames -ne @(Get-ChildItem -LiteralPath $outDir -Filter 'f*.png').Count)
+                {
+                    throw "Unexpected video stream: $info"
+                }
+                Write-Host "SOLO_MEDIA_OK $info"
+            }
         }
     }
 }

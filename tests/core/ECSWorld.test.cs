@@ -35,8 +35,12 @@ Check(before.SequenceEqual(StageSnapshotSystem.capture(replay)), "different inse
 world.setPosition(a, moved);
 Check(before[0].Position == point && StageSnapshotSystem.capture(world)[0].Position == moved, "captured data stays frozen");
 Rejects<NotSupportedException>(() => ((IList<(EntityID, StagePositionComponent)>)before).Clear(), "view cannot mutate captured rows");
-NeonDuelChecks.run();
-MotionReviewChecks.run();
+FlashManFight.Core.Smoke.DuelChoreographerTests.runAll();
+FlashManFight.Core.Smoke.Motion3DTests.runAll();
+FlashManFight.Core.Smoke.SoloMotionTests.runAll();
+FlashManFight.Core.Smoke.ActionFlowTests.runAll();
+FlashManFight.Core.Smoke.SparkyStudyTests.runAll();
+FlashManFight.Core.Smoke.ReversalMotionTests.runAll();
 Console.WriteLine("CORE_SMOKE_OK");
 
 // Fail immediately and name the contract that regressed.
