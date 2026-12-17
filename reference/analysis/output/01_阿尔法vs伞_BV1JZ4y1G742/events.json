@@ -1,0 +1,763 @@
+{
+ "timeline": [
+  {
+   "id": "R01",
+   "start": 3,
+   "end": 15,
+   "start_s": 0.125,
+   "end_exclusive_s": 0.667,
+   "key": 12,
+   "key_s": 0.5,
+   "type": "空间",
+   "actors": [
+    "G",
+    "K",
+    "BG"
+   ],
+   "result": "初分居左右，距离缩短",
+   "limit": "镜头缩小，不以像素距推步速",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R02",
+   "start": 16,
+   "end": 27,
+   "start_s": 0.667,
+   "end_exclusive_s": 1.167,
+   "key": 18,
+   "key_s": 0.75,
+   "type": "握持",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "W2"
+   ],
+   "result": "手臂与黑白扇面交替转动",
+   "limit": "扇面只示轨迹",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R03",
+   "start": 28,
+   "end": 36,
+   "start_s": 1.167,
+   "end_exclusive_s": 1.542,
+   "key": 35,
+   "key_s": 1.458,
+   "type": "追近",
+   "actors": [
+    "G",
+    "K"
+   ],
+   "result": "G 提膝，K 举杆",
+   "limit": "G 靠近更明显，意图未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R04",
+   "start": 36,
+   "end": 39,
+   "start_s": 1.5,
+   "end_exclusive_s": 1.667,
+   "key": 37,
+   "key_s": 1.542,
+   "type": "交叠",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "W2"
+   ],
+   "result": "低位白星后短暂分开",
+   "limit": "未见明确身体受击证据",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 37,
+   "end": 37,
+   "start_s": 1.542,
+   "end_exclusive_s": 1.583,
+   "key": 37,
+   "key_s": 1.542,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R04"
+   ]
+  },
+  {
+   "id": "R05",
+   "start": 44,
+   "end": 47,
+   "start_s": 1.833,
+   "end_exclusive_s": 2,
+   "key": 45,
+   "key_s": 1.875,
+   "type": "交叠",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "W2"
+   ],
+   "result": "上方白星，K 后仰",
+   "limit": "后仰不证明受击",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 45,
+   "end": 45,
+   "start_s": 1.875,
+   "end_exclusive_s": 1.917,
+   "key": 45,
+   "key_s": 1.875,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R05"
+   ]
+  },
+  {
+   "id": "R06",
+   "start": 52,
+   "end": 55,
+   "start_s": 2.167,
+   "end_exclusive_s": 2.333,
+   "key": 53,
+   "key_s": 2.208,
+   "type": "交叠",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "W2"
+   ],
+   "result": "重音降到低位",
+   "limit": "武器端被遮",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 53,
+   "end": 53,
+   "start_s": 2.208,
+   "end_exclusive_s": 2.25,
+   "key": 53,
+   "key_s": 2.208,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R06"
+   ]
+  },
+  {
+   "id": "R07",
+   "start": 59,
+   "end": 62,
+   "start_s": 2.458,
+   "end_exclusive_s": 2.625,
+   "key": 60,
+   "key_s": 2.5,
+   "type": "交叠",
+   "actors": [
+    "G",
+    "K",
+    "W2"
+   ],
+   "result": "K 前倾伸展，G 直起",
+   "limit": "运动方向反转",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 60,
+   "end": 60,
+   "start_s": 2.5,
+   "end_exclusive_s": 2.542,
+   "key": 60,
+   "key_s": 2.5,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R07"
+   ]
+  },
+  {
+   "id": "R08",
+   "start": 63,
+   "end": 80,
+   "start_s": 2.625,
+   "end_exclusive_s": 3.375,
+   "key": 75,
+   "key_s": 3.125,
+   "type": "持续相持",
+   "actors": [
+    "G",
+    "K",
+    "W1",
+    "W2"
+   ],
+   "result": "间距缩小，支撑姿势展开",
+   "limit": "局部火星不另记出招",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R09",
+   "start": 80,
+   "end": 85,
+   "start_s": 3.333,
+   "end_exclusive_s": 3.583,
+   "key": 81,
+   "key_s": 3.375,
+   "type": "分离",
+   "actors": [
+    "G",
+    "K"
+   ],
+   "result": "G 向上挥动，K 翻转",
+   "limit": "是否被动离地未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 81,
+   "end": 81,
+   "start_s": 3.375,
+   "end_exclusive_s": 3.417,
+   "key": 81,
+   "key_s": 3.375,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R09"
+   ]
+  },
+  {
+   "id": "R10",
+   "start": 85,
+   "end": 89,
+   "start_s": 3.542,
+   "end_exclusive_s": 3.75,
+   "key": 87,
+   "key_s": 3.625,
+   "type": "脚与器物",
+   "actors": [
+    "G",
+    "W2",
+    "K"
+   ],
+   "result": "脚端与伞身重叠后撤",
+   "limit": "躯干是否接触未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R11",
+   "start": 90,
+   "end": 106,
+   "start_s": 3.75,
+   "end_exclusive_s": 4.458,
+   "key": 98,
+   "key_s": 4.083,
+   "type": "复位",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "W2"
+   ],
+   "result": "分别转刃、直起、重新举杆",
+   "limit": "两条动作可分开",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R12",
+   "start": 107,
+   "end": 112,
+   "start_s": 4.458,
+   "end_exclusive_s": 4.708,
+   "key": 111,
+   "key_s": 4.625,
+   "type": "起跳",
+   "actors": [
+    "G",
+    "K",
+    "FX3",
+    "FX4"
+   ],
+   "result": "蓝点、紫弧与卷身接续",
+   "limit": "起跳动力未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R13",
+   "start": 112,
+   "end": 114,
+   "start_s": 4.667,
+   "end_exclusive_s": 4.792,
+   "key": 113,
+   "key_s": 4.708,
+   "type": "表现特效",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "FX3"
+   ],
+   "result": "水平蓝线闪过，姿态高度改变",
+   "limit": "挡住、落空、受击均不能定案",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 113,
+   "end": 113,
+   "start_s": 4.708,
+   "end_exclusive_s": 4.75,
+   "key": 113,
+   "key_s": 4.708,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R13"
+   ]
+  },
+  {
+   "id": "R14",
+   "start": 119,
+   "end": 121,
+   "start_s": 4.958,
+   "end_exclusive_s": 5.083,
+   "key": 120,
+   "key_s": 5,
+   "type": "表现特效",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "FX3"
+   ],
+   "result": "水平蓝线闪过，姿态高度改变",
+   "limit": "挡住、落空、受击均不能定案",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 120,
+   "end": 120,
+   "start_s": 5,
+   "end_exclusive_s": 5.042,
+   "key": 120,
+   "key_s": 5,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R14"
+   ]
+  },
+  {
+   "id": "R15",
+   "start": 124,
+   "end": 126,
+   "start_s": 5.167,
+   "end_exclusive_s": 5.292,
+   "key": 125,
+   "key_s": 5.208,
+   "type": "表现特效",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "FX3"
+   ],
+   "result": "水平蓝线闪过，姿态高度改变",
+   "limit": "挡住、落空、受击均不能定案",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 125,
+   "end": 125,
+   "start_s": 5.208,
+   "end_exclusive_s": 5.25,
+   "key": 125,
+   "key_s": 5.208,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R15"
+   ]
+  },
+  {
+   "id": "R16",
+   "start": 129,
+   "end": 131,
+   "start_s": 5.375,
+   "end_exclusive_s": 5.5,
+   "key": 130,
+   "key_s": 5.417,
+   "type": "表现特效",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "FX3"
+   ],
+   "result": "水平蓝线闪过，姿态高度改变",
+   "limit": "挡住、落空、受击均不能定案",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 130,
+   "end": 130,
+   "start_s": 5.417,
+   "end_exclusive_s": 5.458,
+   "key": 130,
+   "key_s": 5.417,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R16"
+   ]
+  },
+  {
+   "id": "R17",
+   "start": 131,
+   "end": 142,
+   "start_s": 5.458,
+   "end_exclusive_s": 5.958,
+   "key": 142,
+   "key_s": 5.917,
+   "type": "追击候选",
+   "actors": [
+    "G",
+    "K",
+    "W1",
+    "W2"
+   ],
+   "result": "低位追近，K 伞面打开",
+   "limit": "两者先后可见",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R18",
+   "start": 143,
+   "end": 158,
+   "start_s": 5.958,
+   "end_exclusive_s": 6.625,
+   "key": 152,
+   "key_s": 6.333,
+   "type": "抵伞",
+   "actors": [
+    "G",
+    "W1",
+    "K",
+    "W2"
+   ],
+   "result": "弓步转提膝，伞面蓝光增强",
+   "limit": "K 大部分出画，持握未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 143,
+   "end": 143,
+   "start_s": 5.958,
+   "end_exclusive_s": 6,
+   "key": 143,
+   "key_s": 5.958,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R18"
+   ]
+  },
+  {
+   "start": 146,
+   "end": 146,
+   "start_s": 6.083,
+   "end_exclusive_s": 6.125,
+   "key": 146,
+   "key_s": 6.083,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R18"
+   ]
+  },
+  {
+   "start": 148,
+   "end": 148,
+   "start_s": 6.167,
+   "end_exclusive_s": 6.208,
+   "key": 148,
+   "key_s": 6.167,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R18"
+   ]
+  },
+  {
+   "start": 152,
+   "end": 152,
+   "start_s": 6.333,
+   "end_exclusive_s": 6.375,
+   "key": 152,
+   "key_s": 6.333,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R18"
+   ]
+  },
+  {
+   "start": 156,
+   "end": 156,
+   "start_s": 6.5,
+   "end_exclusive_s": 6.542,
+   "key": 156,
+   "key_s": 6.5,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R18"
+   ]
+  },
+  {
+   "id": "R19",
+   "start": 159,
+   "end": 163,
+   "start_s": 6.625,
+   "end_exclusive_s": 6.833,
+   "key": 162,
+   "key_s": 6.75,
+   "type": "换位",
+   "actors": [
+    "G",
+    "K",
+    "W2",
+    "FX3"
+   ],
+   "result": "F159 G 左 K 右，F163 G 右 K 左",
+   "limit": "F160–162 不补穿越路径",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 162,
+   "end": 162,
+   "start_s": 6.75,
+   "end_exclusive_s": 6.792,
+   "key": 162,
+   "key_s": 6.75,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R19"
+   ]
+  },
+  {
+   "id": "R20",
+   "start": 164,
+   "end": 173,
+   "start_s": 6.833,
+   "end_exclusive_s": 7.25,
+   "key": 172,
+   "key_s": 7.167,
+   "type": "空中分离",
+   "actors": [
+    "G",
+    "K",
+    "W1",
+    "W2",
+    "FX3"
+   ],
+   "result": "斜蓝线后两人向两侧下落",
+   "limit": "特效交叠不判命中",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 172,
+   "end": 172,
+   "start_s": 7.167,
+   "end_exclusive_s": 7.208,
+   "key": 172,
+   "key_s": 7.167,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R20"
+   ]
+  },
+  {
+   "id": "R21",
+   "start": 173,
+   "end": 184,
+   "start_s": 7.208,
+   "end_exclusive_s": 7.708,
+   "key": 179,
+   "key_s": 7.458,
+   "type": "同步恢复",
+   "actors": [
+    "K",
+    "G",
+    "W2"
+   ],
+   "result": "K 翻起，G 压低",
+   "limit": "K 是否靠伞支撑未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R22",
+   "start": 184,
+   "end": 193,
+   "start_s": 7.667,
+   "end_exclusive_s": 8.083,
+   "key": 191,
+   "key_s": 7.958,
+   "type": "抛甩候选",
+   "actors": [
+    "K",
+    "L1a",
+    "W2"
+   ],
+   "result": "点状线延长，锥形端向右",
+   "limit": "与伞的连接未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R23",
+   "start": 193,
+   "end": 195,
+   "start_s": 8.042,
+   "end_exclusive_s": 8.167,
+   "key": 194,
+   "key_s": 8.083,
+   "type": "线端交叠",
+   "actors": [
+    "G",
+    "W1",
+    "L1a"
+   ],
+   "result": "白星后线与锥形物仍连接",
+   "limit": "不能认定断线",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "start": 194,
+   "end": 194,
+   "start_s": 8.083,
+   "end_exclusive_s": 8.125,
+   "key": 194,
+   "key_s": 8.083,
+   "layer": "视觉重音",
+   "type": "特效",
+   "relationship": [
+    "R23"
+   ]
+  },
+  {
+   "id": "R24",
+   "start": 196,
+   "end": 205,
+   "start_s": 8.167,
+   "end_exclusive_s": 8.583,
+   "key": 199,
+   "key_s": 8.292,
+   "type": "跟随",
+   "actors": [
+    "K",
+    "L1a",
+    "G",
+    "W1"
+   ],
+   "result": "线端升高，G 低身收刃",
+   "limit": "未确认回收方式",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R25",
+   "start": 206,
+   "end": 225,
+   "start_s": 8.583,
+   "end_exclusive_s": 9.417,
+   "key": 221,
+   "key_s": 9.208,
+   "type": "接近",
+   "actors": [
+    "G",
+    "K",
+    "BG"
+   ],
+   "result": "相向移动，暗角合拢",
+   "limit": "胜负未知",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  },
+  {
+   "id": "R26",
+   "start": 225,
+   "end": 251,
+   "start_s": 9.375,
+   "end_exclusive_s": 10.499,
+   "key": 226,
+   "key_s": 9.417,
+   "type": "镜头切换",
+   "actors": [
+    "TXT"
+   ],
+   "result": "硬切至黑场，尾响持续",
+   "limit": "不追加动作",
+   "confidence": "时序中至高，语义待核",
+   "intent": "unknown",
+   "layer": "关系"
+  }
+ ],
+ "unresolved": [
+  "是否命中、格挡、落空或失衡",
+  "画外运动轨迹",
+  "末次接近后的结果"
+ ]
+}

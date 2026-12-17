@@ -1,0 +1,300 @@
+{
+ "version": "1.0b",
+ "source": "audio_features.json / audio_5ms.csv",
+ "confidence": "低，最近邻只用于定位，存在一峰多用。正号代表声音较晚。",
+ "method": "每个画面事件按显示时间分别取最近频谱变化和 RMS 候选。超过 ±1 原片帧不标同步。",
+ "manual": [],
+ "revisions": [
+  "保留初析 RMS 候选。增加高频谱变化候选，并列核对。"
+ ],
+ "anchors": [
+  {
+   "f": 17,
+   "s": 0.708,
+   "flux_peak_s": 0.645,
+   "flux_delta_ms": -63,
+   "rms_peak_s": 0.645,
+   "rms_delta_ms": -63,
+   "match": "不配对"
+  },
+  {
+   "f": 28,
+   "s": 1.167,
+   "flux_peak_s": 1.19,
+   "flux_delta_ms": 23,
+   "rms_peak_s": 1.2,
+   "rms_delta_ms": 33,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 37,
+   "s": 1.542,
+   "flux_peak_s": 1.57,
+   "flux_delta_ms": 28,
+   "rms_peak_s": 1.495,
+   "rms_delta_ms": -47,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 45,
+   "s": 1.875,
+   "flux_peak_s": 1.87,
+   "flux_delta_ms": -5,
+   "rms_peak_s": 1.495,
+   "rms_delta_ms": -380,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 53,
+   "s": 2.208,
+   "flux_peak_s": 2.245,
+   "flux_delta_ms": 37,
+   "rms_peak_s": 2.275,
+   "rms_delta_ms": 67,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 60,
+   "s": 2.5,
+   "flux_peak_s": 2.53,
+   "flux_delta_ms": 30,
+   "rms_peak_s": 2.275,
+   "rms_delta_ms": -225,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 67,
+   "s": 2.792,
+   "flux_peak_s": 2.73,
+   "flux_delta_ms": -62,
+   "rms_peak_s": 3.08,
+   "rms_delta_ms": 288,
+   "match": "不配对"
+  },
+  {
+   "f": 81,
+   "s": 3.375,
+   "flux_peak_s": 3.37,
+   "flux_delta_ms": -5,
+   "rms_peak_s": 3.4,
+   "rms_delta_ms": 25,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 86,
+   "s": 3.583,
+   "flux_peak_s": 3.605,
+   "flux_delta_ms": 22,
+   "rms_peak_s": 3.4,
+   "rms_delta_ms": -183,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 93,
+   "s": 3.875,
+   "flux_peak_s": 3.885,
+   "flux_delta_ms": 10,
+   "rms_peak_s": 3.905,
+   "rms_delta_ms": 30,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 107,
+   "s": 4.458,
+   "flux_peak_s": 4.42,
+   "flux_delta_ms": -38,
+   "rms_peak_s": 4.425,
+   "rms_delta_ms": -33,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 113,
+   "s": 4.708,
+   "flux_peak_s": 4.695,
+   "flux_delta_ms": -13,
+   "rms_peak_s": 4.575,
+   "rms_delta_ms": -133,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 120,
+   "s": 5,
+   "flux_peak_s": 5.025,
+   "flux_delta_ms": 25,
+   "rms_peak_s": 5.015,
+   "rms_delta_ms": 15,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 125,
+   "s": 5.208,
+   "flux_peak_s": 5.225,
+   "flux_delta_ms": 17,
+   "rms_peak_s": 5.385,
+   "rms_delta_ms": 177,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 130,
+   "s": 5.417,
+   "flux_peak_s": 5.445,
+   "flux_delta_ms": 28,
+   "rms_peak_s": 5.385,
+   "rms_delta_ms": -32,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 138,
+   "s": 5.75,
+   "flux_peak_s": 5.695,
+   "flux_delta_ms": -55,
+   "rms_peak_s": 5.6,
+   "rms_delta_ms": -150,
+   "match": "不配对"
+  },
+  {
+   "f": 143,
+   "s": 5.958,
+   "flux_peak_s": 5.955,
+   "flux_delta_ms": -3,
+   "rms_peak_s": 5.6,
+   "rms_delta_ms": -358,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 146,
+   "s": 6.083,
+   "flux_peak_s": 6.03,
+   "flux_delta_ms": -53,
+   "rms_peak_s": 5.6,
+   "rms_delta_ms": -483,
+   "match": "不配对"
+  },
+  {
+   "f": 148,
+   "s": 6.167,
+   "flux_peak_s": 6.175,
+   "flux_delta_ms": 8,
+   "rms_peak_s": 6.7,
+   "rms_delta_ms": 533,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 152,
+   "s": 6.333,
+   "flux_peak_s": 6.27,
+   "flux_delta_ms": -63,
+   "rms_peak_s": 6.7,
+   "rms_delta_ms": 367,
+   "match": "不配对"
+  },
+  {
+   "f": 156,
+   "s": 6.5,
+   "flux_peak_s": 6.47,
+   "flux_delta_ms": -30,
+   "rms_peak_s": 6.7,
+   "rms_delta_ms": 200,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 159,
+   "s": 6.625,
+   "flux_peak_s": 6.66,
+   "flux_delta_ms": 35,
+   "rms_peak_s": 6.7,
+   "rms_delta_ms": 75,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 162,
+   "s": 6.75,
+   "flux_peak_s": 6.76,
+   "flux_delta_ms": 10,
+   "rms_peak_s": 6.7,
+   "rms_delta_ms": -50,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 172,
+   "s": 7.167,
+   "flux_peak_s": 7.14,
+   "flux_delta_ms": -27,
+   "rms_peak_s": 7.16,
+   "rms_delta_ms": -7,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 179,
+   "s": 7.458,
+   "flux_peak_s": 7.525,
+   "flux_delta_ms": 67,
+   "rms_peak_s": 7.43,
+   "rms_delta_ms": -28,
+   "match": "不配对"
+  },
+  {
+   "f": 184,
+   "s": 7.667,
+   "flux_peak_s": 7.625,
+   "flux_delta_ms": -42,
+   "rms_peak_s": 7.77,
+   "rms_delta_ms": 103,
+   "match": "不配对"
+  },
+  {
+   "f": 191,
+   "s": 7.958,
+   "flux_peak_s": 8.09,
+   "flux_delta_ms": 132,
+   "rms_peak_s": 7.955,
+   "rms_delta_ms": -3,
+   "match": "不配对"
+  },
+  {
+   "f": 194,
+   "s": 8.083,
+   "flux_peak_s": 8.09,
+   "flux_delta_ms": 7,
+   "rms_peak_s": 7.955,
+   "rms_delta_ms": -128,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 206,
+   "s": 8.583,
+   "flux_peak_s": 8.535,
+   "flux_delta_ms": -48,
+   "rms_peak_s": 8.56,
+   "rms_delta_ms": -23,
+   "match": "不配对"
+  },
+  {
+   "f": 212,
+   "s": 8.833,
+   "flux_peak_s": 8.835,
+   "flux_delta_ms": 2,
+   "rms_peak_s": 8.8,
+   "rms_delta_ms": -33,
+   "match": "±1 帧内，候选"
+  },
+  {
+   "f": 225,
+   "s": 9.375,
+   "flux_peak_s": 8.835,
+   "flux_delta_ms": -540,
+   "rms_peak_s": 9.37,
+   "rms_delta_ms": -5,
+   "match": "不配对"
+  },
+  {
+   "f": 226,
+   "s": 9.417,
+   "flux_peak_s": 8.835,
+   "flux_delta_ms": -582,
+   "rms_peak_s": 9.37,
+   "rms_delta_ms": -47,
+   "match": "不配对"
+  }
+ ]
+}

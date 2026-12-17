@@ -1,0 +1,83 @@
+{
+ "video": "VID-0001",
+ "sha256": "1519f8f9de43effd85cc7e28939889cb3b99a6f0d7c0734dc15290c6ff193c10",
+ "version": "1.0b",
+ "source": "poses.json / camera.json / objects.json / events.json",
+ "coordinates": "空间为二维分析图，屏幕 px 向右向下。局部关节相对髋，整体轨相对放射纹。深度和解剖左右未知。",
+ "bones": [
+  [
+   "Head",
+   "Chest"
+  ],
+  [
+   "Chest",
+   "Hip"
+  ],
+  [
+   "Chest",
+   "ElbowA"
+  ],
+  [
+   "ElbowA",
+   "WristA"
+  ],
+  [
+   "Hip",
+   "KneeA"
+  ],
+  [
+   "KneeA",
+   "FootA"
+  ],
+  [
+   "Chest",
+   "ElbowB"
+  ],
+  [
+   "ElbowB",
+   "WristB"
+  ],
+  [
+   "Hip",
+   "KneeB"
+  ],
+  [
+   "KneeB",
+   "FootB"
+  ]
+ ],
+ "windows": [
+  {
+   "start": 86,
+   "end": 88,
+   "start_s": 3.583,
+   "end_exclusive_s": 3.708,
+   "key": 87,
+   "key_s": 3.625,
+   "id": "G",
+   "title": "伸腿保持"
+  },
+  {
+   "start": 173,
+   "end": 184,
+   "start_s": 7.208,
+   "end_exclusive_s": 7.708,
+   "key": 179,
+   "key_s": 7.458,
+   "id": "G",
+   "title": "下落压低"
+  },
+  {
+   "start": 173,
+   "end": 184,
+   "start_s": 7.208,
+   "end_exclusive_s": 7.708,
+   "key": 181,
+   "key_s": 7.542,
+   "id": "K",
+   "title": "翻身恢复"
+  }
+ ],
+ "method": "全片按源 PTS 和原画网格绘制。只有头、髋的帧用虚线示轴。关节缺测则不连线，不做遮挡补全。局部动作样本先消除相机平移、尺度，再取相邻关节线性插值。60/120 Hz 各自求值，只用于屏幕参考。",
+ "mapping": "参考 src/core/Solo/SparkyTrack.cs 的头、胸、髋、肘、腕、膝、脚 11 点。导入前补全空值、核对身份和固定骨长，不直接写入核心。"
+}

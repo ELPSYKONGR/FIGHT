@@ -1,0 +1,55 @@
+{
+ "generator": "Codex / Node v24.22.3",
+ "ffmpeg": "ffmpeg version 8.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+ "args": [
+  "-v",
+  "error",
+  "-framerate",
+  "24",
+  "-i",
+  "scratch/analysis/alpha01/render/%03d.png",
+  "-i",
+  "reference/mov/B站火柴人HyunsDojo/【火柴人】阿尔法vs伞_BV1JZ4y1G742.mp4",
+  "-map",
+  "0:v",
+  "-map",
+  "1:a:0",
+  "-c:v",
+  "libx264",
+  "-threads",
+  "2",
+  "-crf",
+  "16",
+  "-pix_fmt",
+  "yuv420p",
+  "-c:a",
+  "copy",
+  "-movflags",
+  "+faststart",
+  "-y",
+  "reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/reconstruction.mp4"
+ ],
+ "probe": {
+  "programs": [],
+  "stream_groups": [],
+  "streams": [
+   {
+    "codec_name": "h264",
+    "width": 1280,
+    "height": 432,
+    "duration": "10.500000",
+    "nb_frames": "252"
+   },
+   {
+    "codec_name": "aac",
+    "duration": "10.541202",
+    "nb_frames": "454"
+   }
+  ]
+ },
+ "sha256": "5651055f13f32c351bb4f620119cf36528b9be0d7d1f1d418cd2f78c022e15e2",
+ "source_sha256": "1519f8f9de43effd85cc7e28939889cb3b99a6f0d7c0734dc15290c6ff193c10",
+ "time": "原片按 PTS 读数，导出恒定 24 fps。视频 252 帧，音频沿用原片 AAC。",
+ "max_export_delta_ms": 0.3333,
+ "camera_valid": 202
+}

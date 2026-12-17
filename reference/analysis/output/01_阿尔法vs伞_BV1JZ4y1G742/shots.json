@@ -1,0 +1,53 @@
+{
+ "method": "按背景图案、画框边缘和人物连续性估计，F162 闪白时隐藏转场不能排除。",
+ "shots": [
+  {
+   "start": 0,
+   "end": 15,
+   "start_s": 0,
+   "end_exclusive_s": 0.667,
+   "key": 12,
+   "key_s": 0.5,
+   "name": "暗场淡入与缩景"
+  },
+  {
+   "start": 16,
+   "end": 211,
+   "start_s": 0.667,
+   "end_exclusive_s": 8.833,
+   "key": 86,
+   "key_s": 3.583,
+   "name": "连续动作及多次推拉、横移和震动"
+  },
+  {
+   "start": 212,
+   "end": 225,
+   "start_s": 8.833,
+   "end_exclusive_s": 9.417,
+   "key": 221,
+   "key_s": 9.208,
+   "name": "暗角收拢与快速推近"
+  },
+  {
+   "start": 226,
+   "end": 251,
+   "start_s": 9.417,
+   "end_exclusive_s": 10.499,
+   "key": 226,
+   "key_s": 9.417,
+   "name": "硬切黑场，保留水印和音频"
+  }
+ ],
+ "cuts": [
+  {
+   "f": 226,
+   "type": "可见硬切",
+   "confidence": "高"
+  },
+  {
+   "f": 162,
+   "type": "闪白，剪辑未知",
+   "confidence": "低"
+  }
+ ]
+}

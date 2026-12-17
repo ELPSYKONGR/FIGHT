@@ -1,0 +1,7164 @@
+{
+ "method": "原片屏幕 px，细杆、刃和伞尖按网格估读。grip 是手柄或腕部邻近候选，end 为轴上最远可读点或伞面中心，base 为起算点，遮挡时可缺。角度向右 0°，顺时针为正。线端四点仅示意曲线，非长度测量。null=unknown，弧面与杆身分层。",
+ "frames": [
+  {
+   "f": 0,
+   "s": 0,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 1,
+   "s": 0.042,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 2,
+   "s": 0.083,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 3,
+   "s": 0.125,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 4,
+   "s": 0.167,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 5,
+   "s": 0.208,
+   "W1": {
+    "grip": [
+     256,
+     592
+    ],
+    "end": [
+     48,
+     920
+    ],
+    "base": [
+     256,
+     592
+    ],
+    "angle_deg": 122.38,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 6,
+   "s": 0.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 7,
+   "s": 0.292,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 8,
+   "s": 0.333,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 9,
+   "s": 0.375,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 10,
+   "s": 0.417,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 11,
+   "s": 0.458,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 12,
+   "s": 0.5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 13,
+   "s": 0.542,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 14,
+   "s": 0.583,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 15,
+   "s": 0.625,
+   "W1": {
+    "grip": [
+     448,
+     576
+    ],
+    "end": [
+     312,
+     792
+    ],
+    "base": [
+     448,
+     576
+    ],
+    "angle_deg": 122.2,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 16,
+   "s": 0.667,
+   "W1": {
+    "grip": [
+     456,
+     528
+    ],
+    "end": [
+     280,
+     712
+    ],
+    "base": [
+     456,
+     528
+    ],
+    "angle_deg": 133.73,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1552,
+     696
+    ],
+    "end": [
+     1536,
+     432
+    ],
+    "base": [
+     1552,
+     696
+    ],
+    "angle_deg": -93.47,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 17,
+   "s": 0.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 18,
+   "s": 0.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 19,
+   "s": 0.792,
+   "W1": {
+    "grip": [
+     536,
+     696
+    ],
+    "end": [
+     760,
+     608
+    ],
+    "base": [
+     536,
+     696
+    ],
+    "angle_deg": -21.45,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 20,
+   "s": 0.833,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1616,
+     608
+    ],
+    "end": [
+     1768,
+     512
+    ],
+    "base": [
+     1616,
+     608
+    ],
+    "angle_deg": -32.28,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 21,
+   "s": 0.875,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 22,
+   "s": 0.917,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 23,
+   "s": 0.958,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 24,
+   "s": 1,
+   "W1": {
+    "grip": [
+     504,
+     680
+    ],
+    "end": [
+     760,
+     560
+    ],
+    "base": [
+     504,
+     680
+    ],
+    "angle_deg": -25.11,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1608,
+     576
+    ],
+    "end": [
+     1640,
+     816
+    ],
+    "base": [
+     1608,
+     576
+    ],
+    "angle_deg": 82.41,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 25,
+   "s": 1.042,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 26,
+   "s": 1.083,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 27,
+   "s": 1.125,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 28,
+   "s": 1.167,
+   "W1": {
+    "grip": [
+     360,
+     672
+    ],
+    "end": [
+     640,
+     552
+    ],
+    "base": [
+     360,
+     672
+    ],
+    "angle_deg": -23.2,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1424,
+     432
+    ],
+    "end": [
+     1696,
+     472
+    ],
+    "base": [
+     1424,
+     432
+    ],
+    "angle_deg": 8.37,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 29,
+   "s": 1.208,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 30,
+   "s": 1.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1240,
+     648
+    ],
+    "end": [
+     1008,
+     616
+    ],
+    "base": [
+     1240,
+     648
+    ],
+    "angle_deg": -172.15,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 31,
+   "s": 1.292,
+   "W1": {
+    "grip": [
+     408,
+     664
+    ],
+    "end": [
+     720,
+     552
+    ],
+    "base": [
+     408,
+     664
+    ],
+    "angle_deg": -19.75,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1248,
+     648
+    ],
+    "end": [
+     968,
+     584
+    ],
+    "base": [
+     1248,
+     648
+    ],
+    "angle_deg": -167.12,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 32,
+   "s": 1.333,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 33,
+   "s": 1.375,
+   "W1": {
+    "grip": [
+     448,
+     648
+    ],
+    "end": [
+     752,
+     544
+    ],
+    "base": [
+     448,
+     648
+    ],
+    "angle_deg": -18.89,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1232,
+     624
+    ],
+    "end": [
+     992,
+     456
+    ],
+    "base": [
+     1232,
+     624
+    ],
+    "angle_deg": -145.01,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 34,
+   "s": 1.417,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 35,
+   "s": 1.458,
+   "W1": {
+    "grip": [
+     448,
+     576
+    ],
+    "end": [
+     784,
+     616
+    ],
+    "base": [
+     448,
+     576
+    ],
+    "angle_deg": 6.79,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1224,
+     440
+    ],
+    "end": [
+     1456,
+     288
+    ],
+    "base": [
+     1224,
+     440
+    ],
+    "angle_deg": -33.23,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 36,
+   "s": 1.5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1288,
+     400
+    ],
+    "end": [
+     1560,
+     472
+    ],
+    "base": [
+     1288,
+     400
+    ],
+    "angle_deg": 14.83,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 37,
+   "s": 1.542,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1232,
+     752
+    ],
+    "end": [
+     992,
+     840
+    ],
+    "base": [
+     1232,
+     752
+    ],
+    "angle_deg": 159.86,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 38,
+   "s": 1.583,
+   "W1": {
+    "grip": [
+     608,
+     608
+    ],
+    "end": [
+     352,
+     504
+    ],
+    "base": [
+     608,
+     608
+    ],
+    "angle_deg": -157.89,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 39,
+   "s": 1.625,
+   "W1": {
+    "grip": [
+     624,
+     632
+    ],
+    "end": [
+     288,
+     608
+    ],
+    "base": [
+     624,
+     632
+    ],
+    "angle_deg": -175.91,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 40,
+   "s": 1.667,
+   "W1": {
+    "grip": [
+     616,
+     608
+    ],
+    "end": [
+     280,
+     568
+    ],
+    "base": [
+     616,
+     608
+    ],
+    "angle_deg": -173.21,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1312,
+     624
+    ],
+    "end": [
+     1584,
+     584
+    ],
+    "base": [
+     1312,
+     624
+    ],
+    "angle_deg": -8.37,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 41,
+   "s": 1.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 42,
+   "s": 1.75,
+   "W1": {
+    "grip": [
+     584,
+     576
+    ],
+    "end": [
+     248,
+     616
+    ],
+    "base": [
+     584,
+     576
+    ],
+    "angle_deg": 173.21,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 43,
+   "s": 1.792,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 44,
+   "s": 1.833,
+   "W1": {
+    "grip": [
+     624,
+     464
+    ],
+    "end": [
+     272,
+     496
+    ],
+    "base": [
+     624,
+     464
+    ],
+    "angle_deg": 174.81,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1112,
+     544
+    ],
+    "end": [
+     1360,
+     680
+    ],
+    "base": [
+     1112,
+     544
+    ],
+    "angle_deg": 28.74,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 45,
+   "s": 1.875,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1368,
+     504
+    ],
+    "end": [
+     1232,
+     344
+    ],
+    "base": [
+     1368,
+     504
+    ],
+    "angle_deg": -130.36,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 46,
+   "s": 1.917,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1400,
+     504
+    ],
+    "end": [
+     1576,
+     368
+    ],
+    "base": [
+     1400,
+     504
+    ],
+    "angle_deg": -37.69,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 47,
+   "s": 1.958,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 48,
+   "s": 2,
+   "W1": {
+    "grip": [
+     600,
+     608
+    ],
+    "end": [
+     368,
+     376
+    ],
+    "base": [
+     600,
+     608
+    ],
+    "angle_deg": -135,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 49,
+   "s": 2.042,
+   "W1": {
+    "grip": [
+     600,
+     600
+    ],
+    "end": [
+     376,
+     368
+    ],
+    "base": [
+     600,
+     600
+    ],
+    "angle_deg": -133.99,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1384,
+     432
+    ],
+    "end": [
+     1576,
+     576
+    ],
+    "base": [
+     1384,
+     432
+    ],
+    "angle_deg": 36.87,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 50,
+   "s": 2.083,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 51,
+   "s": 2.125,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 52,
+   "s": 2.167,
+   "W1": {
+    "grip": [
+     608,
+     656
+    ],
+    "end": [
+     400,
+     480
+    ],
+    "base": [
+     608,
+     656
+    ],
+    "angle_deg": -139.76,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1216,
+     440
+    ],
+    "end": [
+     1456,
+     320
+    ],
+    "base": [
+     1216,
+     440
+    ],
+    "angle_deg": -26.57,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 53,
+   "s": 2.208,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1144,
+     720
+    ],
+    "end": [
+     928,
+     752
+    ],
+    "base": [
+     1144,
+     720
+    ],
+    "angle_deg": 171.57,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 54,
+   "s": 2.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 55,
+   "s": 2.292,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 56,
+   "s": 2.333,
+   "W1": {
+    "grip": [
+     672,
+     576
+    ],
+    "end": [
+     368,
+     664
+    ],
+    "base": [
+     672,
+     576
+    ],
+    "angle_deg": 163.86,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1200,
+     584
+    ],
+    "end": [
+     1192,
+     808
+    ],
+    "base": [
+     1200,
+     584
+    ],
+    "angle_deg": 92.05,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 57,
+   "s": 2.375,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 58,
+   "s": 2.417,
+   "W1": {
+    "grip": [
+     672,
+     576
+    ],
+    "end": [
+     368,
+     664
+    ],
+    "base": [
+     672,
+     576
+    ],
+    "angle_deg": 163.86,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 59,
+   "s": 2.458,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1216,
+     488
+    ],
+    "end": [
+     1400,
+     632
+    ],
+    "base": [
+     1216,
+     488
+    ],
+    "angle_deg": 38.05,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 60,
+   "s": 2.5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 61,
+   "s": 2.542,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 62,
+   "s": 2.583,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 63,
+   "s": 2.625,
+   "W1": {
+    "grip": [
+     736,
+     576
+    ],
+    "end": [
+     952,
+     400
+    ],
+    "base": [
+     736,
+     576
+    ],
+    "angle_deg": -39.17,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     856,
+     600
+    ],
+    "end": [
+     808,
+     320
+    ],
+    "base": [
+     856,
+     600
+    ],
+    "angle_deg": -99.73,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 64,
+   "s": 2.667,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 65,
+   "s": 2.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 66,
+   "s": 2.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 67,
+   "s": 2.792,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 68,
+   "s": 2.833,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 69,
+   "s": 2.875,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 70,
+   "s": 2.917,
+   "W1": {
+    "grip": [
+     840,
+     568
+    ],
+    "end": [
+     784,
+     712
+    ],
+    "base": [
+     840,
+     568
+    ],
+    "angle_deg": 111.25,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 71,
+   "s": 2.958,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 72,
+   "s": 3,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 73,
+   "s": 3.042,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 74,
+   "s": 3.083,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 75,
+   "s": 3.125,
+   "W1": {
+    "grip": [
+     864,
+     528
+    ],
+    "end": [
+     760,
+     680
+    ],
+    "base": [
+     864,
+     528
+    ],
+    "angle_deg": 124.38,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     864,
+     544
+    ],
+    "end": [
+     1056,
+     432
+    ],
+    "base": [
+     864,
+     544
+    ],
+    "angle_deg": -30.26,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 76,
+   "s": 3.167,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 77,
+   "s": 3.208,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 78,
+   "s": 3.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 79,
+   "s": 3.292,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 80,
+   "s": 3.333,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 81,
+   "s": 3.375,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 82,
+   "s": 3.417,
+   "W1": {
+    "grip": [
+     640,
+     472
+    ],
+    "end": [
+     432,
+     240
+    ],
+    "base": [
+     640,
+     472
+    ],
+    "angle_deg": -131.88,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1144,
+     432
+    ],
+    "end": [
+     1192,
+     232
+    ],
+    "base": [
+     1144,
+     432
+    ],
+    "angle_deg": -76.5,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 83,
+   "s": 3.458,
+   "W1": {
+    "grip": [
+     624,
+     552
+    ],
+    "end": [
+     400,
+     208
+    ],
+    "base": [
+     624,
+     552
+    ],
+    "angle_deg": -123.07,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1112,
+     592
+    ],
+    "end": [
+     1264,
+     496
+    ],
+    "base": [
+     1112,
+     592
+    ],
+    "angle_deg": -32.28,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 84,
+   "s": 3.5,
+   "W1": {
+    "grip": [
+     624,
+     568
+    ],
+    "end": [
+     384,
+     336
+    ],
+    "base": [
+     624,
+     568
+    ],
+    "angle_deg": -135.97,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1064,
+     664
+    ],
+    "end": [
+     1272,
+     632
+    ],
+    "base": [
+     1064,
+     664
+    ],
+    "angle_deg": -8.75,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 85,
+   "s": 3.542,
+   "W1": {
+    "grip": [
+     600,
+     568
+    ],
+    "end": [
+     384,
+     344
+    ],
+    "base": [
+     600,
+     568
+    ],
+    "angle_deg": -133.96,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     968,
+     656
+    ],
+    "end": [
+     1208,
+     720
+    ],
+    "base": [
+     968,
+     656
+    ],
+    "angle_deg": 14.93,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 86,
+   "s": 3.583,
+   "W1": {
+    "grip": [
+     776,
+     616
+    ],
+    "end": [
+     472,
+     480
+    ],
+    "base": [
+     776,
+     616
+    ],
+    "angle_deg": -155.9,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1112,
+     576
+    ],
+    "end": [
+     1328,
+     688
+    ],
+    "base": [
+     1112,
+     576
+    ],
+    "angle_deg": 27.41,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 87,
+   "s": 3.625,
+   "W1": {
+    "grip": [
+     624,
+     608
+    ],
+    "end": [
+     320,
+     472
+    ],
+    "base": [
+     624,
+     608
+    ],
+    "angle_deg": -155.9,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     960,
+     568
+    ],
+    "end": [
+     1176,
+     680
+    ],
+    "base": [
+     960,
+     568
+    ],
+    "angle_deg": 27.41,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 88,
+   "s": 3.667,
+   "W1": {
+    "grip": [
+     704,
+     616
+    ],
+    "end": [
+     400,
+     480
+    ],
+    "base": [
+     704,
+     616
+    ],
+    "angle_deg": -155.9,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1040,
+     576
+    ],
+    "end": [
+     1256,
+     688
+    ],
+    "base": [
+     1040,
+     576
+    ],
+    "angle_deg": 27.41,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 89,
+   "s": 3.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1088,
+     568
+    ],
+    "end": [
+     1304,
+     608
+    ],
+    "base": [
+     1088,
+     568
+    ],
+    "angle_deg": 10.49,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 90,
+   "s": 3.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 91,
+   "s": 3.792,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 92,
+   "s": 3.833,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1248,
+     520
+    ],
+    "end": [
+     1136,
+     312
+    ],
+    "base": [
+     1248,
+     520
+    ],
+    "angle_deg": -118.3,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 93,
+   "s": 3.875,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 94,
+   "s": 3.917,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 95,
+   "s": 3.958,
+   "W1": {
+    "grip": [
+     696,
+     496
+    ],
+    "end": [
+     416,
+     640
+    ],
+    "base": [
+     696,
+     496
+    ],
+    "angle_deg": 152.78,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 96,
+   "s": 4,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1200,
+     544
+    ],
+    "end": [
+     1224,
+     752
+    ],
+    "base": [
+     1200,
+     544
+    ],
+    "angle_deg": 83.42,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 97,
+   "s": 4.042,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 98,
+   "s": 4.083,
+   "W1": {
+    "grip": [
+     632,
+     416
+    ],
+    "end": [
+     728,
+     152
+    ],
+    "base": [
+     632,
+     416
+    ],
+    "angle_deg": -70.02,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 99,
+   "s": 4.125,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 100,
+   "s": 4.167,
+   "W1": {
+    "grip": [
+     432,
+     576
+    ],
+    "end": [
+     120,
+     576
+    ],
+    "base": [
+     432,
+     576
+    ],
+    "angle_deg": 180,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1120,
+     560
+    ],
+    "end": [
+     1016,
+     744
+    ],
+    "base": [
+     1120,
+     560
+    ],
+    "angle_deg": 119.48,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 101,
+   "s": 4.208,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 102,
+   "s": 4.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 103,
+   "s": 4.292,
+   "W1": {
+    "grip": [
+     440,
+     584
+    ],
+    "end": [
+     136,
+     552
+    ],
+    "base": [
+     440,
+     584
+    ],
+    "angle_deg": -173.99,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 104,
+   "s": 4.333,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1240,
+     464
+    ],
+    "end": [
+     1424,
+     624
+    ],
+    "base": [
+     1240,
+     464
+    ],
+    "angle_deg": 41.01,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 105,
+   "s": 4.375,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 106,
+   "s": 4.417,
+   "W1": {
+    "grip": [
+     688,
+     640
+    ],
+    "end": [
+     352,
+     608
+    ],
+    "base": [
+     688,
+     640
+    ],
+    "angle_deg": -174.56,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1216,
+     408
+    ],
+    "end": [
+     1408,
+     288
+    ],
+    "base": [
+     1216,
+     408
+    ],
+    "angle_deg": -32.01,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 107,
+   "s": 4.458,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 108,
+   "s": 4.5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1112,
+     648
+    ],
+    "end": [
+     952,
+     672
+    ],
+    "base": [
+     1112,
+     648
+    ],
+    "angle_deg": 171.47,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 109,
+   "s": 4.542,
+   "W1": {
+    "grip": [
+     760,
+     656
+    ],
+    "end": [
+     496,
+     632
+    ],
+    "base": [
+     760,
+     656
+    ],
+    "angle_deg": -174.81,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 110,
+   "s": 4.583,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 111,
+   "s": 4.625,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1120,
+     640
+    ],
+    "end": [
+     952,
+     648
+    ],
+    "base": [
+     1120,
+     640
+    ],
+    "angle_deg": 177.27,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 112,
+   "s": 4.667,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 113,
+   "s": 4.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 114,
+   "s": 4.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1248,
+     504
+    ],
+    "end": [
+     1176,
+     448
+    ],
+    "base": [
+     1248,
+     504
+    ],
+    "angle_deg": -142.13,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 115,
+   "s": 4.792,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 116,
+   "s": 4.833,
+   "W1": {
+    "grip": [
+     808,
+     544
+    ],
+    "end": [
+     712,
+     728
+    ],
+    "base": [
+     808,
+     544
+    ],
+    "angle_deg": 117.55,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1256,
+     576
+    ],
+    "end": [
+     1144,
+     544
+    ],
+    "base": [
+     1256,
+     576
+    ],
+    "angle_deg": -164.05,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 117,
+   "s": 4.875,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 118,
+   "s": 4.917,
+   "W1": {
+    "grip": [
+     640,
+     520
+    ],
+    "end": [
+     552,
+     672
+    ],
+    "base": [
+     640,
+     520
+    ],
+    "angle_deg": 120.07,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1240,
+     584
+    ],
+    "end": [
+     1136,
+     568
+    ],
+    "base": [
+     1240,
+     584
+    ],
+    "angle_deg": -171.25,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 119,
+   "s": 4.958,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 120,
+   "s": 5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 121,
+   "s": 5.042,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1328,
+     528
+    ],
+    "end": [
+     1200,
+     456
+    ],
+    "base": [
+     1328,
+     528
+    ],
+    "angle_deg": -150.64,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 122,
+   "s": 5.083,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 123,
+   "s": 5.125,
+   "W1": {
+    "grip": [
+     512,
+     576
+    ],
+    "end": [
+     304,
+     496
+    ],
+    "base": [
+     512,
+     576
+    ],
+    "angle_deg": -158.96,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1288,
+     528
+    ],
+    "end": [
+     1168,
+     512
+    ],
+    "base": [
+     1288,
+     528
+    ],
+    "angle_deg": -172.41,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 124,
+   "s": 5.167,
+   "W1": {
+    "grip": [
+     496,
+     584
+    ],
+    "end": [
+     280,
+     472
+    ],
+    "base": [
+     496,
+     584
+    ],
+    "angle_deg": -152.59,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 125,
+   "s": 5.208,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 126,
+   "s": 5.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1368,
+     496
+    ],
+    "end": [
+     1232,
+     400
+    ],
+    "base": [
+     1368,
+     496
+    ],
+    "angle_deg": -144.78,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 127,
+   "s": 5.292,
+   "W1": {
+    "grip": [
+     552,
+     512
+    ],
+    "end": [
+     288,
+     368
+    ],
+    "base": [
+     552,
+     512
+    ],
+    "angle_deg": -151.39,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1360,
+     488
+    ],
+    "end": [
+     1248,
+     416
+    ],
+    "base": [
+     1360,
+     488
+    ],
+    "angle_deg": -147.26,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 128,
+   "s": 5.333,
+   "W1": {
+    "grip": [
+     568,
+     488
+    ],
+    "end": [
+     328,
+     496
+    ],
+    "base": [
+     568,
+     488
+    ],
+    "angle_deg": 178.09,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1320,
+     560
+    ],
+    "end": [
+     1200,
+     544
+    ],
+    "base": [
+     1320,
+     560
+    ],
+    "angle_deg": -172.41,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 129,
+   "s": 5.375,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 130,
+   "s": 5.417,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 131,
+   "s": 5.458,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     1568,
+     512
+    ],
+    "end": [
+     1464,
+     336
+    ],
+    "base": [
+     1568,
+     512
+    ],
+    "angle_deg": -120.58,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 132,
+   "s": 5.5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 133,
+   "s": 5.542,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 134,
+   "s": 5.583,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 135,
+   "s": 5.625,
+   "W1": {
+    "grip": [
+     504,
+     600
+    ],
+    "end": [
+     776,
+     600
+    ],
+    "base": [
+     504,
+     600
+    ],
+    "angle_deg": 0,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1480,
+     592
+    ],
+    "end": [
+     1424,
+     608
+    ],
+    "base": [
+     1480,
+     592
+    ],
+    "angle_deg": 164.05,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 136,
+   "s": 5.667,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 137,
+   "s": 5.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 138,
+   "s": 5.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 139,
+   "s": 5.792,
+   "W1": {
+    "grip": [
+     472,
+     576
+    ],
+    "end": [
+     752,
+     576
+    ],
+    "base": [
+     472,
+     576
+    ],
+    "angle_deg": 0,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1440,
+     576
+    ],
+    "end": [
+     1200,
+     520
+    ],
+    "base": [
+     1440,
+     576
+    ],
+    "angle_deg": -166.87,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 140,
+   "s": 5.833,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 141,
+   "s": 5.875,
+   "W1": {
+    "grip": [
+     712,
+     608
+    ],
+    "end": [
+     1008,
+     608
+    ],
+    "base": [
+     712,
+     608
+    ],
+    "angle_deg": 0,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1392,
+     592
+    ],
+    "end": [
+     1208,
+     568
+    ],
+    "base": [
+     1392,
+     592
+    ],
+    "angle_deg": -172.57,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 142,
+   "s": 5.917,
+   "W1": {
+    "grip": [
+     864,
+     592
+    ],
+    "end": [
+     1160,
+     592
+    ],
+    "base": [
+     864,
+     592
+    ],
+    "angle_deg": 0,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1392,
+     576
+    ],
+    "end": [
+     1192,
+     576
+    ],
+    "base": [
+     1392,
+     576
+    ],
+    "angle_deg": 180,
+    "state": "开伞或伞面遮挡",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 143,
+   "s": 5.958,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     1304,
+     600
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 144,
+   "s": 6,
+   "W1": {
+    "grip": [
+     1272,
+     544
+    ],
+    "end": [
+     1504,
+     304
+    ],
+    "base": [
+     1272,
+     544
+    ],
+    "angle_deg": -45.97,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 145,
+   "s": 6.042,
+   "W1": {
+    "grip": [
+     1216,
+     640
+    ],
+    "end": [
+     1432,
+     400
+    ],
+    "base": [
+     1216,
+     640
+    ],
+    "angle_deg": -48.01,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 146,
+   "s": 6.083,
+   "W1": {
+    "grip": [
+     1208,
+     600
+    ],
+    "end": [
+     1360,
+     336
+    ],
+    "base": [
+     1208,
+     600
+    ],
+    "angle_deg": -60.07,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     1232,
+     624
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 147,
+   "s": 6.125,
+   "W1": {
+    "grip": [
+     1136,
+     624
+    ],
+    "end": [
+     1296,
+     376
+    ],
+    "base": [
+     1136,
+     624
+    ],
+    "angle_deg": -57.17,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 148,
+   "s": 6.167,
+   "W1": {
+    "grip": [
+     1072,
+     656
+    ],
+    "end": [
+     1232,
+     368
+    ],
+    "base": [
+     1072,
+     656
+    ],
+    "angle_deg": -60.95,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     1112,
+     632
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 149,
+   "s": 6.208,
+   "W1": {
+    "grip": [
+     1024,
+     656
+    ],
+    "end": [
+     1176,
+     376
+    ],
+    "base": [
+     1024,
+     656
+    ],
+    "angle_deg": -61.5,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 150,
+   "s": 6.25,
+   "W1": {
+    "grip": [
+     992,
+     648
+    ],
+    "end": [
+     1160,
+     384
+    ],
+    "base": [
+     992,
+     648
+    ],
+    "angle_deg": -57.53,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 151,
+   "s": 6.292,
+   "W1": {
+    "grip": [
+     976,
+     632
+    ],
+    "end": [
+     1136,
+     368
+    ],
+    "base": [
+     976,
+     632
+    ],
+    "angle_deg": -58.78,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 152,
+   "s": 6.333,
+   "W1": {
+    "grip": [
+     960,
+     608
+    ],
+    "end": [
+     1168,
+     368
+    ],
+    "base": [
+     960,
+     608
+    ],
+    "angle_deg": -49.09,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     976,
+     616
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 153,
+   "s": 6.375,
+   "W1": {
+    "grip": [
+     952,
+     600
+    ],
+    "end": [
+     1176,
+     344
+    ],
+    "base": [
+     952,
+     600
+    ],
+    "angle_deg": -48.81,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 154,
+   "s": 6.417,
+   "W1": {
+    "grip": [
+     952,
+     600
+    ],
+    "end": [
+     1176,
+     344
+    ],
+    "base": [
+     952,
+     600
+    ],
+    "angle_deg": -48.81,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 155,
+   "s": 6.458,
+   "W1": {
+    "grip": [
+     952,
+     600
+    ],
+    "end": [
+     1168,
+     352
+    ],
+    "base": [
+     952,
+     600
+    ],
+    "angle_deg": -48.95,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 156,
+   "s": 6.5,
+   "W1": {
+    "grip": [
+     960,
+     608
+    ],
+    "end": [
+     1192,
+     384
+    ],
+    "base": [
+     960,
+     608
+    ],
+    "angle_deg": -43.99,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     976,
+     600
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 157,
+   "s": 6.542,
+   "W1": {
+    "grip": [
+     968,
+     608
+    ],
+    "end": [
+     1208,
+     392
+    ],
+    "base": [
+     968,
+     608
+    ],
+    "angle_deg": -41.99,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 158,
+   "s": 6.583,
+   "W1": {
+    "grip": [
+     1000,
+     608
+    ],
+    "end": [
+     1248,
+     424
+    ],
+    "base": [
+     1000,
+     608
+    ],
+    "angle_deg": -36.57,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     992,
+     576
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 159,
+   "s": 6.625,
+   "W1": {
+    "grip": [
+     848,
+     456
+    ],
+    "end": [
+     1096,
+     280
+    ],
+    "base": [
+     848,
+     456
+    ],
+    "angle_deg": -35.36,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     1096,
+     576
+    ],
+    "end": [
+     920,
+     544
+    ],
+    "base": [
+     1096,
+     576
+    ],
+    "angle_deg": -169.7,
+    "state": "开伞或伞面遮挡",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 160,
+   "s": 6.667,
+   "W1": {
+    "grip": null,
+    "end": [
+     1024,
+     192
+    ],
+    "base": [
+     1064,
+     392
+    ],
+    "angle_deg": -101.31,
+    "state": "轴向采样",
+    "confidence": "低"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     1088,
+     544
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 161,
+   "s": 6.708,
+   "W1": {
+    "grip": null,
+    "end": [
+     1040,
+     224
+    ],
+    "base": [
+     1072,
+     408
+    ],
+    "angle_deg": -99.87,
+    "state": "轴向采样",
+    "confidence": "低"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     1112,
+     568
+    ],
+    "base": null,
+    "angle_deg": null,
+    "state": "开伞或伞面遮挡",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 162,
+   "s": 6.75,
+   "W1": {
+    "grip": null,
+    "end": [
+     1088,
+     280
+    ],
+    "base": [
+     1312,
+     488
+    ],
+    "angle_deg": -137.12,
+    "state": "轴向采样",
+    "confidence": "低"
+   },
+   "W2": {
+    "grip": [
+     1048,
+     792
+    ],
+    "end": [
+     1192,
+     696
+    ],
+    "base": [
+     1048,
+     792
+    ],
+    "angle_deg": -33.69,
+    "state": "开伞或伞面遮挡",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 163,
+   "s": 6.792,
+   "W1": {
+    "grip": [
+     1280,
+     336
+    ],
+    "end": [
+     1096,
+     72
+    ],
+    "base": [
+     1280,
+     336
+    ],
+    "angle_deg": -124.88,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     992,
+     656
+    ],
+    "end": [
+     1152,
+     568
+    ],
+    "base": [
+     992,
+     656
+    ],
+    "angle_deg": -28.81,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 164,
+   "s": 6.833,
+   "W1": {
+    "grip": [
+     1208,
+     408
+    ],
+    "end": [
+     1088,
+     136
+    ],
+    "base": [
+     1208,
+     408
+    ],
+    "angle_deg": -113.81,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     880,
+     744
+    ],
+    "end": [
+     1112,
+     656
+    ],
+    "base": [
+     880,
+     744
+    ],
+    "angle_deg": -20.77,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 165,
+   "s": 6.875,
+   "W1": {
+    "grip": [
+     1200,
+     312
+    ],
+    "end": [
+     1056,
+     40
+    ],
+    "base": [
+     1200,
+     312
+    ],
+    "angle_deg": -117.9,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 166,
+   "s": 6.917,
+   "W1": {
+    "grip": [
+     1184,
+     336
+    ],
+    "end": [
+     1096,
+     120
+    ],
+    "base": [
+     1184,
+     336
+    ],
+    "angle_deg": -112.17,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 167,
+   "s": 6.958,
+   "W1": {
+    "grip": [
+     1184,
+     272
+    ],
+    "end": [
+     1112,
+     80
+    ],
+    "base": [
+     1184,
+     272
+    ],
+    "angle_deg": -110.56,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     776,
+     624
+    ],
+    "end": [
+     976,
+     536
+    ],
+    "base": [
+     776,
+     624
+    ],
+    "angle_deg": -23.75,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 168,
+   "s": 7,
+   "W1": {
+    "grip": [
+     1256,
+     192
+    ],
+    "end": [
+     1376,
+     112
+    ],
+    "base": [
+     1256,
+     192
+    ],
+    "angle_deg": -33.69,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 169,
+   "s": 7.042,
+   "W1": {
+    "grip": [
+     1248,
+     216
+    ],
+    "end": [
+     1384,
+     168
+    ],
+    "base": [
+     1248,
+     216
+    ],
+    "angle_deg": -19.44,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 170,
+   "s": 7.083,
+   "W1": {
+    "grip": [
+     1184,
+     208
+    ],
+    "end": [
+     1408,
+     88
+    ],
+    "base": [
+     1184,
+     208
+    ],
+    "angle_deg": -28.18,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     752,
+     632
+    ],
+    "end": [
+     928,
+     528
+    ],
+    "base": [
+     752,
+     632
+    ],
+    "angle_deg": -30.58,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 171,
+   "s": 7.125,
+   "W1": {
+    "grip": [
+     1216,
+     216
+    ],
+    "end": [
+     1432,
+     88
+    ],
+    "base": [
+     1216,
+     216
+    ],
+    "angle_deg": -30.65,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     712,
+     656
+    ],
+    "end": [
+     856,
+     480
+    ],
+    "base": [
+     712,
+     656
+    ],
+    "angle_deg": -50.71,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 172,
+   "s": 7.167,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     576,
+     824
+    ],
+    "end": [
+     344,
+     792
+    ],
+    "base": [
+     576,
+     824
+    ],
+    "angle_deg": -172.15,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 173,
+   "s": 7.208,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     608,
+     760
+    ],
+    "end": [
+     360,
+     736
+    ],
+    "base": [
+     608,
+     760
+    ],
+    "angle_deg": -174.47,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 174,
+   "s": 7.25,
+   "W1": {
+    "grip": [
+     1504,
+     512
+    ],
+    "end": [
+     1584,
+     456
+    ],
+    "base": [
+     1504,
+     512
+    ],
+    "angle_deg": -34.99,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     576,
+     856
+    ],
+    "end": [
+     304,
+     888
+    ],
+    "base": [
+     576,
+     856
+    ],
+    "angle_deg": 173.29,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 175,
+   "s": 7.292,
+   "W1": {
+    "grip": [
+     1512,
+     488
+    ],
+    "end": [
+     1600,
+     360
+    ],
+    "base": [
+     1512,
+     488
+    ],
+    "angle_deg": -55.49,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     536,
+     848
+    ],
+    "end": [
+     328,
+     880
+    ],
+    "base": [
+     536,
+     848
+    ],
+    "angle_deg": 171.25,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 176,
+   "s": 7.333,
+   "W1": {
+    "grip": [
+     1512,
+     488
+    ],
+    "end": [
+     1608,
+     336
+    ],
+    "base": [
+     1512,
+     488
+    ],
+    "angle_deg": -57.72,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     560,
+     832
+    ],
+    "end": [
+     352,
+     872
+    ],
+    "base": [
+     560,
+     832
+    ],
+    "angle_deg": 169.11,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 177,
+   "s": 7.375,
+   "W1": {
+    "grip": [
+     1512,
+     488
+    ],
+    "end": [
+     1616,
+     328
+    ],
+    "base": [
+     1512,
+     488
+    ],
+    "angle_deg": -56.98,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     600,
+     840
+    ],
+    "end": [
+     416,
+     864
+    ],
+    "base": [
+     600,
+     840
+    ],
+    "angle_deg": 172.57,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 178,
+   "s": 7.417,
+   "W1": {
+    "grip": [
+     1544,
+     512
+    ],
+    "end": [
+     1632,
+     264
+    ],
+    "base": [
+     1544,
+     512
+    ],
+    "angle_deg": -70.46,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     688,
+     800
+    ],
+    "end": [
+     496,
+     848
+    ],
+    "base": [
+     688,
+     800
+    ],
+    "angle_deg": 165.96,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 179,
+   "s": 7.458,
+   "W1": {
+    "grip": [
+     1560,
+     656
+    ],
+    "end": [
+     1552,
+     384
+    ],
+    "base": [
+     1560,
+     656
+    ],
+    "angle_deg": -91.68,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     784,
+     696
+    ],
+    "end": [
+     704,
+     848
+    ],
+    "base": [
+     784,
+     696
+    ],
+    "angle_deg": 117.76,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 180,
+   "s": 7.5,
+   "W1": {
+    "grip": [
+     1544,
+     736
+    ],
+    "end": [
+     1648,
+     736
+    ],
+    "base": [
+     1544,
+     736
+    ],
+    "angle_deg": 0,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     808,
+     696
+    ],
+    "end": [
+     728,
+     840
+    ],
+    "base": [
+     808,
+     696
+    ],
+    "angle_deg": 119.05,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 181,
+   "s": 7.542,
+   "W1": {
+    "grip": [
+     1544,
+     736
+    ],
+    "end": [
+     1648,
+     736
+    ],
+    "base": [
+     1544,
+     736
+    ],
+    "angle_deg": 0,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     784,
+     648
+    ],
+    "end": [
+     856,
+     832
+    ],
+    "base": [
+     784,
+     648
+    ],
+    "angle_deg": 68.63,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 182,
+   "s": 7.583,
+   "W1": {
+    "grip": [
+     1520,
+     728
+    ],
+    "end": [
+     1640,
+     792
+    ],
+    "base": [
+     1520,
+     728
+    ],
+    "angle_deg": 28.07,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     464,
+     688
+    ],
+    "end": [
+     320,
+     720
+    ],
+    "base": [
+     464,
+     688
+    ],
+    "angle_deg": 167.47,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 183,
+   "s": 7.625,
+   "W1": {
+    "grip": [
+     1504,
+     712
+    ],
+    "end": [
+     1632,
+     808
+    ],
+    "base": [
+     1504,
+     712
+    ],
+    "angle_deg": 36.87,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     400,
+     720
+    ],
+    "end": [
+     560,
+     816
+    ],
+    "base": [
+     400,
+     720
+    ],
+    "angle_deg": 30.96,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 184,
+   "s": 7.667,
+   "W1": {
+    "grip": [
+     1504,
+     688
+    ],
+    "end": [
+     1624,
+     736
+    ],
+    "base": [
+     1504,
+     688
+    ],
+    "angle_deg": 21.8,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     496,
+     712
+    ],
+    "end": [
+     608,
+     544
+    ],
+    "base": [
+     496,
+     712
+    ],
+    "angle_deg": -56.31,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 185,
+   "s": 7.708,
+   "W1": {
+    "grip": [
+     1504,
+     688
+    ],
+    "end": [
+     1624,
+     736
+    ],
+    "base": [
+     1504,
+     688
+    ],
+    "angle_deg": 21.8,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     496,
+     712
+    ],
+    "end": [
+     344,
+     544
+    ],
+    "base": [
+     496,
+     712
+    ],
+    "angle_deg": -132.14,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 186,
+   "s": 7.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 187,
+   "s": 7.792,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     432,
+     544
+    ],
+    "end": [
+     448,
+     328
+    ],
+    "base": [
+     432,
+     544
+    ],
+    "angle_deg": -85.76,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 188,
+   "s": 7.833,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     392,
+     568
+    ],
+    "end": [
+     560,
+     640
+    ],
+    "base": [
+     392,
+     568
+    ],
+    "angle_deg": 23.2,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 189,
+   "s": 7.875,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 190,
+   "s": 7.917,
+   "W1": {
+    "grip": [
+     1512,
+     696
+    ],
+    "end": [
+     1616,
+     760
+    ],
+    "base": [
+     1512,
+     696
+    ],
+    "angle_deg": 31.61,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     368,
+     544
+    ],
+    "end": [
+     208,
+     608
+    ],
+    "base": [
+     368,
+     544
+    ],
+    "angle_deg": 158.2,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 191,
+   "s": 7.958,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     512,
+     504
+    ],
+    "base": [
+     640,
+     568
+    ],
+    "angle_deg": -153.43,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     320,
+     664
+    ],
+    [
+     440,
+     752
+    ],
+    [
+     688,
+     688
+    ],
+    [
+     640,
+     568
+    ]
+   ]
+  },
+  {
+   "f": 192,
+   "s": 8,
+   "W1": {
+    "grip": [
+     1480,
+     640
+    ],
+    "end": [
+     1608,
+     664
+    ],
+    "base": [
+     1480,
+     640
+    ],
+    "angle_deg": 10.62,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     872,
+     536
+    ],
+    "base": [
+     864,
+     640
+    ],
+    "angle_deg": -85.6,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     288,
+     616
+    ],
+    [
+     360,
+     752
+    ],
+    [
+     800,
+     712
+    ],
+    [
+     864,
+     640
+    ]
+   ]
+  },
+  {
+   "f": 193,
+   "s": 8.042,
+   "W1": {
+    "grip": [
+     1328,
+     648
+    ],
+    "end": [
+     1576,
+     664
+    ],
+    "base": [
+     1328,
+     648
+    ],
+    "angle_deg": 3.69,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     1184,
+     576
+    ],
+    "base": [
+     1032,
+     624
+    ],
+    "angle_deg": -17.53,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     248,
+     600
+    ],
+    [
+     240,
+     736
+    ],
+    [
+     928,
+     696
+    ],
+    [
+     1032,
+     624
+    ]
+   ]
+  },
+  {
+   "f": 194,
+   "s": 8.083,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     1208,
+     360
+    ],
+    "base": [
+     1120,
+     464
+    ],
+    "angle_deg": -49.76,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     248,
+     648
+    ],
+    [
+     288,
+     792
+    ],
+    [
+     896,
+     736
+    ],
+    [
+     1120,
+     464
+    ]
+   ]
+  },
+  {
+   "f": 195,
+   "s": 8.125,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     968,
+     184
+    ],
+    "base": [
+     1104,
+     280
+    ],
+    "angle_deg": -144.78,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     216,
+     584
+    ],
+    [
+     120,
+     664
+    ],
+    [
+     904,
+     656
+    ],
+    [
+     1104,
+     280
+    ]
+   ]
+  },
+  {
+   "f": 196,
+   "s": 8.167,
+   "W1": {
+    "grip": [
+     1272,
+     680
+    ],
+    "end": [
+     1480,
+     624
+    ],
+    "base": [
+     1272,
+     680
+    ],
+    "angle_deg": -15.07,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     936,
+     240
+    ],
+    "base": [
+     1056,
+     152
+    ],
+    "angle_deg": 143.75,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     216,
+     624
+    ],
+    [
+     112,
+     704
+    ],
+    [
+     896,
+     624
+    ],
+    [
+     1056,
+     152
+    ]
+   ]
+  },
+  {
+   "f": 197,
+   "s": 8.208,
+   "W1": {
+    "grip": [
+     1264,
+     672
+    ],
+    "end": [
+     1488,
+     640
+    ],
+    "base": [
+     1264,
+     672
+    ],
+    "angle_deg": -8.13,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     832,
+     264
+    ],
+    "base": [
+     968,
+     152
+    ],
+    "angle_deg": 140.53,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 198,
+   "s": 8.25,
+   "W1": {
+    "grip": [
+     1264,
+     672
+    ],
+    "end": [
+     1504,
+     640
+    ],
+    "base": [
+     1264,
+     672
+    ],
+    "angle_deg": -7.59,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     832,
+     264
+    ],
+    "base": [
+     960,
+     184
+    ],
+    "angle_deg": 147.99,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 199,
+   "s": 8.292,
+   "W1": {
+    "grip": [
+     1288,
+     656
+    ],
+    "end": [
+     1528,
+     608
+    ],
+    "base": [
+     1288,
+     656
+    ],
+    "angle_deg": -11.31,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     896,
+     112
+    ],
+    "base": [
+     880,
+     272
+    ],
+    "angle_deg": -84.29,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     216,
+     632
+    ],
+    [
+     160,
+     720
+    ],
+    [
+     648,
+     592
+    ],
+    [
+     880,
+     272
+    ]
+   ]
+  },
+  {
+   "f": 200,
+   "s": 8.333,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     880,
+     112
+    ],
+    "base": [
+     896,
+     264
+    ],
+    "angle_deg": -96.01,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 201,
+   "s": 8.375,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     832,
+     168
+    ],
+    "base": [
+     880,
+     320
+    ],
+    "angle_deg": -107.53,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 202,
+   "s": 8.417,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     840,
+     192
+    ],
+    "base": [
+     864,
+     352
+    ],
+    "angle_deg": -98.53,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": null
+  },
+  {
+   "f": 203,
+   "s": 8.458,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": [
+     832,
+     272
+    ],
+    "base": [
+     768,
+     408
+    ],
+    "angle_deg": -64.8,
+    "state": "线端锥形物，身份待核",
+    "confidence": "低"
+   },
+   "L1a": [
+    [
+     304,
+     656
+    ],
+    [
+     408,
+     784
+    ],
+    [
+     608,
+     600
+    ],
+    [
+     768,
+     408
+    ]
+   ]
+  },
+  {
+   "f": 204,
+   "s": 8.5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     504,
+     584
+    ],
+    "end": [
+     688,
+     496
+    ],
+    "base": [
+     504,
+     584
+    ],
+    "angle_deg": -25.56,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 205,
+   "s": 8.542,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     528,
+     456
+    ],
+    "end": [
+     648,
+     328
+    ],
+    "base": [
+     528,
+     456
+    ],
+    "angle_deg": -46.85,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 206,
+   "s": 8.583,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     488,
+     448
+    ],
+    "end": [
+     512,
+     312
+    ],
+    "base": [
+     488,
+     448
+    ],
+    "angle_deg": -79.99,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 207,
+   "s": 8.625,
+   "W1": {
+    "grip": [
+     1152,
+     648
+    ],
+    "end": [
+     960,
+     712
+    ],
+    "base": [
+     1152,
+     648
+    ],
+    "angle_deg": 161.57,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     504,
+     440
+    ],
+    "end": [
+     504,
+     296
+    ],
+    "base": [
+     504,
+     440
+    ],
+    "angle_deg": -90,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 208,
+   "s": 8.667,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 209,
+   "s": 8.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 210,
+   "s": 8.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     528,
+     448
+    ],
+    "end": [
+     496,
+     264
+    ],
+    "base": [
+     528,
+     448
+    ],
+    "angle_deg": -99.87,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 211,
+   "s": 8.792,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 212,
+   "s": 8.833,
+   "W1": {
+    "grip": [
+     1176,
+     616
+    ],
+    "end": [
+     1408,
+     384
+    ],
+    "base": [
+     1176,
+     616
+    ],
+    "angle_deg": -45,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     528,
+     448
+    ],
+    "end": [
+     416,
+     280
+    ],
+    "base": [
+     528,
+     448
+    ],
+    "angle_deg": -123.69,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 213,
+   "s": 8.875,
+   "W1": {
+    "grip": [
+     1184,
+     616
+    ],
+    "end": [
+     1416,
+     488
+    ],
+    "base": [
+     1184,
+     616
+    ],
+    "angle_deg": -28.89,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 214,
+   "s": 8.917,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 215,
+   "s": 8.958,
+   "W1": {
+    "grip": [
+     1168,
+     632
+    ],
+    "end": [
+     1496,
+     544
+    ],
+    "base": [
+     1168,
+     632
+    ],
+    "angle_deg": -15.02,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     648,
+     360
+    ],
+    "end": [
+     456,
+     200
+    ],
+    "base": [
+     648,
+     360
+    ],
+    "angle_deg": -140.19,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 216,
+   "s": 9,
+   "W1": {
+    "grip": [
+     1088,
+     520
+    ],
+    "end": [
+     1400,
+     640
+    ],
+    "base": [
+     1088,
+     520
+    ],
+    "angle_deg": 21.04,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 217,
+   "s": 9.042,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 218,
+   "s": 9.083,
+   "W1": {
+    "grip": [
+     1024,
+     464
+    ],
+    "end": [
+     1320,
+     672
+    ],
+    "base": [
+     1024,
+     464
+    ],
+    "angle_deg": 35.1,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 219,
+   "s": 9.125,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 220,
+   "s": 9.167,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": [
+     704,
+     376
+    ],
+    "end": [
+     504,
+     192
+    ],
+    "base": [
+     704,
+     376
+    ],
+    "angle_deg": -137.39,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 221,
+   "s": 9.208,
+   "W1": {
+    "grip": [
+     1008,
+     472
+    ],
+    "end": [
+     1184,
+     832
+    ],
+    "base": [
+     1008,
+     472
+    ],
+    "angle_deg": 63.95,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 222,
+   "s": 9.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 223,
+   "s": 9.292,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 224,
+   "s": 9.333,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "无可靠轴向采样",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 225,
+   "s": 9.375,
+   "W1": {
+    "grip": [
+     1032,
+     464
+    ],
+    "end": [
+     1208,
+     832
+    ],
+    "base": [
+     1032,
+     464
+    ],
+    "angle_deg": 64.44,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "W2": {
+    "grip": [
+     728,
+     400
+    ],
+    "end": [
+     520,
+     192
+    ],
+    "base": [
+     728,
+     400
+    ],
+    "angle_deg": -135,
+    "state": "轴向采样",
+    "confidence": "中"
+   },
+   "L1a": null
+  },
+  {
+   "f": 226,
+   "s": 9.417,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 227,
+   "s": 9.458,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 228,
+   "s": 9.5,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 229,
+   "s": 9.542,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 230,
+   "s": 9.583,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 231,
+   "s": 9.625,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 232,
+   "s": 9.667,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 233,
+   "s": 9.708,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 234,
+   "s": 9.75,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 235,
+   "s": 9.792,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 236,
+   "s": 9.833,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 237,
+   "s": 9.875,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 238,
+   "s": 9.917,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 239,
+   "s": 9.958,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 240,
+   "s": 10,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 241,
+   "s": 10.042,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 242,
+   "s": 10.083,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 243,
+   "s": 10.125,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 244,
+   "s": 10.167,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 245,
+   "s": 10.208,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 246,
+   "s": 10.25,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 247,
+   "s": 10.292,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 248,
+   "s": 10.333,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 249,
+   "s": 10.375,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 250,
+   "s": 10.417,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  },
+  {
+   "f": 251,
+   "s": 10.458,
+   "W1": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "W2": {
+    "grip": null,
+    "end": null,
+    "base": null,
+    "angle_deg": null,
+    "state": "unknown",
+    "confidence": "unknown"
+   },
+   "L1a": null
+  }
+ ]
+}

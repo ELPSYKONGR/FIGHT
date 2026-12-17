@@ -1,0 +1,2596 @@
+{
+ "origin": "F24 中央放射纹 (904,464)，原图 px，向右向下。xy 为该标志估计位置，scale 为相对 F24 尺度。不可当作三维相机。",
+ "method": "480×240 参考图中蓝灰纹理点集做多尺度平移匹配。得分为匹配点占比，低于 0.50 或原始尺度低于 0.80 留空。遮挡、非均匀缩放、暗角处不确定。",
+ "frames": [
+  {
+   "f": 0,
+   "s": 0,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 1,
+   "s": 0.042,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 2,
+   "s": 0.083,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 3,
+   "s": 0.125,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 4,
+   "s": 0.167,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 5,
+   "s": 0.208,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 6,
+   "s": 0.25,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.167
+  },
+  {
+   "f": 7,
+   "s": 0.292,
+   "xy": [
+    928,
+    472
+   ],
+   "scale": 1.283,
+   "confidence": "中",
+   "score": 0.778
+  },
+  {
+   "f": 8,
+   "s": 0.333,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.685
+  },
+  {
+   "f": 9,
+   "s": 0.375,
+   "xy": [
+    932,
+    476
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.842
+  },
+  {
+   "f": 10,
+   "s": 0.417,
+   "xy": [
+    932,
+    480
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.897
+  },
+  {
+   "f": 11,
+   "s": 0.458,
+   "xy": [
+    936,
+    480
+   ],
+   "scale": 1.071,
+   "confidence": "中",
+   "score": 0.768
+  },
+  {
+   "f": 12,
+   "s": 0.5,
+   "xy": [
+    936,
+    480
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.778
+  },
+  {
+   "f": 13,
+   "s": 0.542,
+   "xy": [
+    936,
+    476
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.877
+  },
+  {
+   "f": 14,
+   "s": 0.583,
+   "xy": [
+    936,
+    476
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.911
+  },
+  {
+   "f": 15,
+   "s": 0.625,
+   "xy": [
+    940,
+    476
+   ],
+   "scale": 0.98,
+   "confidence": "中",
+   "score": 0.931
+  },
+  {
+   "f": 16,
+   "s": 0.667,
+   "xy": [
+    940,
+    476
+   ],
+   "scale": 0.96,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 17,
+   "s": 0.708,
+   "xy": [
+    940,
+    476
+   ],
+   "scale": 0.96,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 18,
+   "s": 0.75,
+   "xy": [
+    940,
+    476
+   ],
+   "scale": 0.97,
+   "confidence": "中",
+   "score": 0.985
+  },
+  {
+   "f": 19,
+   "s": 0.792,
+   "xy": [
+    936,
+    476
+   ],
+   "scale": 0.98,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 20,
+   "s": 0.833,
+   "xy": [
+    936,
+    476
+   ],
+   "scale": 0.98,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 21,
+   "s": 0.875,
+   "xy": [
+    932,
+    472
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.995
+  },
+  {
+   "f": 22,
+   "s": 0.917,
+   "xy": [
+    924,
+    472
+   ],
+   "scale": 0.98,
+   "confidence": "中",
+   "score": 0.985
+  },
+  {
+   "f": 23,
+   "s": 0.958,
+   "xy": [
+    916,
+    468
+   ],
+   "scale": 0.98,
+   "confidence": "中",
+   "score": 0.985
+  },
+  {
+   "f": 24,
+   "s": 1,
+   "xy": [
+    904,
+    464
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 1
+  },
+  {
+   "f": 25,
+   "s": 1.042,
+   "xy": [
+    888,
+    460
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.99
+  },
+  {
+   "f": 26,
+   "s": 1.083,
+   "xy": [
+    860,
+    452
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 27,
+   "s": 1.125,
+   "xy": [
+    816,
+    436
+   ],
+   "scale": 1.071,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 28,
+   "s": 1.167,
+   "xy": [
+    756,
+    416
+   ],
+   "scale": 1.081,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 29,
+   "s": 1.208,
+   "xy": [
+    700,
+    396
+   ],
+   "scale": 1.061,
+   "confidence": "中",
+   "score": 0.911
+  },
+  {
+   "f": 30,
+   "s": 1.25,
+   "xy": [
+    656,
+    384
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 31,
+   "s": 1.292,
+   "xy": [
+    636,
+    380
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 32,
+   "s": 1.333,
+   "xy": [
+    624,
+    376
+   ],
+   "scale": 1.232,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 33,
+   "s": 1.375,
+   "xy": [
+    620,
+    372
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.931
+  },
+  {
+   "f": 34,
+   "s": 1.417,
+   "xy": [
+    616,
+    372
+   ],
+   "scale": 1.232,
+   "confidence": "中",
+   "score": 0.911
+  },
+  {
+   "f": 35,
+   "s": 1.458,
+   "xy": [
+    616,
+    372
+   ],
+   "scale": 1.202,
+   "confidence": "中",
+   "score": 0.897
+  },
+  {
+   "f": 36,
+   "s": 1.5,
+   "xy": [
+    612,
+    372
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.921
+  },
+  {
+   "f": 37,
+   "s": 1.542,
+   "xy": [
+    608,
+    408
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.729
+  },
+  {
+   "f": 38,
+   "s": 1.583,
+   "xy": [
+    612,
+    360
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 39,
+   "s": 1.625,
+   "xy": [
+    604,
+    384
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 40,
+   "s": 1.667,
+   "xy": [
+    592,
+    356
+   ],
+   "scale": 1.232,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 41,
+   "s": 1.708,
+   "xy": [
+    580,
+    356
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 42,
+   "s": 1.75,
+   "xy": [
+    560,
+    360
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.926
+  },
+  {
+   "f": 43,
+   "s": 1.792,
+   "xy": [
+    548,
+    352
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.921
+  },
+  {
+   "f": 44,
+   "s": 1.833,
+   "xy": [
+    528,
+    352
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.926
+  },
+  {
+   "f": 45,
+   "s": 1.875,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.586
+  },
+  {
+   "f": 46,
+   "s": 1.917,
+   "xy": [
+    524,
+    340
+   ],
+   "scale": 1.172,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 47,
+   "s": 1.958,
+   "xy": [
+    520,
+    344
+   ],
+   "scale": 1.232,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 48,
+   "s": 2,
+   "xy": [
+    516,
+    352
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.931
+  },
+  {
+   "f": 49,
+   "s": 2.042,
+   "xy": [
+    520,
+    344
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 50,
+   "s": 2.083,
+   "xy": [
+    520,
+    344
+   ],
+   "scale": 1.232,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 51,
+   "s": 2.125,
+   "xy": [
+    524,
+    344
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 52,
+   "s": 2.167,
+   "xy": [
+    540,
+    344
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 53,
+   "s": 2.208,
+   "xy": [
+    548,
+    360
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.931
+  },
+  {
+   "f": 54,
+   "s": 2.25,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.463
+  },
+  {
+   "f": 55,
+   "s": 2.292,
+   "xy": [
+    552,
+    344
+   ],
+   "scale": 1.232,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 56,
+   "s": 2.333,
+   "xy": [
+    556,
+    344
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 57,
+   "s": 2.375,
+   "xy": [
+    564,
+    344
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 58,
+   "s": 2.417,
+   "xy": [
+    564,
+    340
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 59,
+   "s": 2.458,
+   "xy": [
+    596,
+    348
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 60,
+   "s": 2.5,
+   "xy": [
+    632,
+    396
+   ],
+   "scale": 1.232,
+   "confidence": "中",
+   "score": 0.7
+  },
+  {
+   "f": 61,
+   "s": 2.542,
+   "xy": [
+    664,
+    320
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.862
+  },
+  {
+   "f": 62,
+   "s": 2.583,
+   "xy": [
+    676,
+    344
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.862
+  },
+  {
+   "f": 63,
+   "s": 2.625,
+   "xy": [
+    684,
+    340
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.872
+  },
+  {
+   "f": 64,
+   "s": 2.667,
+   "xy": [
+    696,
+    340
+   ],
+   "scale": 1.242,
+   "confidence": "中",
+   "score": 0.862
+  },
+  {
+   "f": 65,
+   "s": 2.708,
+   "xy": [
+    700,
+    344
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.901
+  },
+  {
+   "f": 66,
+   "s": 2.75,
+   "xy": [
+    708,
+    344
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.911
+  },
+  {
+   "f": 67,
+   "s": 2.792,
+   "xy": [
+    708,
+    348
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.911
+  },
+  {
+   "f": 68,
+   "s": 2.833,
+   "xy": [
+    708,
+    344
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.926
+  },
+  {
+   "f": 69,
+   "s": 2.875,
+   "xy": [
+    704,
+    344
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.916
+  },
+  {
+   "f": 70,
+   "s": 2.917,
+   "xy": [
+    700,
+    352
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 71,
+   "s": 2.958,
+   "xy": [
+    700,
+    344
+   ],
+   "scale": 1.172,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 72,
+   "s": 3,
+   "xy": [
+    692,
+    348
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.946
+  },
+  {
+   "f": 73,
+   "s": 3.042,
+   "xy": [
+    692,
+    352
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 74,
+   "s": 3.083,
+   "xy": [
+    692,
+    352
+   ],
+   "scale": 1.172,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 75,
+   "s": 3.125,
+   "xy": [
+    684,
+    352
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 76,
+   "s": 3.167,
+   "xy": [
+    680,
+    360
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 77,
+   "s": 3.208,
+   "xy": [
+    676,
+    360
+   ],
+   "scale": 1.172,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 78,
+   "s": 3.25,
+   "xy": [
+    656,
+    368
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 79,
+   "s": 3.292,
+   "xy": [
+    596,
+    392
+   ],
+   "scale": 1.131,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 80,
+   "s": 3.333,
+   "xy": [
+    528,
+    384
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 81,
+   "s": 3.375,
+   "xy": [
+    480,
+    436
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 82,
+   "s": 3.417,
+   "xy": [
+    436,
+    352
+   ],
+   "scale": 1.081,
+   "confidence": "中",
+   "score": 0.808
+  },
+  {
+   "f": 83,
+   "s": 3.458,
+   "xy": [
+    408,
+    376
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.887
+  },
+  {
+   "f": 84,
+   "s": 3.5,
+   "xy": [
+    384,
+    368
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 85,
+   "s": 3.542,
+   "xy": [
+    360,
+    364
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 86,
+   "s": 3.583,
+   "xy": [
+    460,
+    372
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 87,
+   "s": 3.625,
+   "xy": [
+    304,
+    364
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.941
+  },
+  {
+   "f": 88,
+   "s": 3.667,
+   "xy": [
+    380,
+    368
+   ],
+   "scale": 1.172,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 89,
+   "s": 3.708,
+   "xy": [
+    324,
+    372
+   ],
+   "scale": 1.081,
+   "confidence": "中",
+   "score": 0.941
+  },
+  {
+   "f": 90,
+   "s": 3.75,
+   "xy": [
+    332,
+    368
+   ],
+   "scale": 1.111,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 91,
+   "s": 3.792,
+   "xy": [
+    324,
+    364
+   ],
+   "scale": 1.141,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 92,
+   "s": 3.833,
+   "xy": [
+    320,
+    360
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 93,
+   "s": 3.875,
+   "xy": [
+    312,
+    356
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 94,
+   "s": 3.917,
+   "xy": [
+    308,
+    352
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.946
+  },
+  {
+   "f": 95,
+   "s": 3.958,
+   "xy": [
+    312,
+    348
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 96,
+   "s": 4,
+   "xy": [
+    312,
+    340
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.906
+  },
+  {
+   "f": 97,
+   "s": 4.042,
+   "xy": [
+    312,
+    336
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 98,
+   "s": 4.083,
+   "xy": [
+    320,
+    332
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 99,
+   "s": 4.125,
+   "xy": [
+    336,
+    332
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.857
+  },
+  {
+   "f": 100,
+   "s": 4.167,
+   "xy": [
+    352,
+    328
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 101,
+   "s": 4.208,
+   "xy": [
+    368,
+    328
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 102,
+   "s": 4.25,
+   "xy": [
+    384,
+    332
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 103,
+   "s": 4.292,
+   "xy": [
+    404,
+    336
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 104,
+   "s": 4.333,
+   "xy": [
+    436,
+    344
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 105,
+   "s": 4.375,
+   "xy": [
+    476,
+    360
+   ],
+   "scale": 1.081,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 106,
+   "s": 4.417,
+   "xy": [
+    508,
+    356
+   ],
+   "scale": 1.101,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 107,
+   "s": 4.458,
+   "xy": [
+    548,
+    352
+   ],
+   "scale": 1.071,
+   "confidence": "中",
+   "score": 0.892
+  },
+  {
+   "f": 108,
+   "s": 4.5,
+   "xy": [
+    632,
+    412
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.887
+  },
+  {
+   "f": 109,
+   "s": 4.542,
+   "xy": [
+    688,
+    444
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.887
+  },
+  {
+   "f": 110,
+   "s": 4.583,
+   "xy": [
+    716,
+    456
+   ],
+   "scale": 0.899,
+   "confidence": "中",
+   "score": 0.892
+  },
+  {
+   "f": 111,
+   "s": 4.625,
+   "xy": [
+    740,
+    460
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.857
+  },
+  {
+   "f": 112,
+   "s": 4.667,
+   "xy": [
+    752,
+    456
+   ],
+   "scale": 0.929,
+   "confidence": "低",
+   "score": 0.596
+  },
+  {
+   "f": 113,
+   "s": 4.708,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.187
+  },
+  {
+   "f": 114,
+   "s": 4.75,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.365
+  },
+  {
+   "f": 115,
+   "s": 4.792,
+   "xy": [
+    764,
+    448
+   ],
+   "scale": 0.818,
+   "confidence": "中",
+   "score": 0.645
+  },
+  {
+   "f": 116,
+   "s": 4.833,
+   "xy": [
+    780,
+    424
+   ],
+   "scale": 0.889,
+   "confidence": "中",
+   "score": 0.68
+  },
+  {
+   "f": 117,
+   "s": 4.875,
+   "xy": [
+    780,
+    424
+   ],
+   "scale": 0.879,
+   "confidence": "中",
+   "score": 0.714
+  },
+  {
+   "f": 118,
+   "s": 4.917,
+   "xy": [
+    772,
+    416
+   ],
+   "scale": 0.899,
+   "confidence": "中",
+   "score": 0.803
+  },
+  {
+   "f": 119,
+   "s": 4.958,
+   "xy": [
+    756,
+    404
+   ],
+   "scale": 0.909,
+   "confidence": "中",
+   "score": 0.828
+  },
+  {
+   "f": 120,
+   "s": 5,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.182
+  },
+  {
+   "f": 121,
+   "s": 5.042,
+   "xy": [
+    720,
+    368
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 122,
+   "s": 5.083,
+   "xy": [
+    708,
+    356
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 123,
+   "s": 5.125,
+   "xy": [
+    696,
+    348
+   ],
+   "scale": 1.04,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 124,
+   "s": 5.167,
+   "xy": [
+    680,
+    348
+   ],
+   "scale": 1.04,
+   "confidence": "中",
+   "score": 0.985
+  },
+  {
+   "f": 125,
+   "s": 5.208,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.138
+  },
+  {
+   "f": 126,
+   "s": 5.25,
+   "xy": [
+    704,
+    360
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.813
+  },
+  {
+   "f": 127,
+   "s": 5.292,
+   "xy": [
+    728,
+    368
+   ],
+   "scale": 1.04,
+   "confidence": "中",
+   "score": 0.985
+  },
+  {
+   "f": 128,
+   "s": 5.333,
+   "xy": [
+    736,
+    368
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.931
+  },
+  {
+   "f": 129,
+   "s": 5.375,
+   "xy": [
+    744,
+    368
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 130,
+   "s": 5.417,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.148
+  },
+  {
+   "f": 131,
+   "s": 5.458,
+   "xy": [
+    768,
+    368
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 132,
+   "s": 5.5,
+   "xy": [
+    776,
+    364
+   ],
+   "scale": 1.04,
+   "confidence": "中",
+   "score": 0.99
+  },
+  {
+   "f": 133,
+   "s": 5.542,
+   "xy": [
+    776,
+    360
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 134,
+   "s": 5.583,
+   "xy": [
+    772,
+    356
+   ],
+   "scale": 1.051,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 135,
+   "s": 5.625,
+   "xy": [
+    760,
+    352
+   ],
+   "scale": 1.01,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 136,
+   "s": 5.667,
+   "xy": [
+    748,
+    348
+   ],
+   "scale": 1.051,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 137,
+   "s": 5.708,
+   "xy": [
+    736,
+    344
+   ],
+   "scale": 1.04,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 138,
+   "s": 5.75,
+   "xy": [
+    728,
+    340
+   ],
+   "scale": 1.071,
+   "confidence": "中",
+   "score": 0.99
+  },
+  {
+   "f": 139,
+   "s": 5.792,
+   "xy": [
+    712,
+    336
+   ],
+   "scale": 0.99,
+   "confidence": "中",
+   "score": 0.921
+  },
+  {
+   "f": 140,
+   "s": 5.833,
+   "xy": [
+    704,
+    336
+   ],
+   "scale": 1.111,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 141,
+   "s": 5.875,
+   "xy": [
+    688,
+    328
+   ],
+   "scale": 1.111,
+   "confidence": "中",
+   "score": 0.985
+  },
+  {
+   "f": 142,
+   "s": 5.917,
+   "xy": [
+    656,
+    324
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.995
+  },
+  {
+   "f": 143,
+   "s": 5.958,
+   "xy": [
+    596,
+    384
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 144,
+   "s": 6,
+   "xy": [
+    604,
+    268
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 145,
+   "s": 6.042,
+   "xy": [
+    556,
+    348
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 146,
+   "s": 6.083,
+   "xy": [
+    480,
+    336
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 147,
+   "s": 6.125,
+   "xy": [
+    420,
+    360
+   ],
+   "scale": 1.263,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 148,
+   "s": 6.167,
+   "xy": [
+    364,
+    388
+   ],
+   "scale": 1.253,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 149,
+   "s": 6.208,
+   "xy": [
+    316,
+    400
+   ],
+   "scale": 1.202,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 150,
+   "s": 6.25,
+   "xy": [
+    272,
+    392
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 151,
+   "s": 6.292,
+   "xy": [
+    252,
+    376
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 152,
+   "s": 6.333,
+   "xy": [
+    236,
+    360
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.985
+  },
+  {
+   "f": 153,
+   "s": 6.375,
+   "xy": [
+    224,
+    340
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 154,
+   "s": 6.417,
+   "xy": [
+    232,
+    340
+   ],
+   "scale": 1.182,
+   "confidence": "中",
+   "score": 0.98
+  },
+  {
+   "f": 155,
+   "s": 6.458,
+   "xy": [
+    236,
+    340
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 156,
+   "s": 6.5,
+   "xy": [
+    260,
+    344
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 157,
+   "s": 6.542,
+   "xy": [
+    276,
+    344
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 158,
+   "s": 6.583,
+   "xy": [
+    312,
+    352
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.931
+  },
+  {
+   "f": 159,
+   "s": 6.625,
+   "xy": [
+    372,
+    376
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.911
+  },
+  {
+   "f": 160,
+   "s": 6.667,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.512
+  },
+  {
+   "f": 161,
+   "s": 6.708,
+   "xy": [
+    416,
+    456
+   ],
+   "scale": 1.121,
+   "confidence": "中",
+   "score": 0.867
+  },
+  {
+   "f": 162,
+   "s": 6.75,
+   "xy": [
+    408,
+    572
+   ],
+   "scale": 1.111,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 163,
+   "s": 6.792,
+   "xy": [
+    384,
+    416
+   ],
+   "scale": 1.111,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 164,
+   "s": 6.833,
+   "xy": [
+    352,
+    504
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 165,
+   "s": 6.875,
+   "xy": [
+    344,
+    444
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 166,
+   "s": 6.917,
+   "xy": [
+    352,
+    460
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 167,
+   "s": 6.958,
+   "xy": [
+    348,
+    428
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 168,
+   "s": 7,
+   "xy": [
+    364,
+    412
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 169,
+   "s": 7.042,
+   "xy": [
+    384,
+    412
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 170,
+   "s": 7.083,
+   "xy": [
+    408,
+    412
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 171,
+   "s": 7.125,
+   "xy": [
+    436,
+    420
+   ],
+   "scale": 1.172,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 172,
+   "s": 7.167,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.222
+  },
+  {
+   "f": 173,
+   "s": 7.208,
+   "xy": [
+    556,
+    436
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 174,
+   "s": 7.25,
+   "xy": [
+    596,
+    460
+   ],
+   "scale": 1.162,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 175,
+   "s": 7.292,
+   "xy": [
+    608,
+    444
+   ],
+   "scale": 1.152,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 176,
+   "s": 7.333,
+   "xy": [
+    644,
+    444
+   ],
+   "scale": 1.121,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 177,
+   "s": 7.375,
+   "xy": [
+    664,
+    440
+   ],
+   "scale": 1.091,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 178,
+   "s": 7.417,
+   "xy": [
+    704,
+    440
+   ],
+   "scale": 1.061,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 179,
+   "s": 7.458,
+   "xy": [
+    736,
+    444
+   ],
+   "scale": 1.061,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 180,
+   "s": 7.5,
+   "xy": [
+    760,
+    448
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 181,
+   "s": 7.542,
+   "xy": [
+    776,
+    448
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 182,
+   "s": 7.583,
+   "xy": [
+    784,
+    448
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.97
+  },
+  {
+   "f": 183,
+   "s": 7.625,
+   "xy": [
+    792,
+    448
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 184,
+   "s": 7.667,
+   "xy": [
+    796,
+    444
+   ],
+   "scale": 0.919,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 185,
+   "s": 7.708,
+   "xy": [
+    796,
+    444
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 186,
+   "s": 7.75,
+   "xy": [
+    788,
+    440
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 187,
+   "s": 7.792,
+   "xy": [
+    788,
+    444
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 188,
+   "s": 7.833,
+   "xy": [
+    800,
+    448
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.921
+  },
+  {
+   "f": 189,
+   "s": 7.875,
+   "xy": [
+    812,
+    444
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 190,
+   "s": 7.917,
+   "xy": [
+    820,
+    440
+   ],
+   "scale": 0.899,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 191,
+   "s": 7.958,
+   "xy": [
+    824,
+    436
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 192,
+   "s": 8,
+   "xy": [
+    828,
+    436
+   ],
+   "scale": 0.889,
+   "confidence": "中",
+   "score": 0.921
+  },
+  {
+   "f": 193,
+   "s": 8.042,
+   "xy": [
+    820,
+    428
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 194,
+   "s": 8.083,
+   "xy": [
+    820,
+    484
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.901
+  },
+  {
+   "f": 195,
+   "s": 8.125,
+   "xy": [
+    808,
+    416
+   ],
+   "scale": 0.929,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 196,
+   "s": 8.167,
+   "xy": [
+    808,
+    448
+   ],
+   "scale": 0.919,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 197,
+   "s": 8.208,
+   "xy": [
+    800,
+    448
+   ],
+   "scale": 0.929,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 198,
+   "s": 8.25,
+   "xy": [
+    808,
+    456
+   ],
+   "scale": 0.889,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 199,
+   "s": 8.292,
+   "xy": [
+    824,
+    456
+   ],
+   "scale": 0.929,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 200,
+   "s": 8.333,
+   "xy": [
+    840,
+    452
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.946
+  },
+  {
+   "f": 201,
+   "s": 8.375,
+   "xy": [
+    856,
+    452
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.966
+  },
+  {
+   "f": 202,
+   "s": 8.417,
+   "xy": [
+    864,
+    448
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.975
+  },
+  {
+   "f": 203,
+   "s": 8.458,
+   "xy": [
+    876,
+    440
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 204,
+   "s": 8.5,
+   "xy": [
+    876,
+    436
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 205,
+   "s": 8.542,
+   "xy": [
+    876,
+    432
+   ],
+   "scale": 0.899,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 206,
+   "s": 8.583,
+   "xy": [
+    884,
+    432
+   ],
+   "scale": 0.929,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 207,
+   "s": 8.625,
+   "xy": [
+    888,
+    436
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 208,
+   "s": 8.667,
+   "xy": [
+    892,
+    432
+   ],
+   "scale": 0.939,
+   "confidence": "中",
+   "score": 0.951
+  },
+  {
+   "f": 209,
+   "s": 8.708,
+   "xy": [
+    908,
+    432
+   ],
+   "scale": 0.949,
+   "confidence": "中",
+   "score": 0.961
+  },
+  {
+   "f": 210,
+   "s": 8.75,
+   "xy": [
+    924,
+    428
+   ],
+   "scale": 1,
+   "confidence": "中",
+   "score": 0.956
+  },
+  {
+   "f": 211,
+   "s": 8.792,
+   "xy": [
+    928,
+    424
+   ],
+   "scale": 1.04,
+   "confidence": "中",
+   "score": 0.936
+  },
+  {
+   "f": 212,
+   "s": 8.833,
+   "xy": [
+    956,
+    416
+   ],
+   "scale": 1.091,
+   "confidence": "中",
+   "score": 0.946
+  },
+  {
+   "f": 213,
+   "s": 8.875,
+   "xy": [
+    1000,
+    392
+   ],
+   "scale": 1.202,
+   "confidence": "中",
+   "score": 0.862
+  },
+  {
+   "f": 214,
+   "s": 8.917,
+   "xy": [
+    1056,
+    376
+   ],
+   "scale": 1.192,
+   "confidence": "中",
+   "score": 0.764
+  },
+  {
+   "f": 215,
+   "s": 8.958,
+   "xy": [
+    1084,
+    360
+   ],
+   "scale": 1.323,
+   "confidence": "中",
+   "score": 0.64
+  },
+  {
+   "f": 216,
+   "s": 9,
+   "xy": [
+    1100,
+    348
+   ],
+   "scale": 1.323,
+   "confidence": "低",
+   "score": 0.616
+  },
+  {
+   "f": 217,
+   "s": 9.042,
+   "xy": [
+    1108,
+    344
+   ],
+   "scale": 1.414,
+   "confidence": "低",
+   "score": 0.576
+  },
+  {
+   "f": 218,
+   "s": 9.083,
+   "xy": [
+    1112,
+    340
+   ],
+   "scale": 1.364,
+   "confidence": "低",
+   "score": 0.532
+  },
+  {
+   "f": 219,
+   "s": 9.125,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.458
+  },
+  {
+   "f": 220,
+   "s": 9.167,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.438
+  },
+  {
+   "f": 221,
+   "s": 9.208,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.498
+  },
+  {
+   "f": 222,
+   "s": 9.25,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.399
+  },
+  {
+   "f": 223,
+   "s": 9.292,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.443
+  },
+  {
+   "f": 224,
+   "s": 9.333,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.438
+  },
+  {
+   "f": 225,
+   "s": 9.375,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown",
+   "score": 0.429
+  },
+  {
+   "f": 226,
+   "s": 9.417,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 227,
+   "s": 9.458,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 228,
+   "s": 9.5,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 229,
+   "s": 9.542,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 230,
+   "s": 9.583,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 231,
+   "s": 9.625,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 232,
+   "s": 9.667,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 233,
+   "s": 9.708,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 234,
+   "s": 9.75,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 235,
+   "s": 9.792,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 236,
+   "s": 9.833,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 237,
+   "s": 9.875,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 238,
+   "s": 9.917,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 239,
+   "s": 9.958,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 240,
+   "s": 10,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 241,
+   "s": 10.042,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 242,
+   "s": 10.083,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 243,
+   "s": 10.125,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 244,
+   "s": 10.167,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 245,
+   "s": 10.208,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 246,
+   "s": 10.25,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 247,
+   "s": 10.292,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 248,
+   "s": 10.333,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 249,
+   "s": 10.375,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 250,
+   "s": 10.417,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  },
+  {
+   "f": 251,
+   "s": 10.458,
+   "xy": null,
+   "scale": null,
+   "confidence": "unknown"
+  }
+ ]
+}

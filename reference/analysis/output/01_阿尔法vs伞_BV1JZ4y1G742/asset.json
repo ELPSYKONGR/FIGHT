@@ -1,0 +1,20 @@
+{
+ "id": "VID-0001",
+ "bv": "BV1JZ4y1G742",
+ "name": "【火柴人】阿尔法vs伞_BV1JZ4y1G742.mp4",
+ "source": "reference/mov/B站火柴人HyunsDojo/【火柴人】阿尔法vs伞_BV1JZ4y1G742.mp4",
+ "sha256": "1519f8f9de43effd85cc7e28939889cb3b99a6f0d7c0734dc15290c6ff193c10",
+ "version": "1.0b",
+ "analyst": "Codex",
+ "date": "2026-12-17",
+ "permission": "用户本地参考素材，外部分发许可未知",
+ "batch": "HyunsDojo-01",
+ "tool": {
+  "ffmpeg": "ffmpeg version 8.1.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers",
+  "time": "视频流显示时间戳，末段截至视频轨时长。F0 对应 f0001.jpg。",
+  "frames": "480×240 居中补边至 480×270，上边 14 px。按显示顺序逐帧解码。",
+  "metrics": "320×160 RGB，亮度权重 0.2126/0.7152/0.0722，白 ≥235，黑 ≤20。帧差为相邻灰度平均绝对差除以 255。",
+  "green": "G≥100 且 G−R≥20、G−B≥60。至少 30 像素取中心均值，换算至 1920×960 原画坐标。",
+  "audio": "单声道 16 kHz PCM，5 ms 分窗，RMS≥0.035，超过前 80 ms 均值 1.6 倍，±20 ms 局部极大，按强度保留间隔至少 80 ms 的峰。末尾不足 5 ms 略去。"
+ }
+}

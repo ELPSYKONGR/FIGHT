@@ -1,0 +1,35 @@
+{
+ "status": "分析输出核验通过，正式入库未批准",
+ "id": "VID-0001",
+ "source_sha256": "1519f8f9de43effd85cc7e28939889cb3b99a6f0d7c0734dc15290c6ff193c10",
+ "outputs": 34,
+ "frames": 252,
+ "segments": 21,
+ "actions": 24,
+ "relations": 26,
+ "anchors": 32,
+ "rig_samples": 296,
+ "workbook_sheets": 8,
+ "original_audio_packets": "SHA256=84c3674c22df2805f7214814963c15eda02c6cebe908123fedc2c0a64d9cb83a",
+ "video": {
+  "codec_name": "h264",
+  "duration": "10.500000",
+  "nb_read_frames": "252"
+ },
+ "same_video_and_rig_sha256": {
+  "reconstruction_sha256": "5651055f13f32c351bb4f620119cf36528b9be0d7d1f1d418cd2f78c022e15e2",
+  "rig_sha256": "937f3a027a65bee20b1a63400389ae74d29bc0fec94a0ec22b721af245753a25",
+  "same_on_second_run": true
+ },
+ "tests": [
+  "源片哈希与时间戳",
+  "四条逐帧轨",
+  "关系与分段区间",
+  "声音偏移复算",
+  "成片解码帧数与音轨字节",
+  "逐样本 21 点及八段骨长误差复算",
+  "Excel 回读与路径检查",
+  "Edge 两页跳转与播放检查",
+  "fight.cmd test 退出 0，构建 0 警告 0 错误，文档及规则 4+31 条提示"
+ ]
+}

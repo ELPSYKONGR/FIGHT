@@ -1,6 +1,6 @@
 # FlashManFight 文件索引
 
-更新日期：2026-12-14。运行入口见 [README](README.md)，工程约束见 [AGENTS.md](AGENTS.md)。
+更新日期：2026-12-17。运行入口见 [README](README.md)，工程约束见 [AGENTS.md](AGENTS.md)。
 
 ## 按职责定位
 
@@ -13,6 +13,7 @@
 | 数据与画面 | [数据层](src/data/README.md) · [桌面宿主](src/desktop/README.md) · [公共绘制](src/desktop/drawing/README.md) · [独立场景](src/desktop/experiments/README.md) |
 | 启动、检查与协作 | [便携工具链](scripts/README.md) · [核心测试](tests/core/README.md) · [提交说明模板](.github/pull_request_template.md) |
 | 产品设计与证据 | [立项资料](立项/README.md) · [主题规则](立项/rules/README.md) · [可执行规则包](立项/AIrules/README.md) |
+| 参考视频分析 | [规则与流程](reference/analysis/README.md) · [视频分析索引](reference/analysis/output/视频分析索引.xlsx) · [阿尔法 vs 伞全片解析](reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/analysis_summary.md) · [逐帧查看](reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/index.html) · [重建与声音对照](reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/review.html) |
 | 确定下一段样片如何验证 | [动作编排与导演工作台研究报告](docs/FlashManFight-动作编排与导演工作台研究报告.md)，含参考片取样、代码差距及验收方案 |
 
 ## 一级业务子目录分说明（总-分 MD 两跳入口）
