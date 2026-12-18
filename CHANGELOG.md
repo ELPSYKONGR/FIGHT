@@ -1,5 +1,11 @@
 # FlashManFight 改动记录
 
+## 2026-12-18 文字参考库纳入版本管理
+
+- [四库原文](reference/text-description/github/README.md)改用 [Git 子模块](.gitmodules)固定分析版本，递归恢复 mudcore。主仓库收录两份检索文本、战报单元摘录、出处与许可。更新文件索引、文字学习入口、TXT-0025 和工作簿摘录链接。
+- 在独立检出中执行 `git submodule update --init --recursive --depth 1 -- reference/text-description/github`，从上游恢复 5 个固定提交，共 14,578 个文件。核对三份阅读副本、207 处 Markdown 本地链接和 66 处工作簿本地链接，工作簿仅 J30 的链接目标变化。
+- `.\scripts\fight.cmd test` 返回 0，构建 0 警告、0 错误，核心、文档、规则、格式、桌面和两套 Flow 检查通过。保留 35 条已有文档与规则提示。
+
 ## 2026-12-18 四库文字解析与交手对照
 
 - [四库研究](reference/analysis/text-output/四库交手研究.md)与八份明细覆盖四库 14,163 个文件，另列子模块 415 个文件。逐文件核对固定版本、路径、长度和 Git blob。补充 TXT-0009–0028，精读累计 28 份。同步学习记录、规则卡、剧本、身体与持械专题，增加棍棒、锤、鞭。

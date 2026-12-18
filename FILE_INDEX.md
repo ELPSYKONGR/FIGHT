@@ -29,7 +29,7 @@
 | 数据与画面 | [数据层](src/data/README.md) · [桌面宿主](src/desktop/README.md) · [公共绘制](src/desktop/drawing/README.md) · [独立场景](src/desktop/experiments/README.md) |
 | 启动、检查与协作 | [便携工具链](scripts/README.md) · [核心测试](tests/core/README.md) · [提交说明模板](.github/pull_request_template.md) |
 | 参考视频分析 | [规则、流程与成果目录](reference/analysis/README.md) · [动作描述与跨片学习](reference/analysis/learn.md) · [剧本与交互](reference/analysis/剧本与交互.md) · [视频分析索引](reference/analysis/mov-output/视频分析索引.xlsx) |
-| 文字参考学习 | [原文](reference/text-description/)（本地武侠资料入口为其下的 `github/README.md`，快照不随 Git 分发） · [文字分析索引](reference/analysis/text-output/文字分析索引.xlsx) · [守线对照](reference/analysis/text-output/守线-接触与落空.md) · [单篇笔记](reference/analysis/text-output/README.md) · [文字与画面对照](reference/analysis/learn.md#怎样结合文字与画面) |
+| 文字参考学习 | [四库原文、恢复方法与许可](reference/text-description/github/README.md) · [子模块配置](.gitmodules) · [文字分析索引](reference/analysis/text-output/文字分析索引.xlsx) · [守线对照](reference/analysis/text-output/守线-接触与落空.md) · [单篇笔记](reference/analysis/text-output/README.md) · [文字与画面对照](reference/analysis/learn.md#怎样结合文字与画面) |
 | 四库交手研究 | [四库结论与实验](reference/analysis/text-output/四库交手研究.md) · [逐文件解析](reference/analysis/text-output/逐文件解析.tsv) · [八份明细说明](reference/analysis/text-output/四库交手研究.md#明细与复核方法) · [棍棒](reference/analysis/动作规律/棍棒.md) · [锤](reference/analysis/动作规律/锤.md) · [鞭](reference/analysis/动作规律/鞭.md) |
 | 编排与编辑工作流 | [动作编排与导演工作台研究报告](docs/FlashManFight-动作编排与导演工作台研究报告.md) |
 | 产品设计与证据 | [立项资料](立项/README.md) · [主题规则](立项/rules/README.md) · [可执行规则包](立项/AIrules/README.md) |

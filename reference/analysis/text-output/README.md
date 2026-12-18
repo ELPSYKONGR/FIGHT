@@ -1,6 +1,6 @@
 # 文字参考学习记录
 
-[原文目录](../../text-description/) · [共同学习记录](../learn.md) · [审美宪章](../审美宪章.md) · [剧本与交互](../剧本与交互.md)
+[原文目录与子模块恢复](../../text-description/github/README.md) · [共同学习记录](../learn.md) · [审美宪章](../审美宪章.md) · [剧本与交互](../剧本与交互.md)
 
 这里保存每份文字参考的拆解和改写。原文留在原目录。按首次收录顺序分配 `TXT-0001` 这样的编号，每份材料对应一份 `TXT-编号_短标题.md`。同一材料修订时沿用编号，记下版本和理解变化。目录说明和占位文件不计为样本。
 
@@ -45,7 +45,7 @@
 | [TXT-0022](TXT-0022_破绽怎样消失.md) | [S00011 · exchange-response-logic.md](../../text-description/github/skill-movie/action-choreography-reference/references/exchange-response-logic.md) · [L25–38](https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/action-choreography-reference/references/exchange-response-logic.md#L25-L38) | 破绽怎样消失 | 把恢复写成重新可用的动作条件。 |
 | [TXT-0023](TXT-0023_器物末端不总跟手同步.md) | [S00016 · weapon-body-dynamics.md](../../text-description/github/skill-movie/action-choreography-reference/references/weapon-body-dynamics.md) · [L105–150](https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/action-choreography-reference/references/weapon-body-dynamics.md#L105-L150) | 器物末端不总跟手同步 | 握点、轴向和自由端分开控制。 |
 | [TXT-0024](TXT-0024_快段里到底改变了几次.md) | [S00019 · close-exchange-density.md](../../text-description/github/skill-movie/action-rhythm-editing/references/close-exchange-density.md) · [L5–19、77–97](https://github.com/snowfrost/skill-movie/blob/69f6db670ecf305e84f199e418bddbf2c1d988fe/action-rhythm-editing/references/close-exchange-density.md#L5-L97) | 快段里到底改变了几次 | 分开记肢体重音和局面变化。 |
-| [TXT-0025](TXT-0025_战报末句是谁加的.md) | [L00009 · print_DND_fighter_baichuan.ipynb 摘录](../../text-description/github/Luotuo-Fighter/demo_code/print_DND_fighter_baichuan.ipynb.cell12.txt) · [单元 12](https://github.com/LC1332/Luotuo-Fighter/blob/908febaccc872ad800d0358f200389ed83a393fb/demo_code/print_DND_fighter_baichuan.ipynb) | 战报末句是谁加的 | 存档字段和最终播报需要分开核对。 |
+| [TXT-0025](TXT-0025_战报末句是谁加的.md) | [L00009 · print_DND_fighter_baichuan.ipynb 摘录](../../text-description/github/print_DND_fighter_baichuan.ipynb.cell12.txt) · [单元 12](https://github.com/LC1332/Luotuo-Fighter/blob/908febaccc872ad800d0358f200389ed83a393fb/demo_code/print_DND_fighter_baichuan.ipynb) | 战报末句是谁加的 | 存档字段和最终播报需要分开核对。 |
 | [TXT-0026](TXT-0026_防护动作遇到躲避尾句.md) | [L00012 · BattleExample.pptx](../../text-description/github/Luotuo-Fighter/figures/BattleExample.pptx) · [第 1 页](https://github.com/LC1332/Luotuo-Fighter/blob/908febaccc872ad800d0358f200389ed83a393fb/figures/BattleExample.pptx) | 防护动作遇到躲避尾句 | 先问动作能否到达另一个人。 |
 | [TXT-0027](TXT-0027_两条路怎样重新相遇.md) | [L00006 · edge_data_2.txt](../../text-description/github/Luotuo-Fighter/demo_code/edge_data_2.txt) · [L3–14](https://github.com/LC1332/Luotuo-Fighter/blob/908febaccc872ad800d0358f200389ed83a393fb/demo_code/edge_data_2.txt#L3-L14) | 两条路怎样重新相遇 | 两路抵达同一处，状态未必相同。 |
 | [TXT-0028](TXT-0028_名字相同不能保证位置相同.md) | [L00008 · node_data_2.txt](../../text-description/github/Luotuo-Fighter/demo_code/node_data_2.txt) · [L3–12](https://github.com/LC1332/Luotuo-Fighter/blob/908febaccc872ad800d0358f200389ed83a393fb/demo_code/node_data_2.txt#L3-L12) | 名字相同不能保证位置相同 | 按编号连通，按物件与叙述再验身份。 |

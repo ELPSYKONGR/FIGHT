@@ -1,0 +1,16 @@
+[submodule "reference/text-description/github/mud"]
+	path = reference/text-description/github/mud
+	url = https://github.com/oiuv/mud.git
+	shallow = true
+[submodule "reference/text-description/github/ai-film-general-skill"]
+	path = reference/text-description/github/ai-film-general-skill
+	url = https://github.com/AAAAAAAJ/ai-film-general-skill.git
+	shallow = true
+[submodule "reference/text-description/github/skill-movie"]
+	path = reference/text-description/github/skill-movie
+	url = https://github.com/snowfrost/skill-movie.git
+	shallow = true
+[submodule "reference/text-description/github/Luotuo-Fighter"]
+	path = reference/text-description/github/Luotuo-Fighter
+	url = https://github.com/LC1332/Luotuo-Fighter.git
+	shallow = true

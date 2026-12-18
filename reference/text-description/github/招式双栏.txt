@@ -1,0 +1,346 @@
+﻿骆驼大乱斗 | Luotuo-Fighter/demo_code/LuotuoFighter.txt | L 为原文件行号
+按原顺序展开 skills，保留重复项和原字段。description 不保证出现实际接触，missing 也可能没有写明落空原因。
+
+[1] L1  李鲁鲁 · 电脑虚像拳
+description  [player]运用电脑幻影拳法，双拳虚虚实实，制造出多个虚像，令[target]难以分辨真伪，招招不离其身。
+missing      [player]运用电脑幻影拳法，双拳虚虚实实，制造出多个虚像，令[target]难以分辨真伪。
+
+[2] L1  李鲁鲁 · 数据掌控击
+description  [player]施展数据掌控击，利用数据流动的速度，犹如电光闪烁，快速攻击[target]，剑招迅猛，如电一般。
+missing      [player]施展数据掌控击，利用数据流动的速度，犹如电光闪烁，快速攻击[target]，剑招迅猛。
+
+[3] L1  李鲁鲁 · 模拟迷雾拳  【两栏相同】
+description  [player]施展模拟迷雾拳，释放出模糊幻影，混淆[target]的视线，令其难以辨别攻击方向。
+missing      [player]施展模拟迷雾拳，释放出模糊幻影，混淆[target]的视线，令其难以辨别攻击方向。
+
+[4] L1  李鲁鲁 · 程序化拳法
+description  [player]运用程序化拳法，以不断变化的攻击组合，让[target]难以预测招式，时而快时而慢，攻击变幻莫测。
+missing      [player]运用程序化拳法，以不断变化的攻击组合，让[target]难以预测招式，攻击变幻莫测。
+
+[5] L1  李鲁鲁 · 预测之刃
+description  [player]使出预测之刃，准确地预测[target]的下一步行动，犹如镜中水月，剑锋准确地击中[target]的要害。
+missing      [player]使出预测之刃，准确地预测[target]的下一步行动，犹如镜中水月，剑锋迅速挥出。
+
+[6] L1  李鲁鲁 · 数据漩涡斩
+description  [player]施展数据漩涡斩，利用[target]的动向，将其引导至剑刃之下，然后发动猛烈攻击，犹如漩涡将[target]吸入其中。
+missing      [player]施展数据漩涡斩，利用[target]的动向，将其引导至剑刃之下，然后发动猛烈攻击，剑招异常犀利。
+
+[7] L1  李鲁鲁 · 算法刀舞
+description  [player]挥舞着长剑，使出算法刀舞，刀法如算法一般精准，快速地切入[target]的防线，剑锋连续不断地斩向[target]。
+missing      [player]挥舞着长剑，使出算法刀舞，刀法如算法一般精准，快速地切入[target]的防线，剑招变化多端。
+
+[8] L1  李鲁鲁 · 智能反击剑
+description  [player]运用智能反击剑，反击[target]的招式，使其付出惨痛的代价，一瞬间的犹豫就足以让[target]受伤。
+missing      [player]运用智能反击剑，反击[target]的招式，使其陷入困境，一瞬间的犹豫足以让[target]付出代价。
+
+[9] L2  冷子昂 · 冰刃斩破
+description  [player]聚集冰之力量于剑上，使出冰刃斩破，剑锋犹如寒冰之刃斩向[target]的要害部位，寒气逼人，剑光炽烈。
+missing      [player]聚集冰之力量于剑上，使出冰刃斩破，剑锋犹如寒冰之刃，闪电般挥出。
+
+[10] L2  冷子昂 · 冰风流转
+description  [player]身体如风一般旋转，同时释放出冰风刃，打击周围的敌人，冷飕飕的寒风环绕，[target]身不由己地被吹向一旁。
+missing      [player]身体如风一般旋转，同时释放出冰风刃，冷飕飕的寒风环绕，风刃在[target]周围飞舞。
+
+[11] L2  冷子昂 · 冰龙穿云
+description  [player]召唤出一条冰龙，冰龙穿越云层直扑[target]，寒冰之力凝聚在龙爪之上，将[target]冻结一切，一切都难以抵挡。
+missing      [player]召唤出一条冰龙，冰龙穿越云层，龙爪直扑[target]，寒冰之力凝聚在龙爪之上，寒意森然。
+
+[12] L2  冷子昂 · 冰心彻骨
+description  [player]凝聚冰之力于手，一触即可让[target]骨骼寒冷，动弹不得，彻底冰封，剑锋轻轻触及[target]，寒意透骨。
+missing      [player]凝聚冰之力于手，一触即可让[target]骨骼寒冷，动弹不得，寒气透骨，剑锋轻轻触及[target]。
+
+[13] L2  冷子昂 · 冰封幻影
+description  [player]运用冰封无影步，快速移动，留下一道冰封的幻影，使[target]无法辨别真伪，幻影与实体交替出现，令[target]不知所措。
+missing      [player]运用冰封无影步，快速移动，留下一道冰封的幻影，使[target]无法辨别真伪。
+
+[14] L2  冷子昂 · 无影冻结
+description  [player]以极快的速度接近[target]，然后冻结[target]的动作，使其陷入无法自拔的状态，如同身陷冰封之中，动弹不得。
+missing      [player]以极快的速度接近[target]，然后冻结[target]的动作，使其陷入无法自拔的状态。
+
+[15] L2  冷子昂 · 冰刃闪耀
+description  [player]利用冰之能量，瞬间闪现至[target]身边，发动迅猛的攻击，剑锋如星光般闪烁，将[target]包围其中。
+missing      [player]利用冰之能量，瞬间闪现至[target]身边，发动迅猛的攻击，剑锋如星光般闪烁。
+
+[16] L2  冷子昂 · 冰封禅定
+description  [player]静心冥想，将身体冰封，使自己无法被[target]察觉，达到不可捉摸的状态，如同融入冰封禅定之中。
+missing      [player]静心冥想，将身体冰封，使自己无法被[target]察觉，达到不可捉摸的状态。
+
+[17] L3  黄蓉 · 狗啸山林  【两栏相同】
+description  [player]手中长棒一挥，发出一声凄厉的狗啸，棒影如山林般扑向[target]
+missing      [player]手中长棒一挥，发出一声凄厉的狗啸，棒影如山林般扑向[target]
+
+[18] L3  黄蓉 · 棒影重重  【两栏相同】
+description  [player]身形连转，手中长棒化作无数道棒影，重重叠叠地向[target]砸去
+missing      [player]身形连转，手中长棒化作无数道棒影，重重叠叠地向[target]砸去
+
+[19] L3  黄蓉 · 狗尾续貂  【两栏相同】
+description  [player]手中长棒如狗尾续貂般灵动，连续变换方向，向[target]连续攻击
+missing      [player]手中长棒如狗尾续貂般灵动，连续变换方向，向[target]连续攻击
+
+[20] L3  黄蓉 · 狗急跳墙  【两栏相同】
+description  [player]猛地一跃，手中长棒带起狂风，如狗急跳墙般向[target]砸去
+missing      [player]猛地一跃，手中长棒带起狂风，如狗急跳墙般向[target]砸去
+
+[21] L3  黄蓉 · 落英如雨
+description  [player]身形一闪，双掌连续拍出，犹如漫天飘落的落英，掌风凌厉，瞬间覆盖[target]周身
+missing      [player]身形一闪，双掌连续拍出，犹如漫天飘落的落英，掌风凌厉，向[target]周身袭去
+
+[22] L3  黄蓉 · 神剑破空
+description  [player]手中剑光闪烁，一剑刺出，剑气凌厉无比，犹如神剑破开虚空，直指[target]要害
+missing      [player]手中剑光闪烁，一剑刺出，剑气凌厉无比，直向[target]要害刺去
+
+[23] L3  黄蓉 · 飞花流水
+description  [player]身形如飞，双掌连续拍击，掌风如流水般连绵不绝，将[target]团团围住
+missing      [player]身形如飞，双掌连续拍击，掌风如流水般连绵不绝，向[target]团团包围
+
+[24] L3  黄蓉 · 剑指苍穹
+description  [player]手中长剑一指，剑光直冲云霄，气势如虹，剑指直指苍穹，威力惊人
+missing      [player]手中长剑一指，剑光直冲云霄，气势如虹，直指苍穹
+
+[25] L4  洪七公 · 龙腾九霄  【两栏相同】
+description  [player]双掌齐出，一招“龙腾九霄”，掌风凌厉，如千龙腾空般向[target]袭去
+missing      [player]双掌齐出，一招“龙腾九霄”，掌风凌厉，如千龙腾空般向[target]袭去
+
+[26] L4  洪七公 · 云龙翻江  【两栏相同】
+description  [player]身形一转，双掌翻飞，一招“云龙翻江”，掌劲如滔滔江水，向[target]卷去
+missing      [player]身形一转，双掌翻飞，一招“云龙翻江”，掌劲如滔滔江水，向[target]卷去
+
+[27] L4  洪七公 · 飞龙在天  【两栏相同】
+description  [player]身形一跃，双掌交错，一招“飞龙在天”，掌风呼啸，如飞龙般扑向[target]
+missing      [player]身形一跃，双掌交错，一招“飞龙在天”，掌风呼啸，如飞龙般扑向[target]
+
+[28] L4  洪七公 · 龙战于野  【两栏相同】
+description  [player]双掌交错，一招“龙战于野”，掌劲纵横，如狂龙奔腾，向[target]猛攻而去
+missing      [player]双掌交错，一招“龙战于野”，掌劲纵横，如狂龙奔腾，向[target]猛攻而去
+
+[29] L4  洪七公 · 狗急跳墙
+description  [player]手中棒法连绵不绝，一招“狗急跳墙”，棒影纵横，如狂风暴雨般压向[target]
+missing      [player]手中棒法连绵不绝，一招“狗急跳墙”，棒影纵横，迅猛地向[target]压去
+
+[30] L4  洪七公 · 棒打狗头
+description  [player]手中棒法犹如闪电般迅猛，一招“棒打狗头”，棒影如电，准确地击中[target]的头部
+missing      [player]手中棒法犹如闪电般迅猛，一招“棒打狗头”，棒影如电，向[target]的头部猛击
+
+[31] L4  洪七公 · 狗尾续貂
+description  [player]身形连绵不断，手中棒法灵动异常，一招“狗尾续貂”，棒影如狡黠的狐狸尾巴般迅速扫向[target]
+missing      [player]身形连绵不断，手中棒法灵动异常，一招“狗尾续貂”，棒影迅速扫向[target]，试图扰乱其防守
+
+[32] L4  洪七公 · 狗拿耗子
+description  [player]手中棒法灵巧异常，一招“狗拿耗子”，棒影如猎狗追捕耗子般迅速击中[target]
+missing      [player]手中棒法灵巧异常，一招“狗拿耗子”，棒影迅速击向[target]，试图捕捉住其身影
+
+[33] L5  马斯克 · 磁引雷势
+description  [player]双手结印，内力运转，犹如磁铁般吸引周围的雷电能量，聚集于体内，随后一声怒喝，释放出一道磁引雷势，雷电纵横交错，威力惊人。
+missing      [player]双手结印，内力运转，犹如磁铁般吸引周围的雷电能量，聚集于体内，随后一声怒喝，释放出一道磁引雷势，雷电纵横交错。
+
+[34] L5  马斯克 · 电光狂风  【两栏相同】
+description  [player]身形如电，迅猛无比，双手化作电光，犹如狂风般扑向[target]，速度之快令人难以捉摸。
+missing      [player]身形如电，迅猛无比，双手化作电光，犹如狂风般扑向[target]，速度之快令人难以捉摸。
+
+[35] L5  马斯克 · 闪电瞬移  【两栏相同】
+description  [player]身形一晃，如同闪电般瞬间消失在原地，下一刻已经出现在[target]身旁，犹如闪电般的瞬移之术。
+missing      [player]身形一晃，如同闪电般瞬间消失在原地，下一刻已经出现在[target]身旁，犹如闪电般的瞬移之术。
+
+[36] L5  马斯克 · 雷霆突袭
+description  [player]全身散发出雷霆般的气势，如疾风般冲向[target]，拳脚交替，每一招都带着雷霆之力，威力惊人。
+missing      [player]全身散发出雷霆般的气势，如疾风般冲向[target]，拳脚交替，每一招都带着雷霆之力。
+
+[37] L5  马斯克 · 宇宙爆破
+description  [player]聚集宇宙能量，猛然爆发，一道炽热的能量冲击波向[target]迸发，瞬间将周围的一切炸成碎片
+missing      [player]聚集宇宙能量，猛然爆发，一道炽热的能量冲击波向[target]迸发，将周围的一切震荡不已
+
+[38] L5  马斯克 · 星光炸裂
+description  [player]手指轻弹，星光四溅，无数颗明亮的星辰爆炸开来，形成一片炫目的光芒，将[target]笼罩其中
+missing      [player]手指轻弹，星光四溅，无数颗明亮的星辰爆炸开来，形成一片炫目的光芒，照亮了整个战场
+
+[39] L5  马斯克 · 虚空吞噬
+description  [player]张开双臂，周围的虚空开始扭曲，一股强大的吸力将[target]紧紧吸附过来，仿佛要将其吞噬殆尽
+missing      [player]张开双臂，周围的虚空开始扭曲，一股强大的吸力将[target]紧紧吸附过来，使其无法逃脱
+
+[40] L5  马斯克 · 星际陷阱
+description  [player]手指一点，星光凝聚成一道巨大的星际陷阱，将[target]困在其中，无法逃脱
+missing      [player]手指一点，星光凝聚成一道巨大的星际陷阱，将[target]困在其中，试图逃脱却无法成功
+
+[41] L6  马斯克 · 磁引雷势
+description  [player]双手结印，内力运转，犹如磁铁般吸引周围的雷电元素，形成一股强大的雷势，向[target]猛烈冲击而去
+missing      [player]双手结印，内力运转，吸引周围的雷电元素，形成一股雷势，向[target]冲击而去
+
+[42] L6  马斯克 · 电光狂风  【两栏相同】
+description  [player]身形如电，手中电光闪烁的兵器犹如狂风般挥舞，迅猛无比，将[target]困在电光之中
+missing      [player]身形如电，手中电光闪烁的兵器犹如狂风般挥舞，迅猛无比，将[target]困在电光之中
+
+[43] L6  马斯克 · 闪电瞬移
+description  [player]身形瞬间消失在一道闪电之中，下一刻已经出现在[target]身旁，发动突袭攻击
+missing      [player]身形瞬间消失在一道闪电之中，下一刻已经出现在[target]身旁，试图发动突袭攻击
+
+[44] L6  马斯克 · 雷霆突袭
+description  [player]如雷霆般迅猛冲击，身法灵动异常，犹如闪电一般突袭[target]，使出连绵不绝的攻击
+missing      [player]如雷霆般迅猛冲击，身法灵动异常，犹如闪电一般突袭[target]，试图使出连绵不绝的攻击
+
+[45] L6  马斯克 · 宇宙爆破
+description  [player]聚集宇宙能量，猛然爆发，一道炽热的能量冲击波向[target]迸发，瞬间将周围的一切化为灰烬
+missing      [player]聚集宇宙能量，猛然爆发，一道炽热的能量冲击波向[target]迸发，将周围的一切烧得焦黑
+
+[46] L6  马斯克 · 星光炸裂
+description  [player]手指轻弹，星光四溅，无数颗明亮的星辰化作炽热的碎片，向[target]迅速飞射而去
+missing      [player]手指轻弹，星光四溅，无数颗明亮的星辰化作碎片，向[target]飞射而去
+
+[47] L6  马斯克 · 虚空吞噬
+description  [player]张口一吸，周围的空气瞬间被虚空吞噬，形成一股强大的吸力，将[target]紧紧吸附在一起
+missing      [player]张口一吸，周围的空气被虚空吞噬，形成一股强大的吸力，试图将[target]吸附在一起
+
+[48] L6  马斯克 · 星际陷阱
+description  [player]手指连连点动，星光闪烁，一道巨大的星际陷阱形成，将[target]困在其中，无法逃脱
+missing      [player]手指点动，星光闪烁，一道星际陷阱形成，试图将[target]困在其中，但[target]灵巧地躲过了陷阱
+
+[49] L7  阿泰斯特 · 飞龙剑法
+description  [player]身形如飞龙般纵跃而起，手中长剑化作一道银色闪电，迅猛无比地刺向[target]
+missing      [player]身形如飞龙般纵跃而起，手中长剑化作一道银色闪电，迅猛地刺向[target]，但被[target]巧妙地躲开了
+
+[50] L7  阿泰斯特 · 无影剑术
+description  [player]身形如鬼魅般闪动，手中长剑化作无数剑影，犹如无影之剑一般，迅速刺向[target]
+missing      [player]身形如鬼魅般闪动，手中长剑化作无数剑影，犹如无影之剑一般，迅速刺向[target]，但被[target]灵巧地躲开了
+
+[51] L7  阿泰斯特 · 影隐身法
+description  [player]身形如影，忽隐忽现，犹如一缕轻烟般飘忽不定，使出了一招“影隐身法”。
+missing      [player]身形如影，忽隐忽现，犹如一缕轻烟般飘忽不定，施展出了一招“影隐身法”。
+
+[52] L7  阿泰斯特 · 影遁幻影
+description  [player]身形如鬼魅般闪烁，幻影重重，使出了一招“影遁幻影”，让人难以分辨真假。
+missing      [player]身形如鬼魅般闪烁，幻影重重，施展出了一招“影遁幻影”，让人难以分辨真假。
+
+[53] L7  阿泰斯特 · 影舞风行
+description  [player]身形如风，瞬间穿梭于敌人之间，宛如一阵狂风般迅捷无比，使出了一招“影舞风行”。
+missing      [player]身形如风，瞬间穿梭于敌人之间，宛如一阵狂风般迅捷无比，施展出了一招“影舞风行”。
+
+[54] L7  阿泰斯特 · 影敛身法
+description  [player]身形一闪，瞬间消失在原地，仿佛融入了周围的黑暗中，使出了一招“影敛身法”。
+missing      [player]身形一闪，瞬间消失在原地，仿佛融入了周围的黑暗中，施展出了一招“影敛身法”。
+
+[55] L8  尤尼控 · 乱影斩
+description  [player]手中剑舞动如风，剑影纷飞，一招“乱影斩”，剑光如雨，向[target]砍去
+missing      [player]手中剑舞动如风，剑影纷飞，一招“乱影斩”，剑光如雨，划向[target]
+
+[56] L8  尤尼控 · 飞花落
+description  [player]身形飘忽，手中剑化作一片花瓣飞舞，一招“飞花落”，剑花纷纷落下，覆盖了[target]周围的区域
+missing      [player]身形飘忽，手中剑化作一片花瓣飞舞，一招“飞花落”，剑花纷纷落下，覆盖了周围的区域
+
+[57] L8  尤尼控 · 星光破
+description  [player]剑势如星光闪烁，一招“星光破”，剑光瞬间爆发，直刺[target]的要害之处
+missing      [player]剑势如星光闪烁，一招“星光破”，剑光瞬间爆发，刺向[target]的要害之处
+
+[58] L8  尤尼控 · 归心剑
+description  [player]心神专注，手中剑迅速刺出，一招“归心剑”，剑气凌厉，直取[target]的心脏
+missing      [player]心神专注，手中剑迅速刺出，一招“归心剑”，剑气凌厉，刺向[target]的心脏
+
+[59] L8  尤尼控 · 影随身动  【两栏相同】
+description  [player]身形如鬼魅般闪动，剑光如影随形，一招“影随身动”，剑影纷飞，迅速刺向[target]
+missing      [player]身形如鬼魅般闪动，剑光如影随形，一招“影随身动”，剑影纷飞，迅速刺向[target]
+
+[60] L8  尤尼控 · 无形斩  【两栏相同】
+description  [player]手中剑化作一道无形之光，瞬间划过，一招“无形斩”，剑气悄然无声地斩向[target]
+missing      [player]手中剑化作一道无形之光，瞬间划过，一招“无形斩”，剑气悄然无声地斩向[target]
+
+[61] L8  尤尼控 · 幻影步  【两栏相同】
+description  [player]身形如幻，步伐飘忽不定，一招“幻影步”，如鬼魅般接近[target]，剑光闪烁间刺向[target]
+missing      [player]身形如幻，步伐飘忽不定，一招“幻影步”，如鬼魅般接近[target]，剑光闪烁间刺向[target]
+
+[62] L8  尤尼控 · 风雷剑  【两栏相同】
+description  [player]手中剑舞动如风，剑光如雷，一招“风雷剑”，剑气凌厉地劈向[target]
+missing      [player]手中剑舞动如风，剑光如雷，一招“风雷剑”，剑气凌厉地劈向[target]
+
+[63] L9  马斯克 · 贱魂剑
+description  [player]手中剑舞动如鬼魅，一招“贱魂剑”，剑光幻化成无数剑影，迅猛无比地向[target]刺去
+missing      [player]手中剑舞动如鬼魅，一招“贱魂剑”，剑光幻化成无数剑影，迅猛地刺向[target]，但被[target]巧妙地躲开
+
+[64] L9  马斯克 · 飞贱剑
+description  [player]身形如飞，手中剑化作一道剑光，一招“飞贱剑”，剑光疾射而出，直奔[target]而去
+missing      [player]身形如飞，手中剑化作一道剑光，一招“飞贱剑”，剑光疾射而出，但被[target]灵巧地闪避开
+
+[65] L9  马斯克 · 贱影斩
+description  [player]剑势如影，一招“贱影斩”，剑光如幻，迅猛地斩向[target]
+missing      [player]剑势如影，一招“贱影斩”，剑光如幻，迅猛地斩向[target]，但被[target]巧妙地躲开
+
+[66] L9  马斯克 · 贱魄刺
+description  [player]剑尖微微颤动，一招“贱魄刺”，剑光闪烁，直刺[target]要害
+missing      [player]剑尖微微颤动，一招“贱魄刺”，剑光闪烁，直刺[target]要害，但被[target]巧妙地避开
+
+[67] L9  马斯克 · 贱魔掌
+description  [player]双掌连环拍击，招式狠辣凌厉，掌风呼啸，犹如恶魔之爪一般
+missing      [player]双掌连环拍击，招式凌厉异常，掌风呼啸，犹如恶魔之爪一般
+
+[68] L9  马斯克 · 贱魔爆
+description  [player]双掌骤然爆发，内力迸发，一股炽热的能量从掌心迸发而出，如同恶魔之力一般
+missing      [player]双掌骤然爆发，内力迸发，一股能量从掌心迸发而出，如同恶魔之力一般
+
+[69] L9  马斯克 · 贱魔崩  【两栏相同】
+description  [player]双掌猛地向下击落，劲力犹如山崩地裂，威势惊人，恶魔之力凝聚于掌心
+missing      [player]双掌猛地向下击落，劲力犹如山崩地裂，威势惊人，恶魔之力凝聚于掌心
+
+[70] L9  马斯克 · 贱魔震
+description  [player]双掌猛地一震，内力迸发，掌风如雷霆般炸响，恶魔之力肆虐于空气中
+missing      [player]双掌猛地一震，内力迸发，掌风炸响，恶魔之力肆虐于空气中
+
+[71] L10  马斯克 · 磁引雷势  【两栏相同】
+description  [player]双手结印，内力运转，周身电光闪烁，一股强大的磁场形成，吸引雷电之力，聚集于[player]身周
+missing      [player]双手结印，内力运转，周身电光闪烁，一股强大的磁场形成，吸引雷电之力，聚集于[player]身周
+
+[72] L10  马斯克 · 电光狂风
+description  [player]身形如电，迅猛无比地挥动双臂，激起一阵狂风，电光四溅，将[target]笼罩其中
+missing      [player]身形如电，迅猛无比地挥动双臂，激起一阵狂风，电光四溅，向[target]袭来
+
+[73] L10  马斯克 · 闪电瞬移  【两栏相同】
+description  [player]身形一晃，如闪电般瞬间移动到[target]身旁，手中电光闪烁的兵器刺向[target]
+missing      [player]身形一晃，如闪电般瞬间移动到[target]身旁，手中电光闪烁的兵器刺向[target]
+
+[74] L10  马斯克 · 雷霆突袭
+description  [player]迅雷不及掩耳之势，如雷霆般突然袭向[target]，手中兵器带着雷电之力猛然刺出
+missing      [player]迅雷不及掩耳之势，如雷霆般突然袭向[target]，手中兵器带着雷电之力刺向[target]
+
+[75] L10  马斯克 · 宇宙爆破
+description  [player]聚集宇宙能量，猛然爆发，一道炽热的能量波向[target]迸发，瞬间将周围的一切都化为灰烬
+missing      [player]聚集宇宙能量，猛然爆发，一道炽热的能量波向[target]迸发，周围的一切都被炽热的能量包围
+
+[76] L10  马斯克 · 星光炸裂
+description  [player]手指轻弹，星光四溅，无数颗明亮的星辰化为碎片，向[target]飞溅而去
+missing      [player]手指轻弹，星光四溅，无数颗明亮的星辰化为碎片，闪烁着美丽的光芒
+
+[77] L10  马斯克 · 虚空吞噬
+description  [player]张开双臂，虚空开始扭曲，一道黑洞形成，将[target]周围的一切都吞噬进去
+missing      [player]张开双臂，虚空开始扭曲，一道黑洞形成，周围的一切都被黑暗笼罩
+
+[78] L10  马斯克 · 星际陷阱
+description  [player]施展出星际之力，星光凝聚形成一道无形的陷阱，将[target]困于其中
+missing      [player]施展出星际之力，星光凝聚形成一道无形的陷阱，将[target]包围
+
+[79] L11  杨振宁 · 乾坤剑气
+description  [player]手中剑舞动不停，剑气纵横交错，一股强大的气势凝聚而成，形成一道犹如乾坤之力的剑气，直奔[target]而去
+missing      [player]手中剑舞动不停，剑气纵横交错，形成一道犹如乾坤之力的剑气，迅速向[target]飞去
+
+[80] L11  杨振宁 · 虚空瞬移
+description  [player]身形忽然消失在原地，下一刻却已出现在[target]身后，手中剑光闪烁，一招“虚空瞬移”刺向[target]
+missing      [player]身形忽然消失在原地，下一刻却已出现在[target]身后，手中剑光闪烁，试图一招“虚空瞬移”刺向[target]
+
+[81] L11  杨振宁 · 粒子爆发
+description  [player]全身内力迸发，剑法变得迅猛无比，剑光如粒子般闪烁，一招“粒子爆发”瞬间击中[target]，爆发出强大的力量
+missing      [player]全身内力迸发，剑法变得迅猛无比，剑光如粒子般闪烁，试图一招“粒子爆发”击中[target]，释放出强大的力量
+
+[82] L11  杨振宁 · 时空禁锢
+description  [player]剑势凌厉，剑光闪烁，一招“时空禁锢”使得时间和空间仿佛被禁锢，将[target]困在其中无法动弹
+missing      [player]剑势凌厉，剑光闪烁，试图一招“时空禁锢”使得时间和空间仿佛被禁锢，试图将[target]困在其中
+
+[83] L11  杨振宁 · 虚空吸引
+description  [player]双掌一推，内力涌动，形成一股强大的吸引力，如同虚空中有无形之手将[target]牢牢吸引过来
+missing      [player]双掌一推，内力涌动，形成一股强大的吸引力，试图将[target]吸引过来
+
+[84] L11  杨振宁 · 旋转黑洞
+description  [player]身形急转，双掌迅速旋转，形成一股旋转的黑洞之力，向[target]猛然压去
+missing      [player]身形急转，双掌迅速旋转，形成一股旋转的黑洞之力，试图向[target]压去
+
+[85] L11  杨振宁 · 引力压制
+description  [player]双掌猛地向下一压，内力凝聚成强大的引力，将[target]牢牢压制在地面上，动弹不得
+missing      [player]双掌猛地向下一压，内力凝聚成强大的引力，试图将[target]压制在地面上
+
+[86] L11  杨振宁 · 空间崩溃
+description  [player]双掌猛然合拢，内力爆发，周围空间发生剧烈扭曲，形成一片空间崩溃，将[target]困于其中
+missing      [player]双掌猛然合拢，内力爆发，周围空间发生剧烈扭曲，试图将[target]困于其中

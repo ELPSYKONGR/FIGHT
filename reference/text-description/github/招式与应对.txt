@@ -1,0 +1,3368 @@
+﻿炎黄群侠传 | mud/kungfu/skill/ | 文件名与原始行号
+保留原文占位符。$N 为出招者，$n 为对手，$w 为兵器，$l 为部位。
+仅摘单行字符串，省去换行转义。保留重复项，复杂拼接与多行内容请查原文件。
+
+【闪避与招架】
+[dodge] anying-fuxiang.c L6  $n一个「月上柳梢头」，随着$N的攻势飘起，从容躲过这一招。
+[dodge] anying-fuxiang.c L7  $n使出一招「大漠孤烟直」，猛然纵起丈余，结果$N扑了个空。
+[dodge] anying-fuxiang.c L8  $n身形一摇，幻出几个人影，一招「碎影舞斜阳」躲过了$N的攻势。
+[dodge] anying-fuxiang.c L9  $n一招「燕子三抄水」纵身跃起，倏忽已落至$N身后。
+[dodge] anying-fuxiang.c L10  $n左一摇，右一晃，一招「云深不知处」已轻松闪过。
+[dodge] anying-fuxiang.c L11  $n双足一点，斜斜飞起，使出「斜日杏花飞」已闪到$N身侧。
+[dodge] bagua-bu.c L4  $n双臂置于身后，不急不缓，昂首从$N眼前跨过，正是八卦步起手式「开步」。
+[dodge] bagua-bu.c L5  $n一式「阖步」，左手一扬，身行一晃，缓缓的向后一退，轻松让过了$N的凌厉攻势。
+[dodge] bagua-bu.c L6  $n一式「四正步」，前后脚脚尖脚跟相靠，身体如行云流水般向左滑出四步。
+[dodge] bagua-bu.c L7  $n足不动，手不抬，一转眼间便绕到了$N的身后，却是一式「四奇步」的身法。
+[dodge] bagua-bu.c L8  $n一式「天地风云」，全身化为一道白影，忽的拔地而起,在半空中一个空翻，已落到几丈远的地方。
+[dodge] bagua-bu.c L9  $n一式「龙虎鸟蜿」，身体如一只金雁般行云流水，又宛若一条矫矢苍龙急速盘旋，瞬间滑出丈余。
+[dodge] bagua-bu.c L10  $n一招「坐乾踏坤」，身随意转，瞻之在前，忽焉在后，倏地往一旁挪开了三尺。
+[dodge] bagua-bu.c L11  可是$n的身形陡地变得飘忽不定，竟丝毫不着力，令$N无法看清，正是一式「移艮走巽」的身法。
+[dodge] bagua-bu.c L12  $n一式「跑坎游离」，双臂前伸，全身贴地平飞，犹如在水面滑行一般，顿时闪过了$N的凌厉攻势。
+[dodge] bagua-bu.c L13  $n一式「离震回兑」，两臂鹏举如翼，在剌剌风声中，轻盈地一跃，$N以为$n要绕到自己的身后，但再定睛
+[dodge] bagua-bu.c L14  一看，$n却又回到了原来的位置。
+[dodge] bagua-bu.c L15  $n陡然使出一式「八面埋伏」，身形由一分二，由二变四，又四为八，犹如鬼魅忽隐忽现，令人难以琢磨。
+[dodge] beidou-xianzong.c L6  只见$n一招「仙踪缈去」，身体飘然后退，躲过了$N这一招。
+[dodge] beidou-xianzong.c L7  $n一个「星宿易位」，向后纵出数丈之远，避开了$N的凌厉攻势。
+[dodge] beidou-xianzong.c L8  $n使出「奇星而出」，向一旁飘然纵出，轻轻着地。
+[dodge] beidou-xianzong.c L9  但是$n一招「无中生有」，身形飘忽，早已避开。
+[dodge] beidou-xianzong.c L10  $n身随意转，一招「化身金虹」倏的不见踪影。
+[dodge] beidou-xianzong.c L11  可是$n身形不断闪动，一招「流星破空」$N这一招扑了个空。
+[dodge] beidou-xianzong.c L12  却见$n足不点地，一招「群星送客」往旁窜开数尺，躲了开去。
+[dodge] beidou-xianzong.c L13  $n身形微晃，一招「仙过九天」有惊无险地避开了$N这一招。
+[dodge] bluesea-force.c L6  $n暗运内力，$N的进攻就如击到气墙上，没有半点效果。
+[dodge] bluesea-force.c L7  $n大喝一声，一股气流直冲而出，硬生生震退了$N。
+[dodge] bluesea-force.c L8  $n身子一转，一股旋风将$N的招数全部化解。
+[dodge] bluesea-force.c L9  $n哼然冷笑，微微移动，内力回旋使$N的进攻差之毫厘。
+[parry] boyun-suowu.c L42  $N一招击在$n身上，却被$n随手破去。
+[parry] boyun-suowu.c L43  $n轻轻一带，$N发现自己招数尽数落空。
+[parry] boyun-suowu.c L44  $n左牵右引，$N如身处漩流，连续转了好几个圈。
+[parry] boyun-suowu.c L45  $n轻轻一转，$N一招击在地上，只打得尘土飞扬。
+[dodge] caiyan-gong.c L4  $n身子轻轻一摆，一招「乳燕归巢」，躲开了$N的攻击。
+[dodge] caiyan-gong.c L5  $n一招「蜻蜓点水」，身形微微一抖，向后跳开了数尺。
+[dodge] caiyan-gong.c L6  可是$n一招「平步青云」，双足点地，飘然而起，使$N攻势落空。
+[dodge] caiyan-gong.c L7  $n一招「雪燕南归」，身子向后横移开来，躲开了攻击。
+[dodge] caiyan-gong.c L8  $n使出一招「燕落长空」，整个身体一个盘旋，绕开了$N攻击。
+[dodge] chanchu-bufa.c L6  只见$n一招「蟾飞九天」，身体向上笔直地纵起丈余，躲过了$N这一招。
+[dodge] chanchu-bufa.c L7  但是$n一个使出「蛙鸣震天」，身形飘忽，轻轻一纵，早已避开。
+[dodge] chanchu-bufa.c L8  $n一招「蛙入稻田」，身行随意转，倏地往一旁挪开了三尺，避过了这一招。
+[dodge] chanchu-bufa.c L9  可是$n一个「蟾蜍扑虫」，侧身一让，$N这一招扑了个空。
+[dodge] chanchu-bufa.c L10  却见$n「蟾翻白肚」，足不点地，往旁窜开数尺，躲了开去。
+[dodge] chanchu-bufa.c L11  $n身形一招「金蟾归月」，身形微晃，有惊无险地避开了$N这一招。
+[dodge] chaoyang-fengwu.c L4  $n一个「百鸟朝奉」，跃起数尺，躲过了$N这一招。
+[dodge] chaoyang-fengwu.c L5  $n身形向后一纵，使出一招「凤翼天翔」，避过了$N的攻击。
+[dodge] chaoyang-fengwu.c L6  $n使出「丹凤朝阳」，向前跃开数步，恰好躲过了$N的攻势。
+[dodge] chaoyang-fengwu.c L7  $n一招「凤舞九天」，身形一展，姿态美妙地躲了开去。
+[dodge] chuanyun-bu.c L7  $n一式「追风逐电」，身子掣忽一转，$N只觉的眼前一花，失去了目标。
+[dodge] chuanyun-bu.c L8  $n一式「左右穿花」，双脚点地，身子突然拔高了丈许，缓缓飘落在$N身后。
+[dodge] chuanyun-bu.c L9  $n一式「登云步月」，身行一晃，顿时无数条身影一下子出现在$N的面前。
+[dodge] chuanyun-bu.c L10  $n一式「无影无踪」，飘然向后一退，躲开$N的凌厉攻势。
+[dodge] chuanyun-bu.c L11  $n一式「划地为牢」，身体急转，化为一道白光，虚幻不定的出现在$N的周围。
+[dodge] dengping-dushui.c L4  $n足跟一支，全身后仰，一招「鲤鱼倒穿波」，反窜出丈余，躲过了$N的攻击。
+[dodge] dengping-dushui.c L5  $n身体忽然柔若无骨，左右摇摆，使出一招「雨打漂萍」，避过了$N的攻击。
+[dodge] dengping-dushui.c L6  $n使出「物换星移」，滴溜溜一个转身，从$N身旁擦身而过，反而到了$N身后。
+[dodge] dengping-dushui.c L7  $n一招「落叶随风」，身体如一片落叶一般飘了出去，身行之潇洒，迅速到了极处。
+[dodge] dodge.c L6  但是和$p$l偏了几寸。
+[dodge] dodge.c L7  但是被$p机灵地躲开了。
+[dodge] dodge.c L8  但是$n身子一侧，闪了开去。
+[dodge] dodge.c L9  但是被$p及时避开。
+[dodge] dodge.c L10  但是$n已有准备，不慌不忙的躲开。
+[parry] douzhuan-xingyi.c L9  只听见「锵」一声，$n用兵刃轻轻一托，化解了$N这一击。
+[parry] douzhuan-xingyi.c L10  但是被$n用手中兵刃卸开。
+[parry] douzhuan-xingyi.c L11  但是$n身子一侧，随手转动手中的兵刃，让$N感觉到有力难施。
+[parry] douzhuan-xingyi.c L15  但是被$p双掌一推，$N的攻势顿时变了方向。
+[parry] douzhuan-xingyi.c L16  $n身形一转，$N只觉得的所有的力道全部都落到了空处。
+[parry] douzhuan-xingyi.c L17  但是$N感觉像打到棉花上一样，说不出的怪异。
+[parry] dugu-jiujian.c L6  却见$n踏前一步，剑式斜指你的右臂，想要使$P闪身而退。
+[parry] dugu-jiujian.c L7  $n以攻为守，以进为退，凝神运气向$P猛攻快打地挥出方位大异的泰山「快活三」三剑。
+[parry] dugu-jiujian.c L8  $n剑法突变，剑势伸缩不定，奔腾矫夭，逆使嵩山剑法的「天外玉龙」企图迫使$P变招。
+[parry] dugu-jiujian.c L9  $n突然一剑点向$P的$l，虽一剑却暗藏无数后着，$P手足无措，攻势不由自主停了下来。
+[parry] dugu-jiujian.c L10  $n不闪不避，举剑闪电般使出「叠翠浮青」反削$P的$l，想挡过你此招。
+[parry] dugu-jiujian.c L11  $n突然使出青城派松风剑法的「鸿飞冥冥」，长剑对着$P一绞，企图突破$P的攻势。
+[parry] dugu-jiujian.c L12  $n挺剑一招象是「白云出岫」回刺$P的$l，企图将$P的攻势化解。
+[parry] dugu-jiujian.c L13  只见$n不退反进，身如飘风，一式「天柱云气」动向无定，挡住了$P的进攻。
+[parry] dugu-jiujian.c L14  $n不退反进，使出恒山剑招「绵里藏针」，森森剑气充溢四周！架开了$P的这招
+[dodge] feixing-shu.c L8  $n左一点右一晃，随即回到原地，轻巧地躲过了$N这一招。
+[dodge] feixing-shu.c L9  $n腾身跃起一个空翻，并顺势闪到一边。
+[dodge] feixing-shu.c L10  $n轻轻往旁边一纵，就已离$N有了相当的距离，$N这一招自然失效。
+[dodge] feixing-shu.c L11  $n揉身而上，轻灵地跃过$N，闪到了$N的背后。
+[dodge] feixing-shu.c L12  $n身形急闪，斜向前一步，竟然已经躲开了$N的这一招。
+[dodge] feixing-shu.c L13  $N眼前一花，却见$n竟然已离自己有数丈之远，却没见$n如何躲过自己的攻击的?�n
+[dodge] feixing-shu.c L14  $N一个不留神，$n已没了踪影。$N急转身，却见$n在那儿向自己招手。
+[dodge] feixing-shu.c L15  $N一招攻出，$n已然不见，$N茫然四顾，却不见$n的影子！
+[dodge] feiyan-huixiang.c L8  但是$n身形飘忽，轻轻一纵，一招「乳燕投林」，举重若轻的避开这一击。
+[dodge] feiyan-huixiang.c L9  $n身随意转，一式「雪花飞舞」，倏地往一旁飘开数尺，避过了这一招。
+[dodge] feiyan-huixiang.c L10  可是$n侧身一让，使出「柳絮轻飘」，$N这一招扑了个空。
+[dodge] feiyan-huixiang.c L11  却见$n足不点地，一招「腾云驾雾」，身形滴溜溜一转，往旁闪开数尺，躲了开去。
+[dodge] feiyan-huixiang.c L12  $n左脚一点右脚背，身形往上一拔，一招「一鹤冲天」，轻轻巧巧地避开了这一招。
+[dodge] feiyan-zoubi.c L6  $n身形急转，避过了$N的攻势。
+[dodge] feiyan-zoubi.c L7  可是$n拔地而起，躲过了$N这一招。
+[dodge] feiyan-zoubi.c L8  $n作闪右避，总算躲过了$N这一招。
+[dodge] henshan-shenfa.c L4  $n一式「风雨飘渺」，身子掣忽一转，$N只觉的眼前一花，失去了目标。
+[dodge] henshan-shenfa.c L5  $n一式「直冲云霄」，双脚点地，身子突然拔高了丈许，缓缓飘落在$N身后。
+[dodge] henshan-shenfa.c L6  $n一式「入梦入幻」，身行一晃，顿时无数条身影一下子出现在$N的面前。
+[dodge] henshan-shenfa.c L7  $n一式「捕风捉影」，飘然向后一退，躲开$N的凌厉攻势。
+[dodge] henshan-shenfa.c L8  $n一式「顺风急行」，身体急转，化为一道白光，虚幻不定的出现在$N的周围。
+[dodge] huashan-shenfa.c L6  $n一式「巨鹏亮翅」，两臂鹏举如翼，在剌剌风声中，从$N头顶横跃而过。
+[dodge] huashan-shenfa.c L7  $n一式「风送紫霞」，如一阵清风，舒缓地闪过了$N的凌厉攻势。
+[dodge] huashan-shenfa.c L8  $n一式「燕回朝阳」，轻盈地一跃，一转眼间便绕到了$N的身后。
+[dodge] huashan-shenfa.c L9  $n一式「却别苍松」，一转身间，向后飘出近一丈远
+[dodge] huashan-shenfa.c L10  $n一式「旭日初升」，全身笔直，拔地而起，在半空中一转，已落到几丈远的地方。
+[dodge] huashan-shenfa.c L11  $n一式「金雁横空」，身体如一只金雁般行云流水地滑出丈余。
+[dodge] huashan-shenfa.c L12  $n一式「晚月朗星」，双脚点地，全身化为一道白影，急速绕着$N打了几转。
+[dodge] huashan-shenfa.c L13  $n一式「幻眼云湮」，身形陡地变得飘忽不定，令$N无法看清。
+[dodge] huashan-shenfa.c L14  $n一式「苍龙盘岭」，宛若一条矫矢苍龙，围着$N急速地盘旋了几圈。
+[parry] jinguan-yusuo.c L5  却见$n双手轮转，护住周身，顿时将$N的招数完全封锁。
+[parry] jinguan-yusuo.c L6  但是$n身形急变，内劲迸发，将$N的攻势阻隔开来。
+[parry] jinguan-yusuo.c L7  但是$n身子微侧，双手同时一拨，已将$N的招数卸于无形。
+[parry] jinshe-jian.c L8  $n不退反进，气走周天，手中的$v狠狠磕开了$N的$w。
+[parry] jinshe-jian.c L9  $n回剑自守，架住了$N的$w。
+[parry] jinshe-jian.c L10  $n手中的$v化作千百把，护住了全身。
+[parry] jinshe-jian.c L11  $n手中的$v自上削下，几乎将$N的$w削成两段。
+[dodge] jinshe-youshenbu.c L4  $n身行如鬼魅般一晃，刹那间已远去数丈之外，$N顿时扑了个空。
+[dodge] jinshe-youshenbu.c L5  $n的身行顿时变得如蛇一般柔软，随着$N的招式左右摆动，竟使得$N招招落空。
+[dodge] jinshe-youshenbu.c L6  $n如一缕青烟般绕着$N飞快旋转，看得$N一阵头晕眼花，急忙收招跳开。
+[dodge] jinshe-youshenbu.c L7  $n怪异的一笑，身行朦胧，$N的凌厉招式竟然透体而过，原来竟是一具幻影。
+[parry] jinshe-zhang.c L150  $n使出「粘」字诀，双掌一划，引偏了$N的$w。
+[parry] jinshe-zhang.c L154  $n施展出金蛇游身掌，轻描淡写的化解了$N的攻势。
+[dodge] jinyan-gong.c L4  $n足尖在地面一点，身形拔地而起，躲开了这一招。
+[dodge] jinyan-gong.c L5  却不料$n身形一转，突然转到了$N的身后。
+[dodge] jinyan-gong.c L6  $n随着$N攻来的招式飘了起来，就如一片微风中的柳絮一般。
+[dodge] jinyan-gong.c L7  $n身形左一晃、右一闪，不知怎么的，从攻击的间隙中钻了出来。
+[dodge] jinyan-gong.c L8  $n足不点地地围绕$N连绕三个大圈，把$N这一招避了开去。
+[dodge] jinyan-gong.c L9  $n连旋数个大圈，跟着又是一个大圈，身形高高地拔了起来。
+[dodge] jiuyin-shengong.c L12  $n动也不动，把$N震到一边。
+[dodge] jiuyin-shengong.c L13  $n身形微微一抖，将$N迫退。
+[dodge] jiuyin-shengong.c L14  $n手足忽的一晃，$N竟然无法进击，只能自保。
+[dodge] jiuyin-shengong.c L15  $n轻轻一格，将天下所有进攻招数全部封死。
+[dodge] juechen-shenfa.c L4  $n一个「银鹭渡海」，跃起数尺，躲过了$N这一招。
+[dodge] juechen-shenfa.c L5  $n身形向后一纵，使出一招「玉兔落尘」，避过了$N的攻击。
+[dodge] juechen-shenfa.c L6  $n使出「锦鲤穿沙」，恰好躲过了$N的攻势。
+[dodge] juechen-shenfa.c L7  $n一招「灵狐幻遁」，姿态美妙地躲了开去。
+[dodge] juemen-gun.c L7  $n右脚轻轻一点跃开躲过了$N的攻击。
+[dodge] juemen-gun.c L8  $n向旁边扑出，顺势一滚，闪到一边。
+[dodge] juemen-gun.c L9  $n斜里冲前一步，身法诡异，$N这一招落到空处。
+[dodge] juemen-gun.c L10  $n忽然直身飞入半空，很久也不见人影，半响后竟闪到了$N的背后。
+[dodge] juemen-gun.c L11  $n突然一个急转身，$N的这一招滑到了一边。
+[dodge] jueqing-shenfa.c L4  $n一式「落花有意」，身子掣忽一转，$N只觉的眼前一花，失去了目标。
+[dodge] jueqing-shenfa.c L5  $n一式「俯瞰群峰」，双脚点地，身子突然拔高了丈许，缓缓飘落在$N身后。
+[dodge] jueqing-shenfa.c L6  $n一式「移行换影」，身行一晃，顿时无数条身影一下子出现在$N的面前。
+[dodge] jueqing-shenfa.c L7  $n一式「马失前蹄」，飘然向后一退，躲开$N的凌厉攻势。
+[dodge] jueqing-shenfa.c L8  $n一式「梦醒时分」，身体急转，化为一道白光，虚幻不定的出现在$N的周围。
+[dodge] kuihua-mogong.c L7  $n微微一动，已然远去，使$N的进攻全然无用。
+[dodge] kuihua-mogong.c L8  $n霎时间平移了数步，如鬼如魅，使$N全然无法掌握。
+[dodge] kuihua-mogong.c L9  $n忽的一退，闪去天下任何追击。
+[dodge] kuihua-mogong.c L10  $n足不离地，腰肢猛摆，居然将$N的进攻全部躲过。
+[dodge] lianhuan-mizongtui.c L7  $n身形微微一晃，双足连环踢出，将$N硬生生迫退。
+[dodge] lianhuan-mizongtui.c L8  $n错步上前，单足忽的一抬，将$N的攻势全部挡回，只能自保。
+[dodge] lianhuan-mizongtui.c L9  $n双足轻轻点地，猛的拔地而起，躲开了$N的招式。
+[dodge] lingbo-weibu.c L6  可是$n侧身一让，$N这一招扑了个空。
+[dodge] lingbo-weibu.c L7  却见$n足不点地，往旁窜开数尺，躲了开去。
+[dodge] lingbo-weibu.c L8  $n身形微晃，有惊无险地避开了$N这一招。
+[dodge] lingbo-weibu.c L9  $n跨出几步，落点怪异莫测，让$N这一招没有发挥任何作用。
+[dodge] lingbo-weibu.c L10  $n自顾自的走出几步，浑然不理$N出招攻向何处。
+[dodge] lingbo-weibu.c L11  $N这一招眼看就要击中，可是$n往旁边一让，去点之妙，实在是匪夷所思。
+[dodge] lingbo-weibu.c L12  $n往前一迈，忽然后退，恰恰避开$N这一招，有惊无险。
+[dodge] lingxu-bu.c L6  $n一式「雪地莲花」，身子掣忽一转，$N只觉得眼前一花，失去了目标。
+[dodge] lingxu-bu.c L7  $n一式「一狐冲天」，双脚点地，身子突然拔高了丈许，缓缓飘落在$N身后。
+[dodge] lingxu-bu.c L8  $n一式「移行幻影」，身形一晃，顿时无数条身影一下子出现在$N的面前。
+[dodge] lingxu-bu.c L9  $n一式「狡兔三窟」，飘然向后一退，躲开$N的凌厉攻势。
+[dodge] lingxu-bu.c L10  $n一式「烟雨飘渺」，身体急转，化为一道白光，虚幻不定的出现在$N的周围。
+[dodge] liuying-bu.c L4  $n一式「高山流水」，身子掣忽一转，$N只觉的眼前一花，失去了目标。
+[dodge] liuying-bu.c L5  $n一式「玄冥幽幽」，双脚点地，身子突然拔高了丈许，缓缓飘落在$N身后。
+[dodge] liuying-bu.c L6  $n一式「幽幽空行」，身行一晃，顿时无数条身影一下子出现在$N的面前。
+[dodge] liuying-bu.c L7  $n一式「皓月冥星」，身体急转，化为一道白光，虚幻不定的出现在$N的周围。
+[parry] lonely-sword.c L6  却见$n踏前一步，剑式斜指你的右臂，想要使$P闪身而退。
+[parry] lonely-sword.c L9  $n突然一剑点向$P的$l，虽一剑却暗藏无数后着，$P手足无措，攻势不由自主停了下来！
+[dodge] meihua-zhuang.c L4  $n一个「银鹭渡海」，跃起数尺，躲过了$N这一招。
+[dodge] meihua-zhuang.c L5  $n身形向后一纵，使出一招「玉兔落尘」，避过了$N的攻击。
+[dodge] meihua-zhuang.c L6  可是$n身形向后一纵，使出一招「梅花三弄」，避过了$N的攻击。
+[dodge] meihua-zhuang.c L7  $n使出「锦鲤穿沙」，恰好躲过了$N的攻势。
+[dodge] meihua-zhuang.c L8  $n一招「灵狐幻遁」，姿态美妙地躲了开去。
+[dodge] meihua-zhuang.c L9  可是$n一招「踏雪寻梅」，姿态美妙地躲了开去。
+[dodge] never-defeated.c L6  $n移开数步，恰好躲过了$N的攻击。
+[dodge] never-defeated.c L7  $n忽然反击，直指$N的破绽，逼得$N只能回守。
+[dodge] never-defeated.c L8  $n轻身闪避，将$N的实招全部躲过。
+[dodge] never-defeated.c L9  $n脚下一个跄踉，似乎无意，却刚好躲过$N这一击。
+[parry] parry.c L6  只听见「锵」一声，被$p格开了。
+[parry] parry.c L7  结果「当」地一声被$p挡开了。
+[parry] parry.c L8  但是被$n用手中兵刃架开。
+[parry] parry.c L9  但是$n身子一侧，用手中兵刃格开。
+[parry] parry.c L13  但是被$p格开了。
+[parry] parry.c L14  结果被$p挡开了。
+[dodge] piaoyibu.c L4  $n一个「银鹭渡海」，跃起数尺，躲过了$N这一招。
+[dodge] piaoyibu.c L5  $n身形向后一纵，使出一招「玉兔落尘」，避过了$N的攻击。
+[dodge] piaoyibu.c L6  $n使出「锦鲤穿沙」，恰好躲过了$N的攻势。
+[dodge] piaoyibu.c L7  $n一招「灵狐幻遁」，姿态美妙地躲了开去。
+[dodge] pixie-jian.c L5  突然之间，白影急幌，$n向后滑出丈余，立时又回到了原地，躲过了$N这一招。
+[dodge] pixie-jian.c L6  $n手臂回转，在$N手肘下一推，顺势闪到一旁。
+[dodge] pixie-jian.c L7  $n右手伸出，在$N手腕上迅速无比的一按，顺势跳到一旁。
+[dodge] pixie-jian.c L8  $n身形飘忽，有如鬼魅，转了几转，移步到$N的身后，躲过了$N这一招。
+[dodge] pixie-jian.c L9  $N只觉眼前一花，似乎见到$n身形一幌，但随即又见$n回到原地，却似从未离开。
+[dodge] pixie-jian.c L10  $N眼睛一花，$n已没了踪影。突然$n从身后拍了一下$N的头，轻轻跃开。
+[dodge] pixie-jian.c L11  $n嫣然一笑，诡异之极，$N竟不知如何是好，停住了攻击。
+[parry] qiankun-danuoyi.c L7  $N一招击在$n身上，却被$n暗运乾坤大挪移，将内力尽数移入地下。
+[parry] qiankun-danuoyi.c L8  $n轻轻一带，$N发现自己招数回击过来，吓得往后倒退几步。
+[parry] qiankun-danuoyi.c L9  $n手臂回转，在$N手肘下轻轻一推，$N招数落空。
+[parry] qiankun-danuoyi.c L10  $n右手伸出，在$N手腕上轻轻一拉，$N收势不住，直往前扑去。
+[parry] qiankun-danuoyi.c L11  $n身形不动，$N一招击下，有如石沉大海，不觉呆住了。
+[parry] qiankun-danuoyi.c L12  $n左牵右引，$N如身处漩流，连续转了好几个圈子。
+[parry] qiankun-danuoyi.c L13  $n双手回圈，$N只觉得前面好象有一堵墙，再也攻不进去。
+[parry] qiankun-danuoyi.c L14  $n轻轻一转，$N一招击在地上，只打得尘土飞扬。
+[dodge] qingfu-shenfa.c L10  只见$n一招「福满乾坤」，身形陡然纵起，躲过了$N这一招。
+[dodge] qingfu-shenfa.c L11  $n一式「五蝠献寿」，身形晃动，向一旁飘出，避开了$N这一招。
+[dodge] qingfu-shenfa.c L12  $n使出「洞天福地」，一个空心筋斗向后翻出，避开了$N的凌厉攻势。
+[dodge] qingfu-shenfa.c L13  $n一招「云龙百蝠」，身随意转，$N只觉眼前一花，$n已绕至$N的身后。
+[dodge] qiulin-shiye.c L6  只见$n略一低头，形似弯腰拾叶，轻而易举的躲过$N这一招。
+[dodge] qiulin-shiye.c L7  但是$n目光流转，双肩微动，脚步轻移已避开了$N的攻击。
+[dodge] qiulin-shiye.c L8  然而$n微微移步向前，仿佛直走中宫却又飘忽不定，$N的攻势全部落空。
+[dodge] qiulin-shiye.c L9  但是$n身形如竹叶飞舞，随风绕着$N的出招飘动，好象要击中，却若无物。
+[dodge] qiulin-shiye.c L10  可是$n身随意转，仿佛闲庭散步，人却已在数丈以外，闪过了这一招。
+[dodge] qixing-bu.c L6  $n一式「翩翩若惊鸿」，身不倾，脚不移，身体如行云流水般直滑出丈余。
+[dodge] qixing-bu.c L7  $n一式「游龙出海」，忽然一弯腰，全身贴地而行，顿时闪过了$N的凌厉攻势。
+[dodge] qixing-bu.c L8  $n一式「倒转七星」，足不动，手不抬，一转眼间便绕到了$N的身后。
+[dodge] qixing-bu.c L9  $n一式「无影无踪」，一转身间，四面八方飘动着无数个$n的身影，令$N手足无措。
+[dodge] qixing-bu.c L10  $n一式「逆转乾坤」，左踏巽，右转乾，身行一晃，便到几丈远的地方。
+[dodge] qixing-bu.c L11  $n一式「直冲云霄」，身在空中，左脚在右足上一点，从$N头顶腾空而过。
+[dodge] qixing-bu.c L12  $n一式「芙蓉出水」，长袖一拂，全身化为一道白影，幽幽地从$N头顶飘落。
+[dodge] qixing-bu.c L13  $n一式「秋风扫落叶」，身行倏的从$N的眼前直绕到身后，$N瞪大了两眼，不明所以。
+[dodge] qixing-bu.c L14  $n一式「蓦然回手」，身行倏的从$N的眼前飘过，潇洒之极。
+[dodge] renshu.c L6  $n身子一扭，姿势颇为怪异，躲过了$N这一招。
+[dodge] renshu.c L7  可是$n突然抱头滚地而走，躲过了$N这一招。
+[dodge] renshu.c L8  $n突然身边弥漫起一团白雾，让$N失去了方向。
+[dodge] renshu.c L9  $n忽然身形加快，使$N失去了$n的踪迹。
+[dodge] renshu.c L10  $n突然匍匐于地，使$N招数全然落空。
+[dodge] shaolin-shenfa.c L7  $n一式「一苇渡江」，前后脚脚尖脚跟相靠，身体如行云流水般滑出丈余。
+[dodge] shaolin-shenfa.c L8  $n一式「雨燕掠波」，双臂前伸，全身贴地平飞，顿时闪过了$N的凌厉攻势。
+[dodge] shaolin-shenfa.c L9  $n一式「移步换形」，足不动，手不抬，一转眼间便绕到了$N的身后。
+[dodge] shaolin-shenfa.c L10  $n一式「分身化影」，一转身间，四面八方飘动着无数个$n的身影，令$N手足无措。
+[dodge] shaolin-shenfa.c L11  $n一式「孤骛落日」，全身笔直，拔地而起，在半空中一转，已落到几丈远的地方。
+[dodge] shaolin-shenfa.c L12  $n一式「鸿雁双飞」，两臂鹏举如翼，在剌剌风声中，从$N头顶横跃而过。
+[dodge] shaolin-shenfa.c L13  $n一式「苍龙出水」，双脚点地，全身化为一道白影，急速绕着$N打了几转。
+[dodge] shaolin-shenfa.c L14  $n一式「稚凤归巢」，身体如陀螺般急转，气流形成一个个漩涡，令$N陷身其间，动弹不得。
+[dodge] shenghuo-bu.c L4  $n身形急转，避过了$N的攻势。
+[dodge] shenghuo-bu.c L5  可是$n拔地而起，躲过了$N这一招。
+[dodge] shenghuo-bu.c L6  $n左闪右避，总算躲过了$N这一招。
+[dodge] shenkong-xing.c L9  $n使出一招「心空」，身体向侧后飘去。
+[dodge] shenkong-xing.c L10  $n使出一招「誓言空」，双足一点，跃至数丈之外。
+[dodge] shenkong-xing.c L11  $n使出一招「莲空」，身形一变，滑至$N身后。
+[dodge] shenkong-xing.c L12  $n大吼一声，使出一招「大安空」，从$N头顶越过。
+[dodge] shenkong-xing.c L13  $n使出一招「佛空」，如轻鸿般飘去，瞬间又闪至$N面前。
+[dodge] shenkong-xing.c L14  $n使出一招「金刚空」，顿时$N周围都是$n的身影。
+[dodge] shenxing-baibian.c L8  $n一式「行云流水」，身不倾，脚不移，身体如行云流水般直滑出丈余。
+[dodge] shenxing-baibian.c L9  $n一式「潜音夜行」，忽然一弯腰，全身贴地而行，顿时闪过了$N的凌厉攻势。
+[dodge] shenxing-baibian.c L10  $n一式「移步换形」，足不动，手不抬，一转眼间便绕到了$N的身后。
+[dodge] shenxing-baibian.c L11  $n一式「分身化影」，一转身间，四面八方飘动着无数个$n的身影，令$N手足无措。
+[dodge] shenxing-baibian.c L12  $n一式「凌波微步」，左踏巽，右转乾，身行一晃，便到几丈远的地方。
+[dodge] shenxing-baibian.c L13  $n一式「更上层楼」，身在空中，左脚在右足上一点，从$N头顶腾空而过。
+[dodge] shenxing-baibian.c L14  $n一式「仙子出水」，长袖一拂，全身化为一道白影，幽幽地从$N头顶飘落。
+[dodge] shenxing-baibian.c L15  $n一式「峰回路转」，身体如陀螺般急转，登时一股气流涌出，令$N难以动弹。
+[dodge] shenxing-baibian.c L16  $n一式「临行秋波」，身行倏的从$N的眼前直绕到身后，$N瞪大了两眼，不明所以。
+[dodge] shenxing-baibian.c L17  $n一式「浪子回头」，身行倏的从$N的眼前飘过，长发一甩，潇洒之极。
+[dodge] shexing-lifan.c L5  只见$n清啸一声，身体向上笔直地纵起丈余，躲过了$N这一招。
+[dodge] shexing-lifan.c L6  $n身形飘忽，灵巧无比，轻轻向后一纵，早已避开。
+[dodge] shexing-lifan.c L7  只见$n身形随意转，如同水蛇一般，倏地往一旁挪开了三尺，避过了这一招。
+[dodge] shexing-lifan.c L8  可是$n着地一个猛翻，侧身一让，$N这一招扑了个空。
+[dodge] shexing-lifan.c L9  却见$n蛮腰摆动，足不点地，往旁窜开数尺，躲了开去。
+[dodge] shexing-lifan.c L10  $n飞身跃起，在半空中一个翻滚，身形一晃，有惊无险地避开了$N这一招。
+[dodge] sixiang-bufa.c L4  只见$n一招「少阴步」，身体向上笔直地纵起丈余，躲过了$N这一招。
+[dodge] sixiang-bufa.c L5  $n一个「乾兑步」，向后纵出数丈之远，避开了$N的凌厉攻势。
+[dodge] sixiang-bufa.c L6  $n使出「离震步」，向一旁飘然纵出，轻轻着地。
+[dodge] sixiang-bufa.c L7  但是$n身形飘忽，使出「少阳步」，轻轻一纵，早已避开。
+[dodge] sixiang-bufa.c L8  $n身随意转「太阴步」，倏地往一旁挪开了三尺，避过了这一招。
+[dodge] sixiang-bufa.c L9  可是$n侧身一让，一个「巽坎步」，$N这一招扑了个空。
+[dodge] taixuan-gong.c L5  $n体内太玄真气迸发，忽见$n左手拍出，劲风到处，把$N震到一边。
+[dodge] taixuan-gong.c L6  $n手臂回转，抓住$N手肘一推，将$N远远掷开。
+[dodge] taixuan-gong.c L7  $n默念太玄口诀，两腿轻蹬，激跃而出，竟已落在十数丈外。
+[dodge] taixuan-gong.c L8  $N只觉眼前一花，只见到$n身形一幌，自己的招数居然莫名其妙就落空了。
+[dodge] taxue-wuhen.c L6  $n左一点右一晃，随即回到原地，轻巧地躲过了$N这一招。
+[dodge] taxue-wuhen.c L7  $n腾身跃起一个空翻，并顺势闪到一边。
+[dodge] taxue-wuhen.c L8  $n轻轻往旁边一纵，就已离$N有了相当的距离，$N这一招自然失效。
+[dodge] taxue-wuhen.c L9  $n揉身而上，轻灵地跃过$N，闪到了$N的背后。
+[dodge] taxue-wuhen.c L10  $n身形急闪，斜向前一步，竟然已经躲开了$N的这一招。
+[dodge] taxue-wuhen.c L11  $N眼前一花，却见$n竟然已离自己有数丈之远，却没见$n如何躲过自己的攻击。
+[dodge] taxue-wuhen.c L12  $N一个不留神，$n已没了踪影。$N急转身，却见$n在那儿向自己招手。
+[dodge] taxue-wuhen.c L13  $N一招攻出，$n已然不见，$N茫然四顾，却不见$n的影子！
+[dodge] tiannan-bu.c L4  只见$n一招「旱地拔葱」，身体向上笔直地纵起丈余，躲过了$N这一招。
+[dodge] tiannan-bu.c L5  $n一个「雨燕归巢」，向后纵出数丈之远，避开了$N的凌厉攻势。
+[dodge] tiannan-bu.c L6  $n使出「破土而出」，向一旁飘然纵出，轻轻着地。
+[dodge] tiannan-bu.c L7  但是$n身形飘忽，一招「无中生有」轻轻一纵，早已避开。
+[dodge] tiannan-bu.c L8  $n身随意转，一招「乘风而去」倏地往一旁挪开了三尺，避过了这一招。
+[dodge] tiannan-bu.c L9  可是$n侧身一让，一招「鲧化大鹏」$N这一招扑了个空。
+[dodge] tiannan-bu.c L10  却见$n足不点地，一招「青云直上」往旁窜开数尺，躲了开去。
+[dodge] tiannan-bu.c L11  $n身形微晃，一招「凤翔九天」有惊无险地避开了$N这一招。
+[dodge] tiannan-step.c L4  只见$n一招「旱地拔葱」，身体向上笔直地纵起丈余，躲过了$N这一招。
+[dodge] tiannan-step.c L5  $n一个「雨燕归巢」，向后纵出数丈之远，避开了$N的凌厉攻势。
+[dodge] tiannan-step.c L6  $n使出「破土而出」，向一旁飘然纵出，轻轻着地。
+[dodge] tiannan-step.c L7  但是$n身形飘忽，一招「无中生有」轻轻一纵，早已避开。
+[dodge] tiannan-step.c L8  $n身随意转，一招「乘风而去」倏地往一旁挪开了三尺，避过了这一招。
+[dodge] tiannan-step.c L9  可是$n侧身一让，一招「鲧化大鹏」$N这一招扑了个空。
+[dodge] tiannan-step.c L10  却见$n足不点地，一招「青云直上」往旁窜开数尺，躲了开去。
+[dodge] tiannan-step.c L11  $n身形微晃，一招「凤翔九天」有惊无险地避开了$N这一招。
+[dodge] tianshan-feidu.c L4  $n一式「龙腾势」，身形一转，猛的跳向一旁,躲过了$N的攻势。
+[dodge] tianshan-feidu.c L5  $n一式「退马势」，双臂置于身后，不急不缓，昂首从$N眼前跨过。
+[dodge] tianshan-feidu.c L6  $n一式「虎跃势」，不退反进，一下子绕到了$N的身后。
+[dodge] tianshan-feidu.c L7  $n一式「摆荷势」，缓缓的向后一退，轻松让过了$N的凌厉攻势。
+[dodge] tianshan-feidu.c L8  $n一式「插柳势」，左手一扬，身形一晃，便向右飘出丈远。
+[dodge] tianshan-feidu.c L9  $n一式「落瀑势」，全身化为一道白影，忽的一个空翻，从左边飘到右边。
+[dodge] tianshan-feidu.c L10  $n一式「揽月势」，宛若一条矫矢苍龙，倏的拔地而起，令$N不敢仰视。
+[dodge] tiyunzong.c L4  只见$n一招「白鹤冲天」，身体向上笔直地纵起丈余，躲过了$N这一招。
+[dodge] tiyunzong.c L5  $n一个「鹞子翻身」，向后纵出数丈之远，避开了$N的凌厉攻势。
+[dodge] tiyunzong.c L6  $n使出「大鹏展翅」，向一旁飘然纵出，轻轻着地。
+[dodge] tiyunzong.c L7  但是$n身形飘忽，轻轻一纵，早已避开。
+[dodge] tiyunzong.c L8  $n身随意转，倏地往一旁挪开了三尺，避过了这一招。
+[dodge] tiyunzong.c L9  可是$n侧身一让，$N这一招扑了个空。
+[dodge] tiyunzong.c L10  却见$n足不点地，往旁窜开数尺，躲了开去。
+[dodge] tiyunzong.c L11  $n身形微晃，有惊无险地避开了$N这一招。
+[parry] wai-bagua.c L8  可是却被$n利用八卦四方的巧劲轻轻御开，化解了$N这一击。
+[parry] wai-bagua.c L9  但是被$n手中兵刃利用八卦劲巧妙地卸开。
+[parry] wai-bagua.c L10  但是$n按照八卦方位，随手转动手中的$p，让$N只感无从下手。
+[parry] wai-bagua.c L14  可是却被$n利用八卦四方的巧劲轻轻御开，化解了$N这一击。
+[parry] wai-bagua.c L15  $n身形一转，双手按照八卦方位打出，使得$N所有的攻势全部落空。
+[parry] wai-bagua.c L16  但是$N感觉像打到棉花上一样，力道已全被$n利用八卦劲卸去。
+[dodge] wudu-shu.c L4  只见$n清啸一声，身体向上笔直地纵起丈余，躲过了$N这一招。
+[dodge] wudu-shu.c L5  $n身形飘忽，灵巧无比，轻轻向后一纵，早已避开。
+[dodge] wudu-shu.c L6  只见$n身行随意转，如同水蛇一般，倏地往一旁挪开了三尺，避过了这一招。
+[dodge] wudu-shu.c L7  可是$n着地一个猛翻，侧身一让，$N这一招扑了个空。
+[dodge] wudu-shu.c L8  却见$n蛮腰摆动，足不点地，往旁窜开数尺，躲了开去。
+[dodge] wudu-shu.c L9  $n飞身跃起，在半空中一个翻滚，身形一晃，有惊无险地避开了$N这一招。
+[dodge] xiaoyaoyou.c L4  $n一个「蜻蜓点水」，躲过了$N这一招。
+[dodge] xiaoyaoyou.c L5  $n身形向后一纵，使出一招「细胸巧翻云」，避过了$N的攻击。
+[dodge] xiaoyaoyou.c L6  $n使出「虚怀若谷」，恰好躲过了$N的攻势。
+[dodge] xiaoyaoyou.c L7  但是$n身形飘忽，轻轻一纵，早已避开。
+[dodge] xiaoyaoyou.c L8  $n身形微晃，有惊无险地避开了$N这一招。
+[dodge] xiyang-boji.c L6  $n身子一扭，恰好躲过了$N这一招。
+[dodge] xiyang-boji.c L7  可是$n突然飞身后退，敏捷的躲过了$N这一招。
+[dodge] xiyang-boji.c L8  $n奋力横移，闪开了$N的追击。
+[dodge] xiyang-boji.c L9  $n身随$N转动，忽快忽慢，让$N无法捕捉到$n的踪影。
+[dodge] xiyang-boji.c L10  $n嗔目大喝，气势异样恢弘，$N手一软，招数全然落空。
+[dodge] xuanfeng-tui.c L4  $n身形微微一晃，双足连环踢出，将$N硬生生迫退。
+[dodge] xuanfeng-tui.c L5  $n错步上前，单足忽的一抬，将$N的攻势全部挡回，只能自保。
+[dodge] xuanfeng-tui.c L6  $n双足轻轻点地，猛的拔地而起，躲开了$N的招式。
+[dodge] xuefu-mizong.c L7  只见$n一招「福满乾坤」，身形陡然纵起，躲过了$N这一招。
+[dodge] xuefu-mizong.c L8  $n一式「五蝠献寿」，身形晃动，向一旁飘出，避开了$N这一招。。
+[dodge] xuefu-mizong.c L9  $n使出「洞天福地」，一个空心筋斗向后翻出，避开了$N的凌厉攻势。
+[dodge] xuefu-mizong.c L10  $n一招「云龙百蝠」，身随意转，$N只觉眼前一花，$n已绕至$N的身后。
+[dodge] xuefu-mizong.c L11  $n一式「血蝠迷踪」，身子掣忽一转，$N只觉的眼前一花，失去了目标。
+[dodge] yan-fly.c L6  $n一个「比翼双飞」，随着$N的攻势飘起，从容躲过这一招。
+[dodge] yan-fly.c L7  $n使出一招「巧燕穿云」，猛然纵起丈余，结果$N扑了个空。
+[dodge] yan-fly.c L8  $n身形一摇，幻出几个人影，一招「叶底飞燕」躲过了$N的攻势。
+[dodge] yan-fly.c L9  $n一招「飞鸟投林」纵身跃起，倏忽已落至$N身后。
+[dodge] yan-fly.c L10  $n左一摇，右一晃，一招「紫燕呢喃」已轻松闪过。
+[dodge] yanzi-chuanyun.c L4  $n一个「飞燕回翔」，跃起数尺，躲过了$N这一招。
+[dodge] yanzi-chuanyun.c L5  $n身形向后一纵，使出一招「乳燕归巢」，避过了$N的攻击。
+[dodge] yanzi-chuanyun.c L6  $n使出「燕子穿云」，恰好躲过了$N的攻势。
+[dodge] yanzi-chuanyun.c L7  $n一招「灵燕九转」，姿态美妙地躲了开去。
+[dodge] yiwei-dujiang.c L7  $n一式「一苇渡江」，前后脚脚尖脚跟相靠，身体如行云流水般滑出丈余。
+[dodge] yiwei-dujiang.c L8  $n一式「雨燕掠波」，双臂前伸，全身贴地平飞，顿时闪过了$N的凌厉攻势。
+[dodge] yiwei-dujiang.c L9  $n一式「苍龙出水」，双脚点地，全身化为一道白影，急速绕着$N打了几转。
+[dodge] yiwei-dujiang.c L10  $n身形飘飘，使出一招「身随意转」，避过了$N的攻击。
+[dodge] yiwei-dujiang.c L11  $n使出「洛河清波」，犹如在水面滑行一般，身形晃了开去。
+[dodge] yiwei-dujiang.c L12  $n一个「银鹭渡海」，跃起数尺，躲过了$N这一招。
+[dodge] yixingbu.c L5  $n漫不经心的向左迈出一步，刚好避过$N的凌厉攻势。
+[dodge] yixingbu.c L6  可是$n不紧不慢往右走了一步，躲过了$N这一招。
+[dodge] yixingbu.c L7  但是$n身形飘忽，轻轻一纵，早已避开。
+[dodge] yixingbu.c L8  $n身随意转，倏地往一旁挪开了三尺，避过了这一招。
+[dodge] yixingbu.c L9  可是$n侧身一让，$N这一招扑了个空。
+[dodge] yixingbu.c L10  却见$n足不点地，往旁窜开数尺，躲了开去。
+[dodge] yixingbu.c L11  $n身形微晃，有惊无险地避开了$N这一招。
+[dodge] yixingbu.c L12  $n看似无心地信手一拂，肩头微侧,堪堪避过了$N这一招。
+[dodge] youshen-zhang.c L6  $n身形微微一晃，轻飘飘拍出一掌，借力一晃，身形已落至$N十步之外。
+[dodge] youshen-zhang.c L7  $n游身穿梭，单掌飘忽不定，缤纷拍出，将$N的攻势全部挡回，只能自保。
+[dodge] youshen-zhang.c L8  $n双足轻轻点地，猛的拔地而起，躲开了$N的招式。
+[dodge] yueying-wubu.c L5  $n身形一晃，纤腰一扭，一招「星河鹭起」，弹地而起。
+[dodge] yueying-wubu.c L6  $n一招「歌尽桃花扇底风」，$N只觉眼前一花，不见了$n的身影。
+[dodge] yueying-wubu.c L7  $n一招「扫尽浮云风不定」，身形微晃，有惊无险地避开了$N这一招。
+[dodge] yueying-wubu.c L8  只见$n身子向后一翻，一招「缥渺孤鸿影」，后荡而起，掠向一旁。
+[dodge] yueying-wubu.c L9  $n一招「起舞弄清影」，长袖翻飞，躲过$N这一招。
+[dodge] yueying-wubu.c L10  却见$n「万顷江田一鹭飞」，冲天而起，一波三折，端是美观。
+[dodge] yueying-wubu.c L11  可是$n一个「流水落花春去也」，侧身一让，$N这一招扑了个空。
+[dodge] yueying-wubu.c L12  只见$n一招「月轮穿沼水无痕」，倒掠身形，凌空两个翻转，退出两丈开外。
+[dodge] yueying-wubu.c L13  $n息气上升，意存玉枕，一招「月在青天影在波」，身子飘然而起。
+[dodge] yujiashu.c L6  $n前后脚脚尖脚跟相靠，身体如行云流水般滑出丈余。
+[dodge] yujiashu.c L7  $n双臂前伸，全身贴地平飞，顿时闪过了$N的凌厉攻势。
+[dodge] yujiashu.c L8  $n足不动，手不抬，一转眼间便绕到了$N的身后。
+[dodge] yujiashu.c L9  $n一转身间，四面八方飘动着无数个$n的身影，令$N手无足措。
+[dodge] yujiashu.c L10  $n全身笔直，拔地而起，在半空中一转，已落到几丈远的地方。
+[dodge] yujiashu.c L11  $n两臂鹏举如翼，在剌剌风声中，从$N头顶横跃而过。
+[dodge] yujiashu.c L12  $n双脚点地，全身化为一道白影，急速绕着$N打了几转。
+[dodge] yujiashu.c L13  $n身体如陀螺般急转，气流形成一个个漩涡，令$N陷身其间，动弹不得。
+[dodge] yunlong-shenfa.c L4  $n一式「龙腾虎跃」，身行一转，猛的跳向一旁,躲过了$N的功势。
+[dodge] yunlong-shenfa.c L5  $n一式「沙场点兵」，双臂置于身后，不急不缓，昂首从$N眼前跨过。
+[dodge] yunlong-shenfa.c L6  $n一式「风雨同舟」，不退反进，一下子绕到了$N的身后。
+[dodge] yunlong-shenfa.c L7  $n一式「养精蓄锐」，缓缓的向后一退，轻松让过了$N的凌厉攻势。
+[dodge] yunlong-shenfa.c L8  $n一式「无心插柳」，左手一扬，身行一晃，便向右飘出丈远。
+[dodge] yunlong-shenfa.c L9  $n一式「苍鹰搏兔」，身体如一只苍鹰，呼的一声从$N的眼前飞过。
+[dodge] yunlong-shenfa.c L10  $n一式「九龙在天」，忽的拔地而起，在半空中一转，已落到几丈远的地方。
+[dodge] yunlong-shenfa.c L11  $n一式「瀑落九天」，全身化为一道白影，忽的一个空翻，从左边飘到右边。
+[dodge] yunlong-shenfa.c L12  $n一式「幻眼云烟」，身形陡地变得飘忽不定，令$N无法看清。
+[dodge] yunlong-shenfa.c L13  $n一式「九天揽月」，宛若一条矫矢苍龙，倏的拔地而起，令$N不敢仰视。
+[dodge] yunv-shenfa.c L4  但是$n身形一转，使出「麝熏微度」，蓦地不见，避开了这一招。
+[dodge] yunv-shenfa.c L5  $n一招「西施浣纱」，身随意转，倏地往一旁挪开了三尺。
+[dodge] yunv-shenfa.c L6  $n身形飘忽，瞻之在前，忽焉在后，却是「走马兰台」的身法。
+[dodge] yunv-shenfa.c L7  $n使出「洛河清波」，犹如在水面滑行一般，身形晃了开去。
+[dodge] yunv-shenfa.c L8  可是$n的身影飘飘渺渺，竟丝毫不着力，是一式「蓬山万重」的身法。
+[dodge] zhaixing-gong.c L7  $n一个「天外摘星」，跃起数尺，躲过了$N这一招。
+[dodge] zhaixing-gong.c L8  $n身形向后一纵，使出一招「飘然出尘」，避过了$N的攻击。
+[dodge] zhaixing-gong.c L9  $n使出「天狼涉水」，恰好躲过了$N的攻势。
+[dodge] zhaixing-gong.c L10  $n一招「织女穿梭」，姿态美妙地躲了开去。
+[dodge] zhaixinggong.c L8  $n一个「天外摘星」，跃起数尺，躲过了$N这一招。
+[dodge] zhaixinggong.c L9  $n身形向后一纵，使出一招「飘然出尘」，避过了$N的攻击。
+[dodge] zhaixinggong.c L10  $n使出「天狼涉水」，恰好躲过了$N的攻势。
+[dodge] zhaixinggong.c L11  $n一招「织女穿梭」，姿态美妙地躲了开去。
+[dodge] zhonghua-aojue.c L4  $n暗运内力，$N的进攻就如击到气墙上，没有半点效果。
+[dodge] zhonghua-aojue.c L5  $n大喝一声，一股气流直冲而出，硬生生震退了$N。
+[dodge] zhonghua-aojue.c L6  $n身子一转，一股旋风将$N的招数全部化解。
+[dodge] zhonghua-aojue.c L7  $n哼然冷笑，微微移动，内力回旋使$N的进攻差之毫厘。
+[dodge] zhuangzi-wu.c L8  可是$n侧身微微一让，$N这一招扑了个空。
+[dodge] zhuangzi-wu.c L9  却见$n足不点地，往旁窜开数尺，躲了开去。
+[dodge] zhuangzi-wu.c L10  $n身形微晃，有惊无险地避开了$N这一招。
+[dodge] zhuangzi-wu.c L11  $n跨出几步，落点怪异莫测，让$N这一招没有发挥任何作用。
+[dodge] zhuangzi-wu.c L12  $n自顾自的走出几步，浑然不理$N出招攻向何处。
+[dodge] zhuangzi-wu.c L13  $N这一招眼看就要击中，可是$n往旁边一让，去点之妙，实在是匪夷所思。
+[dodge] zhuangzi-wu.c L14  $n往前一迈，忽然后退，恰恰避开$N这一招，有惊无险。
+[dodge] zhuifeng-steps.c L8  $n一个「随风而舞」，身形飘忽不定，躲过了$N这一招。
+[dodge] zhuifeng-steps.c L9  $n身形飘飘，使出一招「身随意转」，避过了$N的攻击。
+[dodge] zhuifeng-steps.c L10  $n使出「移步换形」，在千钧一发间躲过了$N的攻势。
+[dodge] zhuifeng-steps.c L11  $n衣袂飘飘，一招「事了拂衣去」，潇洒地避了开去。
+[dodge] zhutian-bu.c L8  只见$n一招「天地钩」，身体腾空，双足向上，笔直地纵起丈余，躲过了$N这一招。
+[dodge] zhutian-bu.c L9  $n身随意转，一式「凤点头」头部前挺，侧身收腹，倏地往一旁挪开了三尺，避过了这一招。
+[dodge] zhutian-bu.c L10  $n双足抓地，身形微晃，一招「鹰爪松」有惊无险地避开了$N这一招。
+[dodge] zhutian-bu.c L11  但是$n身形飘忽，一式「风摆柳」，轻轻一纵，早已避开。
+[dodge] zhutian-bu.c L12  $n一个「阴阳箭」，向后纵出数丈之远，避开了$N的凌厉攻势，立即又欺近$N身旁。
+[dodge] zhutian-bu.c L13  $n使出「日月扣」，双手如钩向一旁飘然纵出，轻轻着地。
+[dodge] zuixian-bu.c L4  $n一式「醉里乾坤」，身子掣忽一转，$N只觉的眼前一花，失去了目标。
+[dodge] zuixian-bu.c L5  $n一式「太白醉酒」，双脚点地，身子突然拔高了丈许，缓缓飘落在$N身后。
+[dodge] zuixian-bu.c L6  $n一式「移行幻影」，身行一晃，顿时无数条身影一下子出现在$N的面前。
+[dodge] zuixian-bu.c L7  $n一式「醉仙望月」，飘然向后一退，躲开$N的凌厉攻势。
+[dodge] zuixian-bu.c L8  $n一式「如梦似幻」，身体急转，化为一道白光，虚幻不定的出现在$N的周围。
+
+【出招】
+badao-daofa.c L4  $N藏刀内收，刀锋自下而上划了个半弧，向$n的$l挥去
+badao-daofa.c L13  $N左掌虚托右肘，手中$w笔直划向$n的$l
+badao-daofa.c L22  $N手中$w绕颈而过，刷地一声自上而下向$n猛劈
+badao-daofa.c L31  $N右手反执刀柄，猛一挫身，$w直向$n的颈中斩去
+badao-daofa.c L40  $N手中$w幻出无数刀尖，化作点点繁星，向$n的$l挑去
+badao-daofa.c L49  $N双手合执$w，拧身急转，刀尖直刺向$n的双眼
+badao-daofa.c L58  $N手中$w划出一个大平十字，向$n纵横劈去
+badao-daofa.c L67  $N反转刀尖对准自己，全身一个翻滚，$w向$n拦腰斩去
+badao-daofa.c L76  $N手中$w的刀光仿佛化成一簇簇烈焰，将$n团团围绕
+badao-daofa.c L85  $N刀尖平指，一片片切骨刀气如飓风般裹向$n的全身
+bagua-dao.c L7  $N脚踏八卦方位，盘身驻地，一招「削耳撩腮」，手中$w由上至下向$n砍去
+bagua-dao.c L17  $N使出「上步劈山」，身形向后乍然一闪，左手急速缠住$n左手，手中$w已罩向$n的$l
+bagua-dao.c L27  $N脚踏八卦方位，反转刀尖，一招「反身劈山」，手中$w竟然用刀背劈向$n的胸前
+bagua-dao.c L37  $N脚下踏着先天八卦的图式，身随意转，手随心动，一式「铁牛耕地」，$w缓缓的斜着向$n推去
+bagua-dao.c L47  $N一招「朝阳刀」，左右腿虚点，$w一提一收，划出一个大平十字，挥向$n的颈部
+bagua-dao.c L57  $N一提气，劲贯刀锋，$w“嗡嗡”做响，一招「上歪门」，自上而下直插$n的头顶
+bagua-dao.c L67  $N使出「下歪门」，左手后撤，刀斜上招架，顺势下剁，刀光不停指向$n的$l
+bagua-dao.c L77  $N使出「回身劈山」，身法陡变，轻灵飘忽，乘$n眼花耳鸣之际，突然右手刀光反卷向$n的$l
+bagua-dao.c L87  $N一招「上势抱刀」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+bagua-dao.c L108  $N蓦的使一招「八卦八阵」，顿时剑光中无数朵刀花从四面八方涌向$n全身
+bagua-quan.c L4  $N双掌一错，使出「乾字决」，双拳一上一下对准$n的$l连拍三招
+bagua-quan.c L14  $N绕着$n一转，满场游走，拳出如风，连绵不绝地击向$n，正是八卦拳中的「坤字决」
+bagua-quan.c L24  $N使出一招「巽字决」，左拳虚击$n的前胸，一错身，右拳迅速横扫$n的太阳穴
+bagua-quan.c L34  $N使一招「坎字决」左拳击出，不等招式使老，右拳已从左拳之底穿出，对准$n的$l「呼」地一拳
+bagua-quan.c L44  $N使出一招「震字决」，身形一低，左手护顶，右手已迅雷不及掩耳的一拳击向$n的裆部
+bagua-quan.c L54  $N左拳突然张开，拳开变掌，直击化为横扫，一招「兑字决」便往$n的$l招呼过去
+bagua-quan.c L64  $N一招「离字决」，顿时幻出重重拳影，气势如虹，铺天盖地袭向$n全身
+bagua-zhang.c L4  $N左肩低，右肩高，左手斜，右手正，一式「怀中抱月」，双掌疾推向$n的肩头
+bagua-zhang.c L14  $N先退又进，使招「猛虎伏桩」，左掌切向$n的$l，跟着右掌变拳，直击他前胸
+bagua-zhang.c L24  $N身法陡然一变，使出一式「沉肘擒拿」，掌影千变万幻，令$n无法躲闪
+bagua-zhang.c L34  $N左掌向外一穿，右掌「游空探爪」斜劈，对准$n的$l拍出一排掌影，隐隐带着风声
+bagua-zhang.c L44  $N左掌画了个圈圈，暗藏诸多变化，右掌推出，一招「金龙抓爪」直取$n的$l
+bagua-zhang.c L54  $N左掌突然张开，变掌为爪，直击化为横扫，一招「遁甲擒踪」便往$n的$l招呼过去
+bagua-zhang.c L64  $N使出「劈雷坠地」，身形凌空飞起，从空中当头向$n的$l出掌攻击
+bagua-zhang.c L74  $N前腿踢出，后腿脚尖点地，一式「双打奇门」，二掌直出，双双攻向$n的上中下三路
+baibian-daxue.c L5  $N一招「指点江山」，手中$w疾点向$n的期门穴!
+baibian-daxue.c L13  $N吐气开声一招「银钩铁划」，$w如灵蛇吞吐，向$n白海穴戳去
+baibian-daxue.c L21  $N向前跨上一步，手中$w一晃，正是一招使出「灵蛇吐雾」，疾点$n的地仓穴
+baibian-daxue.c L29  $N手中的$w左右急晃，舞成一段光芒，使出「千变万化」带着呼呼风声笼罩了$n的章门穴
+baibian-daxue.c L37  $N飞身跃起，一式「千蛇出洞」，卷起漫天笔影，紧紧裹住$n
+baibian-daxue.c L45  $N凝气守中，$w逼出阵阵光芒，挥出「灵台观景」，一招快一招地攻向$n
+baibian-daxue.c L53  $N使出一招「神蛇引路」挺笔中宫直进，$w忽的颤动，中途忽然转而向上变幻无方
+baibian-daxue.c L61  $N侧身手中的$w斜刺，一招「奇采迭出」，刺向$n胸前檀中大穴
+baihua-cuoquan.c L9  $N单手上抬，一招查拳的「冲天炮」，对准$n的$l猛击下去
+baihua-cuoquan.c L26  $N往后一纵，施展小擒拿手的手法，双手对着$n$l处的关节直直抓去
+baihua-cuoquan.c L34  $N左拳拉开，右拳转臂回扰，一招少林的少林长拳突然击出，带着许许风声贯向$n
+baihua-cuoquan.c L43  只见$N运足气力，使出八极拳中的「八极翻手式」，双掌对着$n的$l平平攻去
+baihua-cuoquan.c L51  $N大喝一声，左手往$n身后一抄，右掌往$n反手击去，正是八卦掌的招式
+baihua-cuoquan.c L59  $N提气游走，左手护胸，右手一招游身八卦掌的「游空探爪」，迅速拍向$n$l
+baihua-cuoquan.c L67  只见$N拉开架式，双手将武当派的绵掌使得密不透风，招招不离$n的$l
+baihua-cuoquan.c L75  $N突然飞身一跃而起，双手握做爪状，朝着$n的$l猛然抓去，凛然是鹰爪功的招式
+baihua-cuoquan.c L83  只见$N身形一矮，双手翻滚，合抱为圈，一招太极拳「云手」直拿$n的$l
+baihua-cuoquan.c L91  只见$N跨前一步，左手一记大擒拿手护住上盘，右手顺势一带，施一招摔碑手击向$n
+baihua-cuoquan.c L99  $N一个转身，趁$n不备，反手将$n牢牢抱住猛的朝地面摔去，竟然是蒙古的摔角招式
+baihua-quan.c L4  $N单手上抬，一招查拳的［冲天炮］，对准$n的$l猛击下去
+baihua-quan.c L25  $N往后一纵，施展小擒拿手的手法，双手对着$n$l处的关节直直抓去
+baihua-quan.c L35  $N左拳拉开，右拳转臂回扰，一招少林的大金刚拳突然击出，带着许许风声贯向$n
+baihua-quan.c L45  只见$N运足气力，使出八极拳中的［八极翻手式］，双掌对着$n的$l平平攻去
+baihua-quan.c L55  $N大喝一声，左手往$n身后一抄，右掌往$n反手击去，正是八卦掌的招式
+baihua-quan.c L65  $N提气游走，左手护胸，右手一招游身八卦掌的［游空探爪］，迅速拍向$n$l
+baihua-quan.c L75  只见$N拉开架式，把武当派的绵掌使得密不透风，招招不离$n的$l
+baihua-quan.c L85  $N突然飞身一跃而起，双手握做爪状，朝着$n的$l猛然抓去，凛然是鹰爪功的招式
+baihua-quan.c L95  只见$N身形一矮，双手翻滚，一招太极拳［云手］直拿$n$l
+baihua-quan.c L105  $N一个转身，趁$n不备，反手将$n牢牢抱住猛的朝地面摔去，竟然是蒙古的摔角招式
+baisheng-daofa.c L4  $N手持$w一刀劈下，迅即无比，势不可当
+baisheng-daofa.c L12  $N刀锋自下而上划了个半弧，$w忽深忽吐，刺向$n的颈部
+baisheng-daofa.c L20  $N忽然将$w舞得天花乱坠，闪电般压向$n
+baisheng-daofa.c L28  $N一横$w，刀锋像门板一样向$n推去，封住$n所有的退路
+baisheng-daofa.c L36  $N转身跃起，手舞$w，身与刀进合做一道电光射向$n
+baisheng-daofa.c L44  $N挥舞$w，乱砍乱杀，$w化作道道白光，上下翻飞罩向$n
+baisheng-daofa.c L52  $N将$w使得毫无章法，不守半点规矩，偏生快得出奇，$w挟风声劈向$n的$l
+baisheng-daofa.c L60  $N大喝一声，手中的$w就如长虹一般向$n直劈而下
+baisheng-quan.c L4  $N马步一立，身子微曲，暗喝一声，一招「猫蹿」，一拳直捅$n的$l
+baisheng-quan.c L14  $N哈哈一笑，左拳由下至上，右拳平平击出，一招「兔滚」，交替打向$n
+baisheng-quan.c L24  $N对$n一声大喝，使一招「鹰翻」，左拳击出，随即右拳跟上，两重力道打向$n的$l
+baisheng-quan.c L34  $N闷喝一声，双拳向上分开，一记「鹞子翻身」，拳划弧线，左右同时击向$n的$l
+baisheng-quan.c L44  $N施出「细胸巧」，一声大吼，一拳凌空打出，拳风直逼$n的$l
+baisheng-quan.c L54  $N一声长啸，双拳交错击出，一招「跺子脚」，拳风密布$n的前后左右
+baisheng-quan.c L64  $N怒吼一声，凌空飞起，一式「松子灵」，双拳居高临下，齐齐捶向$n
+baji-quan.c L4  只见$N身形一矮，反手一招「八极翻手势」对直向$n的$l砸了过去
+baji-quan.c L11  $N步履一沉，左拳拉开，右拳带风，一招「八极推门势」势不可挡地击向$n$l
+baji-quan.c L18  只见$N拉开架式，一招「八极乱舞势」使得虎虎有风。底下却飞起一脚踢向$n$l
+baji-quan.c L25  $N一个转身，左掌护胸，右掌使了个「八极开峰势」往$n当头一拳
+banruo-zhang.c L39  $N左掌护胸，右拳凝劲后发，一式「铁索拦江」，缓缓推向$n的$l
+banruo-zhang.c L60  $N合掌抱球，猛吸一口气，一式「怀中抱月」，双掌疾推向$n的肩头
+banruo-zhang.c L70  $N向上高高跃起，一式「高山流水」，居高临下，掌力笼罩$n的全身
+banruo-zhang.c L80  $N使一式「摘星换斗」，劲气弥漫，双掌如轮，一环环向$n的$l斫去
+banruo-zhang.c L90  $N两掌上下护胸，一式「翻江搅海」，骤然化为满天掌雨，攻向$n
+baxian-jian.c L6  $N面露微笑，一招「拨云见日」，手中$w一抖，剑光暴长，洒向$n的$l
+baxian-jian.c L16  $N一招「仙人指路」，身形突闪，剑招陡变，手中$w从后部斜刺向$n的$l
+baxian-jian.c L26  $N暴退数尺，一招「曹国舅拍板」，低首抚剑，随后手中$w骤然穿上，刺向$n的$l
+baxian-jian.c L36  $N身形一晃，疾掠而上，使一招「丹凤朝阳」，手中$w龙吟一声，对准$n连递数剑
+baxian-jian.c L46  $N身形一展，施展出「湘子吹箫」，如影相随，手中$w疾往$n的$l刺去
+baxian-jian.c L56  $N一招「采和献花」，侧过身子，手中$w疾往斜上挑起，直指$n的$l
+baxian-jian.c L66  $N微微一个转身，一招「张果老倒骑驴」，手中$w却已自肋下穿出，罩向$n的$l
+baxian-jian.c L76  $N神色微变，一招「汉锺离阴阳宝扇」，剑招顿时变得凌厉无比，手中$w闪电般射向$n
+baxian-jian.c L86  $N缓缓低首，接着一招「铁拐李葫芦系腰」，手中$w中宫直进，迅捷无比地往$n刺去
+benlei-zhang.c L4  $N双掌骤起，一招「电」字诀，一掌击向$n面门，另一掌却按向$n小腹
+benlei-zhang.c L14  $N双掌互错，变幻莫测，一招「雨」字诀，瞬息之间向$n攻出了四四一十六招
+benlei-zhang.c L24  $N一声清啸，呼的一掌，一招「霜」字诀，去势奇快，向$n的$l猛击过去，
+benlei-zhang.c L34  $N双掌交错，若有若无，一招「震」字诀，自巧转拙，拍向$n的$l
+benlei-zhang.c L44  $N一招「雳」字诀，右手一拳击出，左掌紧跟着在右拳上一搭，变成双掌下劈，击向$n的$l
+benlei-zhang.c L54  $N双手齐划，跟着双掌齐推，一招「霹」字诀，一股排山倒海的掌力，直扑$n面门
+benlei-zhang.c L64  $N突然滴溜溜的转身，一招「霆」字诀，掌影飞舞，霎时之间将$n四面八方都裹住了
+benlei-zhang.c L74  $N仰天大笑，势若疯狂，衣袍飞舞，一招「雷」字诀，掌风凌厉，如雨点般向$n打去
+biluo-zhang.c L4  $N一式「起手式」，左手带风，右手拍向$n的$l
+biluo-zhang.c L14  $N右手微台，直出向前，一式「截手式」，疾向$n的$l击去
+biluo-zhang.c L24  $N使一式「逆风式」，左掌微拂，右掌顺势而进，猛地插往$n的$l
+biluo-zhang.c L34  $N双掌隐隐泛出青气，一式「御气式」，掌风激劲，雨点般向$n击去
+biluo-zhang.c L44  $N双掌不断反转，使出一式「潜手式」，双掌并拢，笔直地向$n的$l袭去
+biluo-zhang.c L54  $N身形一变，使一式「齐掌式」，双掌带着萧刹的劲气，猛地击往$n的$l
+biluo-zhang.c L64  $N使一式「青烟式」，双掌如梦似幻，同时向$n的$l击去
+biluo-zhang.c L74  $N一式「流云式」，身法忽变，似流云飘忽，不觉已击到$n的$l上
+biluo-zhang.c L84  $N突地一招「风雷式」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+bingcan-duzhang.c L8  $N脸上露出诡异的笑容，双掌携满寒霜，横扫$n
+bingcan-duzhang.c L16  $N突然身形旋转起来扑向$n，双掌飞舞着拍向$n的$l
+bingcan-duzhang.c L24  $N将冰蚕寒毒运至右手，阴毒无比地拍向$n的$l
+bingcan-duzhang.c L32  $N诡异的一笑，双掌带着凌厉的寒气拍向$n的$l
+bingcan-duzhang.c L40  $N仰天一声长啸，聚集全身的力量击向$n
+biyan-dao.c L4  $N藏刀内收，一招「碧海青天」，刀锋自下而上划了个半弧，向$n的$l挥去
+biyan-dao.c L14  $N左掌虚托右肘，一招「碧玉丹心」，手中$w笔直划向$n的$l
+biyan-dao.c L24  $N一招「青烟缈缈」，$w绕颈而过，刷地一声自上而下向$n猛劈
+biyan-dao.c L34  $N右手反执刀柄，一招「烟碧三宵」，猛一挫身，$w直向$n的颈中斩去
+biyan-dao.c L44  $N一招「烟消云散」，无数刀尖化作点点繁星，向$n的$l挑去
+bizhen-qingzhang.c L6  $N身形急晃，一跃而至$n跟前，右掌带着切骨之劲砍向$n的$l
+bizhen-qingzhang.c L15  $N飞身跃起，双掌至上而下斜砍而出，顿时万千道掌寒劲从四面八方席卷$n
+bizhen-qingzhang.c L24  $N平掌为刀，斜斜砍出，幻出一道道刚猛的掌劲如飓风般裹向$n的全身
+bizhen-qingzhang.c L33  $N反转右掌护住全身，身形猛跃至$n面前，力注左掌，横向$n拦腰砍去
+bizhen-qingzhang.c L42  $N右掌后撤，手腕一翻，猛地挥掌砍出，幻出一道无比凌厉的掌劲直斩向$n的$l
+bizhen-qingzhang.c L51  $N双手挥舞出，形成一个大圈，一股劲气澎湃汹涌而来，逼得$n踉踉后退
+bluesea-force.c L20  $N跨出一步，一指缓缓戳向$n的$l，笼罩了方圆数寸的范围
+bluesea-force.c L28  $N一声震喝，随即一掌劈出，中途却忽然一指刺向$n的$l
+bluesea-force.c L36  $N疾走数步，左掌掌劈向$n的肩头，右手食却点向$n的$l，
+bluesea-force.c L44  $N深吸一口气，步步进逼，双掌连环劈向$n的$l
+bluesea-force.c L52  $N身体原地不动，双掌平推，一股掌力凌空奔$n而去
+bluesea-force.c L60  $N足下暗和八卦，步法变幻莫测，左右掌连翻出击，攻向$n
+bluesea-force.c L71  $N跨出一步，手中$w缓缓砸向$n，笼罩了方圆数寸的范围
+bluesea-force.c L79  $N一声震喝，手中的$w随即横扫$n，中途却忽然刺向$n的$l
+bluesea-force.c L87  $N疾走数步，左掌掌劈向$n的肩头，右手的$w却点向$n的$l，
+bluesea-force.c L95  $N深吸一口气，步步进逼，手中的$w连环劈向$n的$l
+bluesea-force.c L103  $N身体原地不动，手中的$w一划，一股内力凌空奔$n而去
+bluesea-force.c L111  $N足下暗合八卦，步法变幻莫测，手中的$w化作数道光芒，攻向$n
+boyun-suowu.c L6  $N双手飘浮不定,突然从不可以思意的角度，拍向$n的胸口
+boyun-suowu.c L13  $N长啸一声，平地飞起三丈，居高临下脚上头下，双手重叠在一起，运劲压向对手，$n大惊失色
+boyun-suowu.c L19  $n眼前一花，失去$N的身影，只听见身后响起一阵掌风，只见$N双手同时拍中$n背门要害
+boyun-suowu.c L25  $N掌指齐出，拍拿并施，拿向$n的三路要害
+boyun-suowu.c L32  $N运气狂哮，四面八方出现无数掌影，一掌突出，夹着雷霆万钧之式拍向$n
+caiyan-gong.c L12  $N一招「乳燕归巢」，手中$w如蜻蜓点水般，招招向$n的$l点去
+caiyan-gong.c L22  $N把$w平提胸口，一拧身，一招「蜻蜓点水」，$w猛地撩向$n的$l
+caiyan-gong.c L32  $N一招「雪燕南归」，全身滴溜溜地在地上打个大转，$w向$n的$l间戳去
+caiyan-gong.c L42  $N伏地一个滚翻，一招「平步青云」，$w挟呼呼风声迅猛扫向$n的足胫
+caiyan-gong.c L52  $N一招「燕落长空」，身棍合一，棍端逼成一条直线，流星般向顶向$n的$l
+canghong-bifa.c L4  $N吐气开声一招「泣」字诀，$w如灵蛇吞吐，向$n白海穴戳去
+canghong-bifa.c L14  $N向前跨上一步，混身充满战意，使出「惊」字诀，疾点$n的地仓穴
+canghong-bifa.c L24  $N手中的$w自左而右地一晃，使出「伤」字诀横打$n的章门穴
+canghong-bifa.c L34  $N飞身跃起，一式「卷」字诀，卷起漫天笔影，$w向$n电射而去
+canghong-bifa.c L44  $N凝气守中，$w逼出尺许雪亮笔锋，陡然挥出「离」字诀攻向$n
+canghong-bifa.c L54  $N使出一招「悲」字诀挺笔中宫直进，笔尖颤动，中途忽然转而向上
+canghong-bifa.c L64  $N侧身斜刺一笔，一招「苍」字诀卷带着呼呼笔风，将$n包围紧裹
+canglang-zhi.c L5  $N一指点出，这一招「鲸蛟相搏」中宫直进，指气将$n压得揣不过气来
+canglang-zhi.c L15  $N身形不动，一招「翻江倒海」攻出。$n稍一犹豫，$N的中指已刺向自己
+canglang-zhi.c L25  只见$N一转身，正是一式「龙腾万里」，一指由胁下穿出，疾刺$n的$l
+canglang-zhi.c L35  只见$N一招「巨浪滔天」，十指如穿花蝴蝶一般上下翻飞，全全笼罩$n
+canglang-zhi.c L45  只见$N面带微笑，负手而立，一招「遥观沧海」，$n顿觉一道指力直扑而来
+canglang-zhi.c L55  忽听$N一声轻叱，一招「沧海一粟」，左手划了个半弧，食指闪电般点向$n
+cha-quan.c L4  只见$N身形一矮，大喝声中一个「冲天炮」对准$n的鼻子呼！地砸了过去
+cha-quan.c L11  $N步履一沉，左拳拉开，右拳带风，一招「摆手」势不可挡地击向$n$l
+cha-quan.c L18  只见$N拉开架式，一招「挥笼掌」使得虎虎有风。底下却飞起一脚踢向$n$l
+cha-quan.c L25  $N一个转身，左掌护胸，右掌使了个「崩拳」往$n当头一拳
+changquan.c L4  只见$N身形一矮，大喝声中一个「冲天炮」对准$n鼻子呼地砸了去
+changquan.c L11  $N左手一分，右拳运气，一招「拔草寻蛇」便往$n的$l招呼过去
+changquan.c L18  $N右拳在$n面门一晃，左掌使了个「叶底偷桃」往$n的$l狠命一抓
+changquan.c L25  $N步履一沉，左拳拉开，右拳带风，一招「黑虎掏心」击向$n的$l
+changquan.c L32  $N拉开架式，一招「双风贯耳」使得虎虎有风。底下却一脚踢向$n
+changquan.c L39  $N拉开后弓步，双掌使了个「如封似闭」往$n的$l一推
+changquan.c L46  $N往后一纵，就势使了个「老树盘根」，右腿扫向$n的$l
+changquan.c L53  $N转身左掌护胸，右掌反手使了个「独劈华山」往$n当头一劈
+chanhun-suo.c L6  $N单手一扬，一招「虐目」，手中$w抖得笔直，直点$n的双眼
+chanhun-suo.c L15  $N力贯鞭梢，一招「伤肝」，手中$w舞出满天鞭影，横扫$n腰间
+chanhun-suo.c L24  $N运气于腕，一招「损心」，手中$w向一根铜棍般直击$n胸部
+chanhun-suo.c L33  $N单臂一挥，一招「催胆」，手中$w直击向$n腰肋
+chanhun-suo.c L42  $N高高跃起，一招「摄魄」，手中$w笔直向$n当头罩下
+chanhun-suo.c L51  $N身形一转，一招「收魂」，手中$w如矫龙般腾空一卷，猛地向$n劈头打下
+chansi-shou.c L4  $N以掌化爪，五指如钩，直逼$n的膻中要穴
+chansi-shou.c L13  $N左手虚晃，右手上下直击，反扣$n的肩井大穴
+chansi-shou.c L22  $N掌指齐出，拍拿并施，拿向$n的三路要害
+chansi-shou.c L31  $N左手鹰抓，右手蛇举，疾扣$n的中节大脉
+chansi-shou.c L40  $N上前一步，四面八方出现无数掌影，一爪抓向$n的胸口
+chansi-shou.c L49  $N两手环扣，全身关节啪啪作响，击向$n的$l
+chansi-shou.c L58  $N十指齐伸，遮天蔽日般地笼罩$n的全身要穴
+chansi-shou.c L67  $N岳立霆峙，在一阵暴雷声中，双手同时拍向$n的全身各处
+chilian-shenzhang.c L4  $N一招「赤色落阳」，掌力化成弧形，罩向$n的$l
+chilian-shenzhang.c L76  $N左掌虚晃，右掌一记「天上人间」猛地插往$n的$l
+chilian-shenzhang.c L95  $N施出「万众归心」，双掌翻腾不息，龙吟般的卷向$n
+chongling-jian.c L9  $N手中$w一抖，一招「青梅如豆」使出，眼中柔情万千，向$n的$l刺去
+chongling-jian.c L19  $N身法陡快，一招「雾中初见」倒使上来，$w直指$n$l
+chongling-jian.c L29  $N手中$w反转回来，似攻非攻，但剑身突转，刺向$n，心中似乎藏有万千感慨
+chongling-jian.c L39  $N长叹一声，跨步向前，使一招「同生共死」，手中$w斜刺而出，不守不防，誓将生死置之度外
+chongtian-zhang.c L6  $N双掌骤起，一招「下步摘星势」，一掌击向$n面门，另一掌却按向$n小腹
+chongtian-zhang.c L16  $N双掌互错，变幻莫测，一招「洗剑怀中抱月」，瞬息之间已向$n攻出数掌
+chongtian-zhang.c L26  $N一声清啸，呼的一掌，一招「黄龙转身吐须」，去势奇快，向$n猛击过去
+chongtian-zhang.c L36  $N双掌交错，若有若无，一招「上步云边摘月」，自巧转拙，拍向$n的$l
+chongtian-zhang.c L46  $N一招「提撩剑白鹤舒翅」，右手一拳击出，左掌紧跟着在右拳顺势击向$n的$l
+chongtian-zhang.c L56  $N双手齐划，跟着双掌齐推，一招「冲天掌苏秦背剑」，一股排山般掌力直扑$n
+chongyang-shenzhang.c L5  $N双掌一错，一招「阳关三叠」幻出层层掌影奔向$n的$l
+chongyang-shenzhang.c L15  $N暴喝一声，单掌猛然推出，一招「地久天长」强劲的掌风直扑$n的$l
+chongyang-shenzhang.c L25  $N双掌纷飞，一招「金龙戏水」直取$n的$l
+chongyang-shenzhang.c L35  $N按北斗方位急走，一招「万物复苏」，阵阵掌风无孔不入般地击向$n的$l
+chongyang-shenzhang.c L45  $N回身错步，双掌平推，凝神聚气，一招「回光反照」拍向$n的$l
+chongyang-shenzhang.c L55  $N左掌立于胸前，右掌推出，一招「神光乍现」迅然击向$n$l
+chongyang-shenzhang.c L65  $N使出「百里千长」，身形急进，快速向$n出掌攻击
+chongyang-shenzhang.c L75  $N一招「星游九天」，双掌虚虚实实的击向$n的$l
+chongyang-shenzhang.c L85  $N左掌画了个圈圈，右掌推出，一招「北斗易位」击向$n$l
+chousui-zhang.c L5  $N脸上露出诡异的笑容，隐隐泛出绿色的双掌扫向$n的$l
+chousui-zhang.c L13  $N突然身形旋转起来扑向$n，双掌飞舞着拍向$n的$l
+chousui-zhang.c L21  $N将毒质运至右手，一招「腐尸毒」阴毒无比地抓向$n的$l
+chousui-zhang.c L29  $N一声怪叫，双掌挟着一股腥臭之气拍向$n的$l
+chousui-zhang.c L37  $N咬破舌尖，口中喷血，聚集全身的力量击向$n
+chuangwang-dao.c L4  $N手中$w斜指，一招「沙场点兵」，反身一顿，一刀向$n的$l撩去
+chuangwang-dao.c L13  $N一招「过关斩将」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+chuangwang-dao.c L22  $N展身虚步，提腰跃落，一招「擒贼擒王」，刀锋一卷，拦腰斩向$n
+chuangwang-dao.c L31  $N一招「声东击西」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+chuangwang-dao.c L40  $N手中$w一沉，一招「千军万马」，双手持刃拦腰反切，砍向$n的胸口
+chuangwang-dao.c L49  $N挥舞$w，使出一招「气破金汤」，上劈下撩，左挡右开，齐齐罩向$n
+chuanxin-zhang.c L5  $N使出一招「破山刀」，运掌如飞，招招直打$n的$l
+chuanxin-zhang.c L15  $N使出一招「碎石手」，双掌急运内力，带着凛冽的掌风直拍$n的$l
+chuanxin-zhang.c L25  $N惨然一声长啸，一招「摄魄掌」，双掌猛然击下，直扑$n的要脉
+chuanxin-zhang.c L35  $N骨骼暴响，双臂忽然暴长数尺，一招「追魂掌」直直攻向$n的$l
+chuanxin-zhang.c L45  $N施展出一招「撩阴掌」，双掌缤纷拍出，陡然间双掌已至$n跟前
+chuanyue-jian.c L5  $N手中$w一转，回身一剑，刺向$n$l，正是一招「月挂长空」
+chuanyue-jian.c L15  只见$N身法陡然加快，施展出「剑气纵横」，剑风荡漾，$w瞬间已至$n$l
+chuanyue-jian.c L25  $N纵身跃起，使出一招「晴空万里」，陡见$w从半空直指$N$l
+chuanyue-jian.c L35  $N腾空而起，一招「月下山头」来势又准又快，手中$w已到$n$l
+chuanyue-jian.c L45  $N剑峰忽转，一剑笔直地向$n$l刺来，内劲十足，正是一招「穿月无限」
+chuanyue-jian.c L55  $N手中$w猛然回撤，紧接着一剑，气势磅礴，剑气纵横，正是「皓月穿空」
+chuncan-zhang.c L4  $N一式「破茧出笼」，双掌间升起一团淡淡的白雾，缓缓推向$n的$l
+chuncan-zhang.c L13  $N使一式「锦绸抽丝」，左掌凝重，右掌轻盈，同时向$n的$l击去
+chuncan-zhang.c L22  $N突地一招「蚕丝绵绵」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+chuncan-zhang.c L31  $N一式「千丝万缕」，双掌缦妙地一阵挥舞，不觉已击到$n的$l上
+chuncan-zhang.c L40  $N一式「碧蚕春生」，身形凝立不动，双掌一高一低，看似简单，却令$n无法躲闪
+cibei-dao.c L6  $N手中$w斜指，一招「停车问路」，反身一顿，一刀向$n的$l撩去
+cibei-dao.c L16  $N一招「童子挂画」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+cibei-dao.c L26  $N展身虚步，提腰跃落，一招「推窗望月」，刀锋一卷，拦腰斩向$n
+cibei-dao.c L36  $N一招「开门见山」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+cibei-dao.c L46  $N手中$w一沉，一招「临溪观鱼」，双手持刃拦腰反切，砍向$n的胸口
+cibei-dao.c L56  $N挥舞$w，使出一招「张弓望的」，上劈下撩，左挡右开，齐齐罩向$n
+cibei-dao.c L66  $N一招「风送轻舟」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+cibei-dao.c L76  $N盘身驻地，一招「川流不息」，挥出一片流光般的刀影，向$n的全身涌去
+cuixin-zhang.c L9  $N使出一招「百花凋零」，运掌如飞，招招直打$n的$l
+cuixin-zhang.c L19  $N使出一招「万木皆枯」，双掌急运内力，带着凛冽的掌风直拍$n的$l
+cuixin-zhang.c L29  $N飞身一跃而起，一声怪叫，一招「魂飞魄散」，双掌铺天盖地般拍向$n
+cuixin-zhang.c L39  $N惨然一声长啸，一招「收魂摄魄」，双掌猛然击下，直扑$n的要脉
+cuixin-zhang.c L49  $N大叫一声，骨骼一阵暴响，双臂忽然暴长数尺，一招「六阴追魂」直直攻向$n的$l
+cuixin-zhang.c L59  $N一招「裂骨催心」，双掌缤纷拍出，化出满天掌影，陡然间一掌已迅捷无比的拍向$n
+da-qinna.c L4  在呼呼风声中，$N飞身一跃，双手如钩如戢，插向$n的$l
+da-qinna.c L11  $N双手平提胸前，左手护住面门，右手猛然抓向$n的$l
+da-qinna.c L18  $N低喝一声，双手化掌为爪，一前一后抓向$n的$l
+da-qinna.c L25  $N跨前一步，双爪如狂风骤雨般对准$n的$l连续抓出
+dacidabei-shou.c L4  $N使出一招「莲花手」，双掌合十，直直撞向$n的前胸
+dacidabei-shou.c L12  $N使出一招「观音手」，飞身跃起，双手如勾，抓向$n的$l
+dacidabei-shou.c L20  $N使出一招「佛母手」，运力于指，直取$n的$l
+dacidabei-shou.c L28  $N使出一招「红阎婆罗手」，怒吼一声，一掌当头拍向$n的$l
+dacidabei-shou.c L36  $N使出一招「慈悲手」，猛冲向前，掌如游龙般攻向$n
+dacidabei-shou.c L44  $N使出一招「大慈大悲手」，伏身疾进，双掌自下扫向$n的$l
+dacidabei-shou.c L51  $N使出一招「金刚手」，飞身横跃，双掌前后击出，抓向$n的咽喉
+dafumo-quan.c L5  $N使一招「伏魔式」，双手猛地袭向$n$l
+dafumo-quan.c L14  $N左拳直出，钢劲有力，一招「天玄式」砸$n的$l
+dafumo-quan.c L23  $N左右双拳齐出，风声呼呼，一招「游龙式」击向$n$l
+dafumo-quan.c L32  $N一拳挥出，招式简单之极，但是这招却使得不卑不亢，气势雄浑，一招「魔惊式」拍向$n的$l
+dafumo-quan.c L41  $N使一招「大伏魔式」，$n心中一惊，已被$N双拳笼罩
+dafumo-quan.c L50  $N拳法顿快，使出「无诲式」，转眼间，数拳已袭向$n
+dagou-bang.c L5  $N使出一招「棒打双犬」，手中$w化作两道青光砸向$n的$l
+dagou-bang.c L13  $N手中$w左右晃动，一招「拨草寻蛇」向$n的$l攻去
+dagou-bang.c L21  $N举起$w，居高临下使一招「打草惊蛇」敲向$n的$l
+dagou-bang.c L29  $N施出「拨狗朝天」，$w由下往上向$n撩去
+dali-chu.c L4  $N高高举起$w，施一招「天神降世」，狠狠的向$n的$l砸去
+dali-chu.c L14  $N拔地而起，半空中一个筋斗，手中$w一式「崩山」扫向$n
+dali-chu.c L24  $N手中$w舞动，一招「力撼九天」挟着震天撞击之声，猛砸$n
+dali-chu.c L34  $N施一招「佛嗔」，手中$w呼呼有声，连续砸向$n的各个部位
+dali-chu.c L44  $N横过手中$w，使出「轰顶」，手中$w劈空而下，击向$n$l
+damo-jian.c L4  $N使一式「万事随缘往」，手中$w嗡嗡微振，幻成一条疾光刺向$n的$l
+damo-jian.c L14  $N错步上前，使出「来去若梦行」，剑意若有若无，$w淡淡地向$n的$l挥去
+damo-jian.c L24  $N一式「浮世沧桑远」，纵身飘开数尺，运发剑气，手中$w遥摇指向$n的$l
+damo-jian.c L34  $N纵身轻轻跃起，一式「轮回法舟轻」，剑光如轮疾转，霍霍斩向$n的$l
+damo-jian.c L44  $N手中$w中宫直进，一式「水月通禅寂」，无声无息地对准$n的$l刺出一剑
+damo-jian.c L54  $N手中$w斜指苍天，剑芒吞吐，一式「鱼龙听梵音」，对准$n的$l斜斜击出
+damo-jian.c L64  $N左指凌空虚点，右手$w逼出丈许雪亮剑芒，一式「千里一苇去」刺向$n的$l
+damo-jian.c L74  $N合掌跌坐，一式「禅心顿自明」，$w自怀中跃出，如疾电般射向$n的胸口
+danding-dao.c L4  $N手中$w斜指，一招「沙鸥掠波」，反身一顿，一刀向$n的$l撩去
+danding-dao.c L13  $N一招「平沙落雁」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+danding-dao.c L22  $N展身虚步，提腰跃落，一招「飞燕入林」，刀锋一卷，拦腰斩向$n
+danding-dao.c L31  $N一招「凤凰挚窝」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+danding-dao.c L40  $N手中$w一沉，一招「玉女穿梭」，双手持刃拦腰反切，砍向$n的胸口
+danding-dao.c L49  $N挥舞$w，使出一招「怀中抱月」，上劈下撩，左挡右开，齐齐罩向$n
+danding-dao.c L58  $N一招「风卷荷叶」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+danding-dao.c L67  $N盘身驻地，一招「青龙出水」，挥出一片流光般的刀影，向$n的全身涌去
+dashou-yin.c L6  $N使出一招「莲花合掌印」，双掌合十，直直撞向$n的前胸
+dashou-yin.c L14  $N使出一招「合掌观音印」，飞身跃起，双手如勾，抓向$n的$l
+dashou-yin.c L22  $N使出一招「准提佛母印」，运力于指，直取$n的$l
+dashou-yin.c L30  $N使出一招「红阎婆罗印」，怒吼一声，一掌当头拍向$n的$l
+dashou-yin.c L38  $N使出一招「药师佛根本印」，猛冲向前，掌如游龙般攻向$n
+dashou-yin.c L46  $N使出一招「威德金刚印」，伏身疾进，双掌自下扫向$n的$l
+datianlong-zhi.c L7  $N一指点出，这一招「鲤贯龙门」中宫直进，指气将$n压得揣不过气来
+datianlong-zhi.c L16  $N身形不动，一招「盘龙踞虎」攻出。$n稍一犹豫，$N的中指已刺向自己
+datianlong-zhi.c L27  只见$N一转身，正是一式「云龙三现」，一指由胁下穿出，疾刺$n的$l
+datianlong-zhi.c L38  只见$N一招「龙腾四海」，十指如穿花蝴蝶一般上下翻飞，全全笼罩$n
+datianlong-zhi.c L48  只见$N面带微笑，负手而立，一招「域外天蛟」，$n顿觉一道指力直扑而来
+datianlong-zhi.c L59  忽听$N一声轻叱，一招「天龙神威」，左手划了个半弧，食指闪电般点向$n
+diyang-chufan.c L4  $N使出「羝羊触蕃」，双掌由下往上击向$n的$l
+dongyang-dao.c L6  $N大喝一声，手中$w直劈下来，带起一阵风
+dongyang-dao.c L15  $N突然横切，划向$n的$l
+dongyang-dao.c L24  $N手中的$w连续变换几个方向，最后突然直刺$n的$l
+dongyang-dao.c L33  $N手中的$w猛然旋转，舞起一团刀影，直逼$n
+dongyang-dao.c L42  $N手中$w一沉，双手持刃拦腰反切，砍向$n的$l
+dongyang-dao.c L51  $N长啸一声，手中的$w不住的晃动，宛若三把刀劈向$n
+dongyang-dao.c L60  $N一转身，把背后全被卖给$n，突然双手一转，$w从$N腰侧刺了出来
+dongyang-dao.c L69  $N猛然前袭，手中$w化作一道刀芒闪电般的刺向$n
+dragon-strike.c L5  $N双掌平平提到胸前，神色沉重的缓缓施出「亢龙有悔」推向$n的$l
+dragon-strike.c L13  $N突然身形飞起，双掌居高临下一招「飞龙在天」拍向$n的$l
+dragon-strike.c L21  $N右掌一招「见龙在田」，迅捷无比地劈向$n的$l
+dragon-strike.c L29  $N双掌施出一招「鸿渐于陆」，隐隐带着风声拍向$n的$l
+dragon-strike.c L37  $N左掌聚成拳状，右掌一招「潜龙勿用」缓缓推向$n的$l
+dragon-strike.c L45  $N施出一招「利涉大川」，右掌插腰，左掌劈向$n的$l
+dragon-strike.c L53  $N使出「突如其来」，右掌从不可能的角度向$n的$l推出
+dragon-strike.c L61  $N大吼一声，双掌使出「震惊百里」，不顾一切般击向$n
+dragon-strike.c L69  $N使出「或跃在渊」，向$n的$l连拍数掌
+dragon-strike.c L77  $N身形滑动，双掌使一招「双龙取水」一前一后按向$n的$l
+dragon-strike.c L85  $N使出「鱼跃于渊」，身形飞起，双掌并在一起向$n的$l劈下
+dragon-strike.c L93  $N双掌立起，使出「时乘六龙」向$n连砍六下
+dragon-strike.c L101  $N使出「密云不雨」，左掌封住$n的退路，右掌斜斜地劈向$l
+dragon-strike.c L109  $N使出「损则有孚」，双掌软绵绵地拍向$n的$l
+dragon-strike.c L117  $N脚下一转，突然欺到$n身前，一招「龙战于野」拍向$n的$l
+dragon-strike.c L125  $N门户大开，一招「履霜冰至」向$n的$l劈去
+dragon-strike.c L133  $N使出「羝羊触蕃」，双掌由下往上击向$n的$l
+dragon-strike.c L141  $N左掌护胸，右掌使一招「神龙摆尾」上下晃动着击向$n的$l
+duanjia-jian.c L22  $N一招「雪涌兰关」，$w闪起数道寒光，自下而上反挑$n的$l
+duanjia-jian.c L30  $N一招「奇兵突起」，手中$w看似横扫实则斜劈，刺向$n的$l
+duanjia-jian.c L38  $N使出「夜叉探海」，$w挽出三个剑花，绵绵不断划向$n的$l
+duanjia-jian.c L55  $N一招「雨打梨花」，身在半空，$w回抽，反手勾向$n的$l
+duanjia-jian.c L63  $N身影一晃, 绕到$n背后，一招「逐鹿中原」，剑尖向$n的$l疾挑
+duanjia-sword.c L24  $N一招「雪涌兰关」，$w闪起数道寒光，自下而上反挑$n的$l
+duanjia-sword.c L32  $N一招「奇兵突起」，手中$w看似横扫实则斜劈，刺向$n的$l
+duanjia-sword.c L40  $N使出「夜叉探海」，$w挽出三个剑花，绵绵不断划向$n的$l
+duanjia-sword.c L57  $N一招「雨打梨花」，身在半空，$w回抽，反手勾向$n的$l
+duanjia-sword.c L65  $N身影一晃, 绕到$n背后，一招「逐鹿中原」，剑尖向$n的$l疾挑
+dulong-shenzhua.c L8  $N全身骨骼暴响，一式「天邪爪」，迅猛地抓向$n的$l
+dulong-shenzhua.c L18  $N单腿直立，双臂平伸，一式「蛟龙爪」，双爪一前一后拢向$n的$l
+dulong-shenzhua.c L28  $N一式「毒龙爪」，全身向斜里平飞，右腿一绷，双爪搭向$n的肩头
+dulong-shenzhua.c L38  $N双爪翻腾而出，使一式「双龙戏」，分别袭向$n左右腋空门
+dulong-shenzhua.c L48  $N飞身而起，一式「飞龙爪」，自天而下，抓向$n的胸口
+dulong-shenzhua.c L58  $N一式「地蛇爪」，上手袭向膻中大穴，下手反抓$n的裆部
+dulong-shenzhua.c L68  $N左右手掌爪齐出，一式「划长空」，双爪划空而过，抓向$n
+dulong-shenzhua.c L78  $N腾空而起，一式「万里神爪」，天空中顿时显出一个巨灵爪影，罩向$n
+duoluoye-zhi.c L6  $N身形前倾，右指弹出一缕劲风，飘渺无形的击向$n的$l
+duoluoye-zhi.c L15  $N手捏不动手印，轻轻跃起，双手回旋，将$n笼罩在指风之中
+duoluoye-zhi.c L24  $N揉身而上，右指长驱直入，弛点$n的大穴，一派两败俱伤的打法
+duoluoye-zhi.c L33  $N纵身跃起，居高临下，双手分别点向$n的各大要穴
+duoluoye-zhi.c L42  $N将内力灌注于指间，一指戳出，勇不可挡，硬破入$n的招数中，击向$n的$l
+duoluoye-zhi.c L51  $N跨步上前，突然连环三指击出，一气呵成，射出三缕指风击向$n
+duoluoye-zhi.c L60  $N纵身而上，右手食指点出，缓缓按向$n的$l，似乎毫不着力
+duoluoye-zhi.c L69  $N缓步上前，尽起全身功力，双指弹出数道指风，将$n完全笼罩在攻势之下
+dusha-zhang.c L9  $N双手不住地忽伸忽缩，手臂关节喀喇声响，右掌一立，左掌啪的一下朝$n$l击去
+dusha-zhang.c L18  $N身形挫动，风声虎虎，接着朝$n连发八掌，一掌快似一掌，一掌猛似一掌
+dusha-zhang.c L27  $N攸地变爪为掌，身子不动，右臂陡长，潜运内力，一掌朝$n$l劈去
+dusha-zhang.c L36  $N一声怪啸，形如飘风，左掌已如风行电挚般拍向$n，掌未到，风先至，迅猛已极
+emei-jian.c L4  $N一招「飞燕入林」，手中$w轻轻颤动，一剑自上而下扎向$n的$l
+emei-jian.c L12  $N身形不动，一招「虚式分金」，手中$w向前下反刺，一剑指向$n的$l
+emei-jian.c L20  $N右手$w先向前刺，使出一式「凤凰挚窝」，剑光如匹练般泄向$n的$l
+emei-jian.c L28  $N碎步急进，提剑沿剑身方向疾速上刺，一招「轻罗小扇」直取$n的$l
+emei-jian.c L36  $N平剑斜洗，臂圆剑直，一式「玉女穿梭」，$w连绵不绝刺向$n的$l
+emei-jian.c L44  $N屈腕抬臂，剑由前向后上方抽带，一式「黑沼灵狐」直刺向$n的$l
+emei-jian.c L52  $N抱剑当胸，正反搅动，右手$w一式「顺水推舟」，刺向$n的$l
+emei-jian.c L59  $N侧身退步，左手剑指划转，一记「伊人消魂」自下上撩指向$n的$l
+emei-jiuyang.c L4  $N将峨嵋九阳神功运劲于臂，一掌凌空劈斩而出，划出一道炽热的黄芒
+emei-jiuyang.c L8  $N跨步上前，身形微微一展，双掌对准$n$l一并攻出
+fanliangyi-dao.c L11  $N手中$w斜指，一招「混沌一破」，反身一顿，一刀向$n的$l撩去
+fanliangyi-dao.c L18  $N一招「太乙生萌」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+fanliangyi-dao.c L26  $N展身虚步，提腰跃落，一招「两仪合德」，刀锋化作两股斩向$n
+fanliangyi-dao.c L34  $N一招「日月晦明」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+fanliangyi-dao.c L42  $N手中$w一沉，一招「无色无相」，双手持刃拦腰反切，砍向$n的胸口
+fanliangyi-dao.c L50  $N挥舞$w，使出一招「万劫不复」，上劈下撩，左挡右开，齐齐罩向$n
+feifeng-bian.c L5  $N向上跃起，一招「凤凰展翅」，手中$w自下而上，击向$n的脸颊
+feifeng-bian.c L13  $N一招「彩凤栖梧」，手中$w腾空一卷，直绕向$n的$l而去
+feifeng-bian.c L21  $N一招「鸾凤和鸣」，手中$w腾空一卷，一声脆响，猛地向$n劈头打下
+feifeng-bian.c L29  $N踏上一步，手中$w毫不停留，一招「游龙戏凤」，扫向$n的$l
+feifeng-bian.c L37  $N半空一招「龙飞凤舞」，手中$w如游龙洗空，长凤戏羽，分点$n左右
+feifeng-bian.c L45  $N向前急进，手中$w圈转如虹，一招「龙凤呈祥」，罩向$n前胸
+feifeng-whip.c L8  $N向上跃起，一招「凤凰展翅」，手中$w自下而上，击向$n的脸颊
+feifeng-whip.c L16  $N一招「彩凤栖梧」，手中$w直绕向$n的$l
+feifeng-whip.c L24  $N一招「鸾凤和鸣」，手中$w腾空一卷，一声脆响入磬，猛地向$n劈头打下
+feifeng-whip.c L50  $N向前急进，手中$w圈转如虹，一招「龙凤呈祥」，罩向$n前胸
+feihua-zhang.c L4  $N使一招「飞雪式」，一掌直出，袭向$n$l
+feihua-zhang.c L14  $N左右双掌齐出，一招「落花式」，掌风呼呼，将$n笼罩
+feihua-zhang.c L24  $N两手虎口相对，往内一圈，一招「千变万化」往$n的$l拍出
+feilong-shou.c L4  在呼呼风声中，$N使一招「捕风捉影」，双手如钩如戢，插向$n的$l
+feilong-shou.c L13  $N双拳挥舞，一式「浮云去来」，两手环扣，拢成圈状，猛击$n的下颌
+feilong-shou.c L22  $N一招「飞龙献爪」，双手纷飞，$n只觉眼花缭乱
+feilong-shou.c L31  $N左手护胸，腋下含空，右手五指如钩，一招「抱残守缺」插向$n的顶门
+feilong-shou.c L40  $N一手顶天成爪，一手指地，一招「拨云见日」，劲气笼罩$n的全身
+feilong-shou.c L50  $N双手平举，一招「苍龙出水」，身形化作一道闪电射向$n
+feilong-shou.c L59  $N一招「云中现爪」，拿向$n，似乎$n的全身都被笼罩
+feilong-shou.c L69  $N左手虚晃，右手一记「龙飞在天」击向$n的头部
+feilong-zaitian.c L4  $N突然身形飞起，双掌居高临下一招「飞龙在天」拍向$n的$l
+feilong-zhang.c L4  $N斜举$w, 一招「秦王鞭石」，斜肩铲背砸向$n的$l
+feilong-zhang.c L13  $N一声大喝，使出一招「鲁达拔柳」, 手中$w自下而上扫向$n的$l
+feilong-zhang.c L22  $N使出一招「霸王扛鼎」，将$w从肩头甩出砸向往$n的$l
+feilong-zhang.c L31  $N身子一晃，一招「八仙醉打」，手中$w如狂风暴雨般向$n打出
+feilong-zhang.c L40  $N一声咆哮，一招「长虹经天」, $w从手中掷出，飞向$n的$l
+feilong-zhang.c L49  $N一招「飞龙一现」, 将手中$w舞成千百根相似，根根砸向$n全身各处要害
+fenglei-panfa.c L5  $N一招「秋风起夕」，右手立掌而出，左手单臂抡起$w，夹杂着阵阵风声向$n$l砸去
+fenglei-panfa.c L15  $N将手中$w抛上半空，跃起一掌砸在$w上，这式「风吹云散」有如流星坠地，直轰$n
+fenglei-panfa.c L25  凭空闪出一道雪白的光幕，光电闪烁中$w挟「雷雨交加」的无上劲力，从$N手中飞出砍向$n的$l
+fenglei-panfa.c L35  $N双眼磕闭，全身衣物却在内劲冲击下涨如气球，那$w在这「八方云涌」的推动下，向$n缓缓压来
+fenglei-panfa.c L45  $N双手画圈，光幕宛如一轮明月，将$P笼罩，这「九天雷动」的劲力带着$w以排山倒海之势飞旋而出
+fengmo-zhang.c L4  $N微一躬身，$w携带着刺耳的飕飕风声，擦地扫向$n的脚踝
+fengmo-zhang.c L12  $N右手托住杖端，左掌居中一击，令其凭惯性倒向$n的肩头
+fengmo-zhang.c L20  $N一声狂喝，举起$w乒乒乓乓地满地乱敲，让$n左闪右避，狼狈不堪
+fengmo-zhang.c L28  $N飞身跃起，身下$w往横里直打而出，挥向$n的裆部
+fengmo-zhang.c L37  $N高举$w，身形如鬼魅般飘出，对准$n的天灵盖一杖打下
+fengmo-zhang.c L45  $N双眼发红，将手中$w舞成千百根相似，根根砸向$n全身各处要害
+fengyun-shou.c L7  $N一式「风满长空」，以掌化爪，五指如钩，直逼$n的膻中要穴
+fengyun-shou.c L17  $N左手虚晃，一式「烈火腾云」，右手上下直击，反扣$n的肩井大穴
+fengyun-shou.c L27  $N使一式「草深雾泽」，掌指齐出，拍拿并施，拿向$n的三路要害
+fengyun-shou.c L37  $N左手鹰抓，右手蛇举，一式「天目昭辉」疾扣$n的中节大脉
+fengyun-shou.c L47  $N使一式「雷震四方」，四面八方出现无数掌影，一爪突出，抓向$n的胸口
+fengyun-shou.c L57  $N两手环扣，全身关节啪啪作响，一式「水到渠成」，击向$n的$l
+fengyun-shou.c L67  $N一式「山高林密」，十指齐伸，遮天蔽日般地笼罩$n的全身要穴
+fireice-strike.c L4  $N双掌一错，一招「风起云涌」，狂风般扫向$n的$l
+fireice-strike.c L13  $N一招「风雪满天」，身形突然旋转起来扑向$n，双掌拍向$n的$l
+fireice-strike.c L22  $N将内力运至左手，一招「万里雪飘」，迅疾无比地抓向$n的$l
+fireice-strike.c L31  $N后退一步，突然一招「千里冰封」，掌力拍向$n的$l
+fuhu-quan.c L4  $N并举双拳，使出一招「灌顶」，当头砸向$n的$l
+fuhu-quan.c L11  $N使出一招「解苦」，身形一低，左手护顶，右手一拳击向$n的裆部
+fuhu-quan.c L18  $N使出一招「颦眉」，左拳虚击$n的前胸，一错身，右拳横扫$n的太阳穴
+fuhu-quan.c L25  $N神形怪异，使一招「嗔恚」，双拳上下击向$n的$l
+fuhu-quan.c L32  $N使出一招「静寂」，双拳交错，缓缓击出，劲气直指$n的$l
+fuhu-quan.c L39  $N微微一笑，使出一式「妙音」，双拳前后击出，直取$n的左胸
+fuhu-quan.c L46  $N使出一招「明心」，全身疾转，双拳横扫$n的$l
+fuhu-quan.c L53  $N飞身一跃，使出一招「制胜」，一拳猛击$n咽喉
+fumo-jian.c L4  $N一式「穿云势」，剑锋平指，剑势如风，一气呵成横扫$n的腰间
+fumo-jian.c L14  $N向前跃上一步，左手剑诀，右手$w使出一式「破雾势」直刺$n的$l
+fumo-jian.c L24  $N拔步挺腰，一式「推山势」，手中$w沉滞无比，缓缓挥剑撞向$n的$l
+fumo-jian.c L34  $N一式「搅海势」，$w自左而右划出一个大弧，平平地向$n的$l挥去
+fumo-jian.c L44  $N回身拧腰，右手虚抱成圆，一式「开天势」，$w中宫直进，刺向$n的胸口
+fumo-jian.c L65  $N运气施出「雷针势」，$w剑尖逼出一道青芒，闪电般破空射向$n的$l
+fumo-zhang.c L5  $N纵步上前，手中$w自下而上，沉猛无比地向$n的小腹挑去
+fumo-zhang.c L14  $N快步跨出，左手平托$w，右掌猛推杖端，顶向$n的胸口
+fumo-zhang.c L23  $N高举$w，全身跃起，手中$w朝着$n头盖天灵盖猛然击落下去
+fumo-zhang.c L32  $N双手持杖如橹，对准$n猛地一搅，如同平地刮起一阵旋风
+fumo-zhang.c L41  $N横持$w，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+fumo-zhang.c L50  $N全身滚倒，$w盘地横飞，化出漫天杖影，杖影把$n裹了起来
+fumo-zhang.c L59  $N双手和十，躬身一递出$w，只见$w自肘弯飞出，拦腰向$n撞去
+fumo-zhang.c L68  $N大喝一声，手中$w如飞龙般自掌中跃出，直向$n的胸口穿入
+furong-jian.c L29  $N不理会对方攻势来路，手中$w刷的一剑「泉鸣芙蓉」，向$n$l刺去
+furong-jian.c L64  $N飞身跃起，一式「芙蓉出水」$w发出一声龙吟从半空中刺向$n的$l
+guanri-jian.c L4  $N左手$w轻送，施出观日剑法起手「日出东海」向前刺出，罩向$n的$l
+guanri-jian.c L14  $N剑尖倏地翻上，手中$w斜刺$n$l，正是观日剑法中「寰阳万钧」一招
+guanri-jian.c L24  $N一招「丹阳破虚」，剑尖一抖，$w中宫直进，剑到中途却变转剑锋斜削$n
+guanri-jian.c L34  $N手中$w微微颤动，一招「赤日炎炎」，忽然刺出，顿时一道剑光射向$n而去
+guanri-jian.c L44  $N左手紧握剑指，右手$w紫光暴涨，一式「烽火绝尘」，剑指剑锋同时刺向$n
+guanri-jian.c L54  $N一式「洪峰万里」，$w划了一个半月弧形，洒出点点火光，直飞$n而去
+guanri-jian.c L64  $N身形一转，一招「炼狱洪炉」，手中$w对着$n猛攻数剑，招式精奇之极
+guanri-jian.c L74  $N手中的$w连削带刺，一招「日照九天」，夹带着一阵炽热掠过$n全身
+guanri-jian.c L84  $N一招「残阳血照」，使得若有若无，朦朦胧胧，$w斜斜划出，直取$n$l
+guanri-jian.c L94  $N长啸一声，一招「天火燎原」$w豪光绽放，剑尖顿时迸出数道剑气射向$n
+guhong-zhang.c L5  $N使一招「奔流直下」，右掌一翻，向$n的$l拍去
+guhong-zhang.c L15  $N使一招「力挡群山」，右手斜出，劈向$n的$l
+guhong-zhang.c L25  $N双手带风，一式「单刀附会」，掌力浑厚，击向$n的$l
+guhong-zhang.c L35  $N双手微抬，左右齐出，一招「水中探月」，已将$n$l笼罩
+guhong-zhang.c L45  $N双掌翻腾，掌风凌厉，一式「春风细雨」，飘然不定，击向$n$l
+guhong-zhang.c L55  $N双掌拍出，一式「双管齐下」，掌法一快一慢，向$n的$l打去
+guhong-zhang.c L65  $N快步向前，身法陡快，一招「秋卷落叶」，掌风已到$n$l
+guxing-jian.c L5  $N手中$w快速猛刺，连连逼迫向$n
+guxing-jian.c L12  $N手中$w横向一扫，一式「神龙摆尾」，剑光闪过，刹那间$w已到$n$l
+guxing-jian.c L20  剑光不定，$N忽地反转剑身，一式「昙花一现」，猛然间$w刺向$n$l
+guxing-jian.c L28  $N不进反退，一式「逆水行舟」，$w倒握于手中，却斜身一剑指向$n
+guxing-jian.c L36  $N飞身跃起，手中$w一横，一式「横扫千军」，力道非凡，袭向$n$l
+guyue-chan.c L4  $N纵步上前，手中$w自下而上，沉猛无比地向$n的小腹挑去
+guyue-chan.c L13  $N快步跨出，左手平托$w，右掌猛推杖端，顶向$n的胸口
+guyue-chan.c L22  $N高举$w，全身跃起，手中$w朝着$n头盖天灵盖猛然击落下去
+guyue-chan.c L31  $N双手持杖如橹，对准$n猛地一搅，如同平地刮起一阵旋风
+guyue-chan.c L40  $N横持$w，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+guyue-chan.c L49  $N全身滚倒，$w盘地横飞，化出漫天杖影，杖影把$n裹了起来
+guyue-chan.c L58  $N双手和十，躬身一递出$w，只见$w自肘弯飞出，拦腰向$n撞去
+guyue-chan.c L67  $N大喝一声，手中$w如飞龙般自掌中跃出，直向$n的胸口穿入
+guzhuo-zhang.c L5  $N一声大喝，左掌叠于右掌之上，劈向$n
+guzhuo-zhang.c L14  $N面色凝重，双掌轻抖，飘忽不定地拍向$n
+guzhuo-zhang.c L23  $N气沉丹田，双掌幻化一片掌影，将$n笼罩于内。
+guzhuo-zhang.c L32  $N跨前一步，右掌中攻直进，向$n的$l连击三掌
+guzhuo-zhang.c L41  $N沉身顿气，贯出双掌，顿时只见一片掌影攻向$n
+guzhuo-zhang.c L50  $N双掌平挥，猛击向$n的$l，毫无半点花巧可言
+guzhuo-zhang.c L59  $N体内真气迸发，双掌缤纷拍出，顿时一片掌影笼罩$n
+guzhuo-zhang.c L68  $N左掌虚晃，右掌携着千钧之力猛然向$n的头部击落
+guzhuo-zhang.c L77  $N身子蓦的横移，右手横扫$n的$l，左手攻向$n的胸口
+guzhuo-zhang.c L86  $N陡然一声暴喝，真气迸发，双掌同时击向$n的$l
+hamagong.c L16  $N忽而倒竖，一手撑住地面，身子横挺，另一掌向$n的胸口拍去
+hamagong.c L24  $N双腿微曲，右掌平伸，左掌运起蛤蟆功劲力，呼的一声推向$n
+hamagong.c L32  $N闭眼逼住呼吸，猛跃而起，眼睛也不及睁开，便向$n推了出去
+hamagong.c L40  $N脚步摇幌，忽然双腿一登，口中阁的一声叫喝，向$n猛然推出
+hanbing-mianzhang.c L7  $N一式「大江东去」，双掌大开大合，直向$n的$l击去
+hanbing-mianzhang.c L16  $N身形一变，一式「黄河九曲」，双掌似曲似直，拍向$n的$l
+hanbing-mianzhang.c L25  $N使一式「湖光山色」，左掌如微风拂面，右掌似细雨缠身，直取$n的$l
+hanbing-mianzhang.c L34  $N两掌一分，一式「曾经沧海」，隐隐发出潮声，向$n横击过去
+hanbing-mianzhang.c L43  $N身形一转，使出一式「水光潋滟」，只见漫天掌影罩住了$n的全身
+hanbing-mianzhang.c L52  $N突然身形一缓，使出一式「小雨初晴」，左掌凝重，右掌轻盈，击往$n的$l
+hanbing-mianzhang.c L61  $N使一式「风雪江山」，双掌挟狂风暴雪之势，猛地劈向$n的$l
+hanbing-mianzhang.c L70  $N一招「霜华满地」，双掌带着萧瑟的秋气，拍向$n的$l
+hanbing-mianzhang.c L79  $N身法陡然一变，使出一式「仙乡冰舸」，掌影千变万幻，令$n无法躲闪
+hanbing-mianzhang.c L88  $N清啸一声，一式「冰霜雪雨」，双掌挥舞，如同雪花随风而转，击向$n的$l
+hanbing-zhang.c L5  $N使一招「冰封万里」，右掌一翻，向$n的$l拍去
+hanbing-zhang.c L15  $N使一招「不寒而栗」，左手猛地拍向$n的$l
+hanbing-zhang.c L25  $N双目微闭，一式「冰冻三尺」，掌力浑厚，击向$n的$l
+hanbing-zhang.c L35  $N双手微抬，左右齐出，一招「水火不容」，已将$n$l笼罩
+hanbing-zhang.c L45  $N双掌翻腾，却欲停止，一式「万里雪飘」，飘然不定，击向$n$l
+hanbing-zhang.c L55  $N单掌直出，内劲十足，一式「寒冰无极」，掌法一快一慢，向$n的$l打去
+hanbing-zhang.c L65  $N快步踏出，双掌暗自运劲，一招「冰天雪地」，掌风已到$n$l
+hanmei-jian.c L6  $N纵身跃起手中$w轻挥，一招「踏雪寻梅」，斩向$n后颈
+hanmei-jian.c L16  $N手中$w连话三个弧形，一招「梅雪争春」，向$n的右臂齐肩斩落
+hanmei-jian.c L26  $N轻吁一声，飞身一跃而起，一招「剑毒梅香」，连续向$n刺出数剑
+hanmei-jian.c L36  $N仰天一声清啸，斜行向前，一招「梅花三弄」，$w横削直击，击向$n的$l
+hanwang-qingdao.c L6  $N一招「青刀现影」，$w有如一条黑龙在$n的周身旋游，勿快勿慢，变化若神
+hanwang-qingdao.c L16  $N一招「万水千山」，左右腿一前一后，$w乱披风势向$n的$l斩去
+hanwang-qingdao.c L26  $N纵身跃落，一招「横扫千军」，$w带着疾风呼的一声便向$n横扫过去
+hanwang-qingdao.c L36  $N一招「指点江山」，$w大开大阖，左右并进，左一刀，右一刀向$n的两肩砍落
+hanwang-qingdao.c L46  $N手中$w自上而下，一招「飞瀑青影」，刀光流泻，如一片雪白瀑布砍向$n的头部
+hanwang-qingdao.c L56  $N挥舞$w，使出一招「直捣黄龙」，上劈下撩，左挡右开，如千军万马般罩向$n
+hanwang-qingdao.c L66  $N带得刀风劲疾，一招「一刀两断」，一个猛转身，连刀带人往$n的$l的劈去
+hanwang-qingdao.c L76  $N向前一个弓步，一招「千军万马」，$w直直的劈出，一片流光般的刀影向$n的全身罩去
+haotian-zhang.c L4  $N使一招「春江潮水」，双手划了个半圈，按向$n的$l
+haotian-zhang.c L14  $N使一招「海上明月」，左手轻轻一挥，劈向$n的$l
+haotian-zhang.c L24  $N右手掌心向外，由右向左，使一招「滟滟随波」，向$n的$l打去
+haotian-zhang.c L34  $N使一招「江流宛转」，分击$n的胸口和$l
+haotian-zhang.c L44  $N使一招「月照花林」，左右掌同时击出，空中突然左右掌方向互变
+haotian-zhang.c L54  $N左手不住晃动，右掌一招「空中流霜」，向$n的$l打去
+haotian-zhang.c L64  $N左手变掌为啄，右掌立掌如刀，一招「汀上白沙」，劈向$n的$l
+haotian-zhang.c L74  $N左脚退后半步，右掌使一招「江天一色」，横挥向$n
+haotian-zhang.c L84  $N一招「皎皎孤月」，左掌先发而后至，右掌后发而先至
+haotian-zhang.c L94  $N双掌缩入袖中，双袖飞起扫向$n的$l，却是一招「长江流水」
+haotian-zhang.c L104  $N左手虚按，右手划道弧线使一招「白云悠悠」，向$n的$l插去
+haotian-zhang.c L114  $N双手变掌做拳，向前向后划弧，一招「青枫浦上」击向$n的$l
+haotian-zhang.c L124  $N左手虚划，右手变掌为钩一记「楼月蜚回」击向$n的$l
+haotian-zhang.c L134  $N施出「玉户帘中」，右掌向外挥出，左掌同时攻向$n
+haotian-zhang.c L144  $N由臂带手，在面前缓缓划过，使一招「鸿雁长飞」，挥向$n的$l
+haotian-zhang.c L154  $N负身就地，右掌使一招「鱼龙潜跃」，自下而上向$n的$l击去
+haotian-zhang.c L164  $N右手由钩变掌，双手掌心向上，右掌向前推出一招「月华流照」
+haotian-zhang.c L174  $N右掌不住向外扫出，是一式「闲潭落花」，左掌旋转着向$n攻去
+haotian-zhang.c L184  $N右手经腹前经左肋向前撇出，使一招「江水流春」，向$n的$l锤去
+haotian-zhang.c L194  $N使一招「斜月沉沉」，左掌连划三个大圈，右掌从圈中穿出击向$n
+haotian-zhang.c L204  $N左手向上划弧拦出，右手使出「碣石潇湘」，不离$n头顶方寸之间
+heisha-zhang.c L5  $N跨前一步，双掌陡然攻出，带着丝丝阴风击向$n的$l
+heisha-zhang.c L13  $N左掌护胸，右掌掌心带着极寒之气拍向$n的$l
+heisha-zhang.c L21  $N双掌拍出满天阴风，忽然右掌悄无声息的拍向$n的$l
+heisha-zhang.c L29  $N怪叫一声，身形一跃，左掌快若疾电般击向$n的$l
+heisha-zhang.c L37  $N阴笑一声，双掌一错，右掌忽然暴长数尺击向$n的$l
+heisha-zhang.c L45  $N身形急晃，一跃而至$n跟前，右掌带着冲天寒气击向$n的$l
+heisha-zhang.c L53  $N仰天长啸，双掌掌风似千古不化的寒冰般扑向$n的$l
+heisha-zhang.c L61  $N身法陡然一变，掌影千变万幻，令$n无法躲闪
+heisha-zhang.c L69  $N仰天一声狂啸，双掌携带着万古冰坚直直贯向$n
+hengshan-jian.c L8  $N提起$w，划了个半圈，斜斜向$n$l刺去
+hengshan-jian.c L16  $N突然间将$w交左手，反手刺出
+hengshan-sword.c L73  $N飞身跃起，『雁回祝融』！，$w发出一声龙吟从半空中洒向$n的$l
+henshan-jian.c L5  $N右手$w慢慢指出，突然间在空中一颤，嗡嗡作响，剑光暴长，向$n刺去
+henshan-jian.c L12  $N手中$w如鬼如魅，竟已绕到$n背后，$n急忙转身，耳边只听得嗡嗡两声
+henshan-jian.c L30  $N不慌不忙犹如蓄势待发，手中$w刷的一剑「剑发琴音」，向$n$l刺去
+henshan-jian.c L39  $N飞身跃起，一式「岁岁青苍」，$w发出一声长啸从半空中洒向$n的$l
+henshan-quan.c L5  $N使一招「只手揽月」，左手斜出，一拳向$n的$l打去
+henshan-quan.c L13  $N使一招「只手揽日」，右手挥出，劈向$n的$l
+henshan-quan.c L21  $N双手回撤，忽地反转，一式「风迎紫烟」，击向$n的$l
+henshan-quan.c L29  $N双手分开，左右齐出，一招「水火不容」，分击$n的面门和$l
+henshan-quan.c L37  $N单脚踏出，屈身向前，一式「满面春风」，击向$n$l
+henshan-quan.c L45  $N双手猛然回收，突然右拳直出，一式「纵虎归山」向$n的$l打去
+henshan-quan.c L53  $N快步向前，一招「普天同庆」，左拳直击$n$l
+henshan-quan.c L61  $N拳风凌厉，拳速猛然变快，一式「殊途同归」双拳已到$n$l
+hexing-bifa.c L4  $N一招「飞鸿展翅」，手中$w猛然点向$n小腹
+hexing-bifa.c L14  $N不退反进，一招「兰花抚穴式」，手中$w点向$n天池穴
+hexing-bifa.c L24  $N手中$w猛然旋转，使出「云开日出」，疾点$n的天门穴
+hexing-bifa.c L34  $N手中$w呼呼做响，使出「天旋地转」，$w直打$n的区门穴
+hexing-bifa.c L44  $N飞身跃起，一式「漫天金光」，手中$w犹如万千光点向$n飞击而去
+hexing-bifa.c L54  $N招式陡然变慢，一招「金羽飞箭」，手中$w如离弦之箭直袭$w要穴
+hongjian-yulu.c L4  $N双掌施出一招「鸿渐于陆」，隐隐带着风声拍向$n的$l
+honglian-dao.c L4  $N手中$w斜指，一招「怒火燎原」，反身一顿，一刀向$n的$l撩去
+honglian-dao.c L13  $N一招「赤焰冲天」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+honglian-dao.c L22  $N展身虚步，提腰跃落，一招「洪炉翻腾」，刀锋一卷，拦腰斩向$n
+honglian-dao.c L31  $N一招「流星飞坠」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+honglian-dao.c L40  $N手中$w一沉，一招「火雨漫天」，双手持刃拦腰反切，砍向$n的胸口
+honglian-dao.c L49  $N挥舞$w，使出一招「赤莲幻升」，上劈下撩，左挡右开，齐齐罩向$n
+honglian-dao.c L58  $N一招「红莲烈火」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+honglian-dao.c L67  $N盘身驻地，一招「火内莲花」，挥出一片流光般的刀影，向$n的全身涌去
+hongye-daofa.c L6  $N手中$w轻挥，一招「冬去春来」，身形一转，一刀向$n的$l撩去
+hongye-daofa.c L16  $N一招「月上西楼」，左脚虚点，$w一收一推，平刃挥向$n的脸部
+hongye-daofa.c L26  $N虚步侧身，一招「推窗望月」，刀锋一卷，拦腰斩向$n
+hongye-daofa.c L36  $N一招「梦断巫山」，$w自上而下划出一个大弧，笔直劈向$n
+hongye-daofa.c L46  $N侧步拧身，一招「似是而非」，拦腰反切，$w砍向$n的胸口
+hongye-daofa.c L56  $N挥舞$w，使出一招「红叶纷纷」，幻起片片刀影，齐齐罩向$n
+hongye-daofa.c L66  $N一招「日月交辉」，只见漫天刀光闪烁，重重刀影向$n的全身涌去
+houquan.c L4  $N单腿微曲，忽的向前扑出，一式「仙猴摘桃」，二爪直出，抓向$n的双眼
+houquan.c L14  $N左手虚晃，一式「灵猴攀枝」，右手直击，反扣$n的肩井大穴
+houquan.c L24  $N一臂前伸，一臂后指，一式「猿臂轻舒」，攻向$n的两肋
+houquan.c L34  $N忽然缩成一团，使一式「八方幻影」，双掌无形无定，一爪抓向$n的胸口
+houquan.c L44  $N猛吸一口气，一弯腰，使一式「水中揽月」，双爪疾扣向$n的小腹
+houquan.c L54  $N猛的向上高高跃起，一式「落地摘星」，居高临下，一爪罩向$n的头骨
+hua-quan.c L4  只见$N身形一矮，大喝声中一个「斜身拦门插铁闩」对准$n呼地砸去
+hua-quan.c L14  $N左手一分，右拳运气，一招「晓星当头即走拳」便往$n的$l招呼过去
+hua-quan.c L24  $N右拳在$n面门一晃，左掌使了个「出势跨虎西岳传」往$n狠命一拳
+hua-quan.c L34  $N左拳拉开，右拳带风，一招「金鹏展翅庭中站」势不可挡地击向$n
+hua-quan.c L44  只见$N拉开架式，一招「韦陀献抱在胸前」使出，底下却飞踢$n的$l
+hua-quan.c L54  $N左手往$n身后一抄，一招「把臂拦门横铁闩」便往$n面门砸去
+hua-quan.c L64  $N拉开后弓步，双掌使了个「魁鬼仰斗撩绿栏」往$n的$l狠力一推
+hua-quan.c L74  只见$N运足气力使出「出势跨虎西岳传」，连攻数拳，全部击向$n的$l
+hua-quan.c L84  $N往后一纵，就势使了个「白猿偷桃拜天庭」，右腿扫向$n的$l
+hua-quan.c L94  $N一个转身，左掌护胸，右掌反手使了个「吴王试剑劈玉砖」往$n当头劈落
+hua-quan.c L104  $N飞身跃起，一招「撤身倒步一溜烟」，脚踢$n面门，随即双拳已到$n$l
+huagu-mianzhang.c L5  $N身形微晃，一招「长恨深入骨」，十指如戟，插向$n的双肩锁骨
+huagu-mianzhang.c L13  $N出手如风，十指微微抖动，一招「素手裂红裳」抓向$n的前胸
+huagu-mianzhang.c L21  $N双手忽隐忽现，一招「长风吹落尘」，鬼魅般地抓向$n的肩头
+huagu-mianzhang.c L29  $N左手当胸画弧，右手疾出，一招「明月映流沙」，猛地抓向$n的额头
+huagu-mianzhang.c L37  $N使一招「森然动四方」，激起漫天的劲风，撞向$n
+huanyin-zhi.c L6  $N一直戳出，幻起一团指影，逼向$n的$l
+huanyin-zhi.c L15  $N全身之力聚于一指，直指向$n的胸前
+huanyin-zhi.c L25  $N提身却步，右手忽的点出，向$n的$l划过
+huanyin-zhi.c L35  $N轻声吐气，双指飞似的刺向$n的额、颈、肩、臂、胸、背
+huanyin-zhi.c L45  $N左掌掌心向外，右指蓄势点向$n的$l
+huanyin-zhi.c L55  $N右手伸出，十指叉开，小指拂向$n的太渊穴
+huashan-jian.c L9  $N使一招「有凤来仪」，手中$w剑光暴长，向$n的$l刺去
+huashan-jian.c L19  $N剑随身转，一招「无边落木」罩向$n的$l
+huashan-jian.c L29  $N舞动$w，一招「鸿飞冥冥」挟著无数剑光刺向$n的$l
+huashan-jian.c L39  $N手中$w龙吟一声，祭出「平沙落雁」往$n的$l刺出数剑
+huashan-jian.c L49  $N手中$w剑光暴长，一招「金玉满堂」往$n$l刺去
+huashan-jian.c L59  $N手中$w化成一道光弧，直指$n$l，一招「白虹贯日」发出虎哮龙吟刺去
+huashan-quan.c L4  $N使一招「云里乾坤」，右拳至左拳之底穿出，对准$n$l猛然攻去
+huashan-quan.c L14  $N左拳突然张开，拳开变掌，一招「雾里看花」便往$n的$l招呼过去
+huashan-quan.c L24  $N两手虎口相对，往内一圈，一招「金鼓齐鸣」往$n的$l击出
+huashan-quan.c L34  $N步履一沉，左拳虚晃一招，右拳使出「梅花弄影」击向$n$l
+huashan-quanfa.c L4  $N使一招「云里乾坤」，右拳至左拳之底穿出，对准$n$l猛然攻去
+huashan-quanfa.c L14  $N左拳突然张开，拳开变掌，一招「雾里看花」便往$n的$l招呼过去
+huashan-quanfa.c L24  $N两手虎口相对，往内一圈，一招「金鼓齐鸣」往$n的$l击出
+huashan-quanfa.c L34  $N步履一沉，左拳虚晃一招，右拳使出「梅花弄影」击向$n$l
+huashan-sword.c L9  $N使一招「有凤来仪」，手中$w剑光暴长，向$n的$l刺去
+huashan-sword.c L19  $N剑随身转，一招「无边落木」罩向$n的$l
+huashan-sword.c L29  $N舞动$w，一招「鸿飞冥冥」挟著无数剑光刺向$n的$l
+huashan-sword.c L39  $N手中$w龙吟一声，祭出「平沙落雁」往$n的$l刺出数剑
+huashan-sword.c L49  $N手中$w剑光暴长，一招「金玉满堂」往$n$l刺去
+huashan-sword.c L59  $N手中$w化成一道光弧，直指$n$l，一招「白虹贯日」发出虎哮龙吟刺去
+huashan-zhang.c L4  $N一式「白云出岫」，双掌间升起一团淡淡的白雾，缓缓推向$n的$l
+huashan-zhang.c L13  $N并指如剑，一式「白虹贯日」，疾向$n的$l戳去
+huashan-zhang.c L22  $N使一式「云断秦岭」，左掌微拂，右掌乍伸乍合，猛地插往$n的$l
+huashan-zhang.c L31  $N双掌隐隐泛出青气，一式「青松翠翠」，幻成漫天碧绿的松针，雨点般向$n击去
+huashan-zhang.c L40  $N身形往上一纵，使出一式「天绅倒悬」，双掌并拢，笔直地向$n的$l插去
+huashan-zhang.c L49  $N身形一变，使一式「无边落木」，双掌带着萧刹的劲气，猛地击往$n的$l
+huashan-zhang.c L58  $N使一式「高山流水」，左掌凝重，右掌轻盈，同时向$n的$l击去
+huashan-zhang.c L67  $N突地一招「金玉满堂」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+huashan-zhang.c L76  $N一式「风伴流云」，双掌缦妙地一阵挥舞，不觉已击到$n的$l上
+huashan-zhang.c L85  $N一式「烟雨飘渺」，身形凝立不动，双掌一高一低，看似简单，却令$n无法躲闪
+huashan-zhangfa.c L4  $N一式「白云出岫」，双掌间升起一团淡淡的白雾，缓缓推向$n的$l
+huashan-zhangfa.c L13  $N并指如剑，一式「白虹贯日」，疾向$n的$l戳去
+huashan-zhangfa.c L22  $N使一式「云断秦岭」，左掌微拂，右掌乍伸乍合，猛地插往$n的$l
+huashan-zhangfa.c L31  $N双掌隐隐泛出青气，一式「青松翠翠」，幻成漫天碧绿的松针，雨点般向$n击去
+huashan-zhangfa.c L40  $N身形往上一纵，使出一式「天绅倒悬」，双掌并拢，笔直地向$n的$l插去
+huashan-zhangfa.c L49  $N身形一变，使一式「无边落木」，双掌带着萧刹的劲气，猛地击往$n的$l
+huashan-zhangfa.c L58  $N使一式「高山流水」，左掌凝重，右掌轻盈，同时向$n的$l击去
+huashan-zhangfa.c L67  $N突地一招「金玉满堂」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+huashan-zhangfa.c L76  $N一式「风伴流云」，双掌缦妙地一阵挥舞，不觉已击到$n的$l上
+huashan-zhangfa.c L85  $N一式「烟雨飘渺」，身形凝立不动，双掌一高一低，看似简单，却令$n无法躲闪
+huifeng-jian.c L36  $N长剑下指，剑意流转，一招「万流归宗」直取$n的$l
+huilong-zhang.c L6  $N微一躬身，一招「龙行无状」，$w带着刺耳的吱吱声，擦地扫向$n的脚踝
+huilong-zhang.c L16  $N一招「神龙潜行」，右手托住杖端，左掌居中一击，令其凭惯性倒向$n的肩头
+huilong-zhang.c L26  $N一招「飞龙回壁」，举起$w乒乒乓乓地满地乱敲，让$n左闪右避，狼狈不堪
+huilong-zhang.c L36  $N一招「浅龙入水」，举起$w，呆呆地盯了一会，突然猛地一杖打向$n的$l
+huilong-zhang.c L46  $N将$w顶住自己的胸膛，一端指向$n，一招「腾龙上天」，大声叫喊着冲向$n
+huilong-zhang.c L56  $N一招「行云流水」，全身僵直，蹦跳着持杖前行，冷不防举杖拦腰向$n劈去
+huilong-zhang.c L66  $N面带戚色，一招「龙飞凤舞」，趁$n说话间，一杖向$n张大的嘴巴捅了过去
+huilong-zhang.c L76  $N一招「苍龙决」，假意将$w摔落地上，待$n行来，一脚勾起，击向$n的$l
+huilong-zhang.c L86  $N伏地一招「地龙决」，一个翻滚，身下$w往横里打出，挥向$n的裆部
+huilong-zhang.c L96  $N伏地一招「神龙决」，单腿独立，身下$w往横里打出，挥向$n的裆部
+huilong-zhang.c L106  $N高举$w，一招「人龙决」，身形如鬼魅般飘出，对准$n的天灵盖一杖打下
+huilong-zhang.c L116  $N一招「神龙啸九天」，单腿独立，$w舞成千百根相似，根根砸向$n全身各处要害
+hujia-daofa.c L5  $N手中$w横推，一招「推波助澜」，由上至下向$nl砍去
+hujia-daofa.c L15  $N一招「沙鸥掠波」，刀锋自下而上划了个半弧，$w一提一收，平刃挥向$n的$l
+hujia-daofa.c L25  $N使出一招「天设牢笼」，将$w舞得如白雾一般，铺天盖地压向$n
+hujia-daofa.c L35  $N一招「闭门铁扇」，左手平平拍出，右手$w缓缓的斜着向$n推去
+hujia-daofa.c L45  $N手拖$w，转身跃起，一招「翼德闯帐」，一道白光射向$n的$l
+hujia-daofa.c L55  $N挥舞$w，使出一招「白鹤舒翅」，上劈下撩，左挡右开，齐齐罩向$n
+hujia-daofa.c L65  $N一招「春风送暖」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+hujia-daofa.c L75  $N蓦的使一招「八方藏刀」，顿时剑光中无数朵刀花从四面八方涌向$n$l
+hujia-quan.c L4  只见$N身形一矮，大喝声中一个「冲天炮」对准$n的鼻子呼地砸去
+hujia-quan.c L14  $N左手一分，右拳运气，一招「拔草寻蛇」便往$n的$l招呼过去
+hujia-quan.c L24  $N右拳在$n面门一晃，左掌使了个「叶底偷桃」往$n的$l狠命一抓
+hujia-quan.c L34  $N左拳拉开，右拳带风，一招「黑虎掏心」势不可挡地击向$n$l
+hujia-quan.c L44  只见$N拉开架式，一招「双风贯耳」使出，底下却飞起一脚踢向$n$l
+hujia-quan.c L54  $N大喝一声，左手往$n身后一抄，右拳便往$n面门砸了过去
+hujia-quan.c L64  $N拉开后弓步，双掌使了个「如封似闭」往$n的$l一推
+hujia-quan.c L74  只见$N运足气力，一连三拳击向$n$l，力道一拳高过一拳
+hujia-quan.c L84  $N往后一纵，就势使了个「老树盘根」，右腿扫向$n的$l
+hujia-quan.c L94  $N一个转身，左掌护胸，右掌反手使了个「独劈华山」往$n当头一劈
+hujia-quan.c L104  $N飞身跃起，一招「苍鹰捕鼠」，脚踢$n面门，随即双拳已到$n的$l
+hunyuan-zhang.c L6  $N一式「白云出岫」，双掌间升起一团淡淡的白雾，缓缓推向$n的$l
+hunyuan-zhang.c L15  $N并指如剑，一式「白虹贯日」，疾向$n的$l戳去
+hunyuan-zhang.c L24  $N使一式「云断秦岭」，左掌微拂，右掌乍伸乍合，猛地插往$n的$l
+hunyuan-zhang.c L33  $N双掌隐隐泛出青气，一式「青松翠翠」，幻成漫天碧绿的松针，雨点般向$n击去
+hunyuan-zhang.c L42  $N身形往上一纵，使出一式「天绅倒悬」，双掌并拢，笔直地向$n的$l插去
+hunyuan-zhang.c L51  $N身形一变，使一式「无边落木」，双掌带着萧刹的劲气，猛地击往$n的$l
+hunyuan-zhang.c L60  $N使一式「高山流水」，左掌凝重，右掌轻盈，同时向$n的$l击去
+hunyuan-zhang.c L69  $N突地一招「金玉满堂」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+hunyuan-zhang.c L78  $N一式「风伴流云」，双掌缦妙地一阵挥舞，不觉已击到$n的$l上
+hunyuan-zhang.c L87  $N一式「烟雨飘渺」，身形凝立不动，双掌一高一低，看似简单，却令$n无法躲闪
+huoyan-dao.c L6  $N使出一招「钻木取火」，飞身急转，双掌向前平平拍向$n
+huoyan-dao.c L16  $N使出一招「祝融怀焰」，手掌如刀，斜斜劈向$n的$l
+huoyan-dao.c L26  $N使出一招「风火无边」，双掌一拍，一道内力自掌中攻向$n的$l
+huoyan-dao.c L36  $N使出一招「六道轮回」，双手合十，当头劈向$n
+huoyan-dao.c L46  $N使出一招「双龙吐焰」，双掌一错，两道内力交叉攻向$n的$l
+huoyan-dao.c L56  $N使出一招「刀山火海」，双掌向下斜拍，顿时万千道内力从四面八方攻向$n
+huoyan-dao.c L66  $N使出一招「白佛光度」，左臂回收，右掌引内力直刺$n的$l
+huoyan-dao.c L76  $N使出一招「火内莲花」，双掌微并，两臂前伸，一道内劲如排山倒海般攻向$n
+huoyue-zaiyuan.c L4  $N使出「或跃在渊」，向$n的$l连拍数掌
+huzhao-shou.c L4  在呼呼风声中，$N使一招「虎口夺食」，双手如钩如戢，插向$n的$l
+huzhao-shou.c L11  $N身形一跃，费神扑上，使出一招「饿虎扑食」，右手直直抓向$n的$l
+huzhao-shou.c L18  $N双手平伸，十指微微上下抖动，一招「山崩地裂」打向$n的$l
+huzhao-shou.c L25  $N使出一招「夜黑风高」，悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+huzhao-shou.c L32  $N双手平提胸前，左手护住面门，一招「损筋断骨」右手推向$n的$l
+huzhao-shou.c L39  $N使出「恶林虎啸」，低喝一声，双手化掌为爪，一前一后抓向$n的$l
+huzhao-shou.c L46  $N使出「困兽犹斗」，双爪如狂风骤雨般对准$n的$l连续抓出
+huzhua-shou.c L5  在呼呼风声中，$N使一招「虎口夺食」，双手如钩如戟，插向$n的$l
+huzhua-shou.c L15  $N身形一跃，飞身扑上，使出一招「饿虎扑食」，右手直直抓向$n的$l
+huzhua-shou.c L25  $N双手平伸，十指微微上下抖动，一招「山崩地裂」打向$n的$l
+huzhua-shou.c L35  $N使出一招「夜黑风高」，悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+huzhua-shou.c L45  $N双手平提胸前，左手护住面门，一招「损筋断骨」右手推向$n的$l
+huzhua-shou.c L55  $N使出「恶林虎啸」，低喝一声，双手化掌为爪，一前一后抓向$n的$l
+huzhua-shou.c L65  $N右腿斜插$n二腿之间，一招「虎爪绝户」，上手取目，下手反勾$n的裆部
+huzhua-shou.c L75  $N使出「困兽犹斗」，双爪如狂风骤雨般对准$n的$l连续抓出
+jiandun-zhusuo.c L6  $N端坐不动，一招「缚虎诀」，手中$w抖得笔直，对准$n$l直刺而去
+jiandun-zhusuo.c L16  $N身形一转，一招「刺鹤诀」，手中$w如矫龙般腾空一卷，猛地向$n劈头打下
+jiandun-zhusuo.c L26  $N力贯鞭梢，一招「拌马诀」，手中$w舞出满天鞭影，铺天盖地袭向$n全身
+jiandun-zhusuo.c L36  $N一声娇喝，一招「打蛇诀」，手中$w变换莫测，从意想不到的方位扫向$n
+jiandun-zhusuo.c L46  $N飞身一跃而起，凌空一招「猎豹诀」，$w宛如蛟龙通天，携着飕飕破空之声袭向$n
+jiandun-zhusuo.c L56  $N身形飘逸无定，一招「盘鹰诀」，手中$w幻出无数鞭影，笼罩$n全身
+jiandun-zhusuo.c L66  $N身形飘逸无定，一招「擒龙诀」，手中$w幻出无数鞭影，笼罩$n全身
+jianlong-zaitian.c L4  $N右掌一招「见龙在田」，迅捷无比地劈向$n的$l
+jiaohua-bangfa.c L4  $N斜里冲前一步，身法诡异，手中$w急速横扫$n的$l
+jiaohua-bangfa.c L10  $N忽然直身飞入半空，又忽的飞身扑下，$w攻向$n的$l
+jiaohua-bangfa.c L16  $N原地一个后滚翻，身体向$n平飞过去，手中$w指向$n的$l
+jiaohua-bangfa.c L22  $N突然一个急转身，$w横扫一圈后挟着猛烈的劲道打向$n而去
+jiaohua-bangfa.c L28  $N向前顺势一滚，接着翻身跳起，手里$w斜向上击向$n的$l
+jiasha-fumogong.c L6  $N左手虚按，右腿使一招「一步等天」，向$n的$l踢去
+jiasha-fumogong.c L16  $N左手虚出，右手使一招「袈裟拦雀」，向$n的$l袭去
+jiasha-fumogong.c L26  $N使一招「直冲拳」，左手回撤，有拳向$n的$l直击而去
+jiasha-fumogong.c L36  $N忽地分开右手上左手下，一招「双风贯耳」，向$n的$l和面门打去
+jiasha-fumogong.c L46  $N左手由胸前向下，右臂微曲，使一招「伏魔式」，向$n的$l推去
+jiasha-fumogong.c L56  $N双手回收，一式「反云手」，向$n的$l推去
+jiasha-fumogong.c L66  $N身体向后腾出，左手略直，右臂微曲，使一招「镇魔拳」，向$n的$l和面门打去
+jiasha-fumogong.c L75  $N双手伸开，招「镇魂式」，将$n浑身上下都笼罩在重重掌影之中
+jiasha-fumogong.c L85  $N双手握拳，左手猛地向前推出，一招「荡魔式」，直奔$n心窝而去
+jiasha-fumogong.c L94  $N飞身而起，半空中双拳翻滚而出，一招「降妖伏魔」，一股劲风直逼$n
+jidian-jian.c L6  $N纵身跃起手中$w轻挥，一招「风平浪静」，斩向$n后颈
+jidian-jian.c L16  $N手中$w连话三个弧形，一招「风起云涌」，向$n的右臂齐肩斩落
+jidian-jian.c L26  $N轻吁一声，飞身一跃而起，一招「风卷残云」，连续向$n刺出数剑
+jidian-jian.c L36  $N仰天一声清啸，斜行向前，一招「风流云散」，$w横削直击，击向$n的$l
+jiechen-dao.c L5  $N内息转动，运劲于单刀，全身骨节一阵暴响，起手一式「示诞生」向$n劈出，将$n全身笼罩在赤热的刀风下
+jiechen-dao.c L12  $N面带轻笑，一招「始心镜」，火焰刀内劲由内及外慢慢涌出，$P双掌如宝像合十于胸前，向着$n深深一鞠
+jiechen-dao.c L19  $N刀掌相合又打开，这招「现宝莲」以火焰刀无上功力聚出一朵红莲，盛开的花瓣飞舞旋转，漫布在$n四周
+jiechen-dao.c L27  $N面带金刚相，刀气搓圆，使无数炙热的刀气相聚，这招「破法执」犹如一只巨大的飞鹰，凌空向$n飞抓而下
+jiechen-dao.c L34  $N暴喝一声，竟然使出伏魔无上的「开显圆」，气浪如飓风般围着$P飞旋，炎流将$n一步步向着$P拉扯过来
+jiechen-dao.c L41  $N口念伏魔真经，钢刀连连劈出，将$n笼罩在炙焰之下，这如刀切斧凿般的「显真常」气浪似乎要将$p从中劈开
+jiechen-dao.c L49  $N现宝相，结迦兰，右手「归真法」单刀挥出，半空中刀气凝结不散，但发出炙灼的气浪却排山倒海般地涌向$n
+jiechen-dao.c L56  $N虚托刀柄，一式「吉祥逝」，内力运转，跟着全身衣物无风自动，$P身体微倾，闪电一刀，斩向$n$
+jieshou-jiushi.c L4  $N手掌交错，身行前探，一招「虚式分金」，掌风直劈向$n的$l
+jieshou-jiushi.c L14  $N身行斗转，一招「月落西山」，左手护肘，右手直击$n前胸
+jieshou-jiushi.c L24  $N轻喝一声，一招「顺水推舟」，身行不变，将右手迅间化掌，斜击$n的后腰。
+jieshou-jiushi.c L34  $N双手自外向内拗入，一招「铁锁横江」，去势奇快，向$n的$l劈去，
+jieshou-jiushi.c L44  $N衣袖轻摆,右手上封，左手下压，连削带打奔向$n的$l
+jieshou-jiushi.c L54  $N一招「黑沼灵狐」，左脚向前一个偷步，右手化掌向前划出,左手顺势反拍$n的面门
+jieshou-jiushi.c L64  $N脚踩奇门，猛然跃到$n的身旁,一招「生死茫茫」，挥手打向$n的$l
+jieshou-jiushi.c L74  $N手指微微作响，一招「高山流水」，掌影犹如飞瀑般将$n笼罩了起来
+jieshou-jiushi.c L84  $N突然愁眉紧缩，神态间散发万种风情，$n猛一惊讶，忽然感到一股排山倒海的掌风袭来
+jifeng-cixuefa.c L4  $N身形一展，施出一招「蝎尾针」，手中$w疾风般刺向$n的$l
+jifeng-cixuefa.c L14  $N一声叱喝，$w如灵蛇吞吐，施一招「蛾眉刺」向$n的$l刺去
+jifeng-cixuefa.c L24  $N飞身一跃而起，手中$w使出「电光劲」，三刺连环，射向$n$l
+jifeng-cixuefa.c L34  $N手中$w闪电般一晃，陡然使出一招「回峰蜿蜒势」，飕的刺向$n$l
+jifeng-cixuefa.c L44  $N飞身跃起，一式「九转连环势」，手中$w连环九刺，尽数射向$n而去
+jimie-zhua.c L6  $N全身拔地而起，一式「众生无我」，双爪迅猛地抓向$n的$l
+jimie-zhua.c L13  $N大吼一声，接连发出四抓，一式「苦乐随缘」，双爪抓向$n的头部和胸部
+jimie-zhua.c L20  $N一式「烈火腾云」，双掌化指，霎时间，一股咄咄逼人的内力逼向$n
+jimie-zhua.c L27  $N双爪交错，一式「普度众生」，身形上扬，分别袭向$n左右腋空门
+jimie-zhua.c L34  $N一式「七星聚会」，右爪突出，左爪跟进，双爪相叠，抓向$n的胸口
+jimie-zhua.c L41  $N原地不动，一式「以逸待劳」，只待$n袭来，双爪袭向$n膻中大穴和裆部
+jimie-zhua.c L48  $N的双爪无数道劲气破空而出，，一式「天衣无缝」，迅疾无比地击向$n
+jimie-zhua.c L55  $N腾空高飞数丈，一式「佛门善地」，一时间空中出现无数$N的身影罩向$n
+jinding-zhang.c L5  $N身形微晃，一招「三阳开泰」，掌起风生，$n只觉得一股暖气袭向$l
+jinding-zhang.c L12  $N双手变幻，五指轻弹，一招「五气呈祥」，力分五路，招罩十方，抓向$n的$l
+jinding-zhang.c L19  $N左手前引，右手倏出，抢在头里，一招「罡风推云」，疾抓向$n的$l
+jinding-zhang.c L26  $N左手圈转，轻拂$n的左手，反向推出，一招「逆流捧沙」，猛地击向$n的下巴
+jinding-zhang.c L33  $N舌绽春雷，一声娇喝，在$n一愣间，右手一招「雷洞霹雳」，直捣$n的$l
+jinding-zhang.c L40  $N双手平举握拳，一招「金顶佛光」施出，掌影重重，难辨虚实，掌风已经袭面
+jinding-zhang.c L47  $N一幅宝像庄严，使出「梵心降魔」，掌势如虹，绕着$n漂移不定
+jinding-zhang.c L55  $N双臂疾舞，化为点点掌影，一招「法尊八荒」铺天盖地袭向$n全身各处大穴
+jingang-quan.c L7  $N盘膝而坐，二手合十，一式「莲花座」，双拳蓄势而发，击向$n的$l
+jingang-quan.c L15  $N一式「烈火锥」，双掌轮流下击，拳势如焰，吡啪爆响
+jingang-quan.c L23  $N腾空飞起，一式「八方雨」，双手双腿齐出，令$n无可躲藏
+jingang-quan.c L31  $N双掌虚含，掌缘下沉，一式「掌心雷」，缓缓向$n推出
+jingang-quan.c L39  $N一臂前伸，一臂后指，一式「五指山」，攻向$n的身前身后
+jingang-quan.c L47  $N一式「观音渡」，两手十指虚点$n的全身三十六道要穴
+jingang-quan.c L55  $N两目内视，双手内笼，一式「天龙唱」，四面八方响起震人心魄的龙吟
+jingang-quan.c L63  $N似笑非笑，双拳无形无定，一式「如来笑」，骤然击向$n的前胸
+jingang-zhi.c L6  $N身体半蹲，右指中宫直进，一式「降龙伏虎」击向$n的$l
+jingang-zhi.c L16  $N轻轻一纵，居高临下，一式「普渡众生」，点向$n的周身大穴
+jingang-zhi.c L26  $N身形飘忽不定，一式「佛祖献花」，右指击向$n的$l
+jingang-zhi.c L36  $N不动声色，突然一招「斩妖除魔」，左右双指分别指向$n的各大要穴
+jingang-zhi.c L46  $N摒指如刀，一招「五丁开山」，双指呈刀势从意想不到的角度劈向$n
+jingang-zhi.c L56  $N盘膝端坐，一招「佛法无边」，右手拇指弹出一道劲风，击向$n
+jingang-zhi.c L66  $N纵身而上，一招「金刚伏魔」，双手食指端部各射出一道青气击向$n
+jingang-zhi.c L76  $N脸上忽现祥和之气，一招「无色无相」，一指遥遥指向$n，似乎毫无劲力
+jingyue-bifa.c L4  $N一招「惊空式」，手中$w疾点向$n的期门穴
+jingyue-bifa.c L14  $N吐气开声一招「皓月式」，$w如灵蛇吞吐，向$n白海穴戳去
+jingyue-bifa.c L24  $N向前跨上一步，手中$w使出「穿云式」，疾点$n的地仓穴
+jingyue-bifa.c L34  $N手中的$w自左而右地一晃，使出「飞雪式」带着呼呼风声横打$n的章门穴
+jingyue-bifa.c L44  $N飞身跃起，一式「金光式」，卷起漫天笔影，$w向$n电射而去
+jingyue-bifa.c L54  $N凝气守中，$w逼出尺许雪亮笔锋，挥出「天灵式」，一笔快似一笔地攻向$n
+jingzhong-bafa.c L7  $N横立不动，手中$w横推，一招「不攻」，由上至下向$nl慢慢推去
+jingzhong-bafa.c L15  $N一招「沙鸥掠波」，刀锋自下而上划了个半弧，$w一提一收，平刃挥向$n的颈部
+jingzhong-bafa.c L23  $N使出一招「天设牢笼」，将$w舞得如白雾一般压向$n
+jingzhong-bafa.c L31  $N一招「闭门铁扇」，$w缓缓的斜着向$n推去
+jingzhong-bafa.c L39  $N手拖$w，转身跃起，一招「翼德闯帐」，一道白光射向$n的胸口
+jingzhong-bafa.c L47  $N挥舞$w，使出一招「白鹤舒翅」，上劈下撩，左挡右开，齐齐罩向$n
+jingzhong-bafa.c L55  $N一招「春风送暖」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+jingzhong-bafa.c L63  $N蓦的使一招「八方藏刀」，顿时剑光中无数朵刀花从四面八方涌向$n全身
+jinshe-jian.c L16  $N使一招「金光蛇影」，手中的$w在一弹指间已向$n的$l连刺数剑
+jinshe-jian.c L25  $N使一招「蛇影万道」，手中$w狂风骤雨般地向$n的$l连攻数剑
+jinshe-jian.c L34  $N身形一转，陡地贴地跃起，手中$w灵动夭跃，一招「雪地飞蛇」疾刺$n的$l
+jinshe-jian.c L43  $N身形一转，一招「金蛇吞信」，手中的$w从左肋下向$n的$l戳了过去
+jinshe-jian.c L52  $N手腕一抖，一招「金蛇狂舞」，$w挟著闪闪剑光，变幻无方逼向$n的$l
+jinshe-jian.c L61  $N心念电闪手腕疾振处，一招「灵蛇电闪」，$w以无法形容的速度直射$n的$l
+jinshe-jian.c L70  $N身形一矮，一招「蛇困愁城」，手中的$w由下往上刺向$n的$l
+jinshe-jian.c L79  $N手中$w剑光暴长，一招「金蛇化龙」，如千年蛇蝎往$n$l咬去
+jinshe-zhang.c L7  $N双掌一错，一招「千蛇出洞」幻出漫天掌影拢向$n的$l
+jinshe-zhang.c L16  $N暴喝一声，双掌连环推出，一招「大沼龙蛇」强劲的掌风直扑$n的$l
+jinshe-zhang.c L25  $N双掌纷飞，一招「双蛇抢珠」直取$n的$l
+jinshe-zhang.c L34  $N提气缠身游走，一招「游走式」，森森掌风无孔不入般地击向$n的$l
+jinshe-zhang.c L43  $N盘身错步，双掌平推，凝神聚气，一招「盘身式」拍向$n的$l
+jinshe-zhang.c L52  $N左掌立于胸前，右掌推出，一招「金蛇吐衅」击向$n$l
+jinshe-zhang.c L61  $N使出「金蛇翻身咬」，身形凌空飞起，从空中当头向$n的$l出掌攻击
+jinshe-zhang.c L70  $N使出一招「杯弓蛇影」，左掌化虚为实击向$n的$l
+jinshe-zhang.c L79  $N左掌画了个圈圈，右掌推出，一招「金蛇缠丝手」击向$n$l
+jinshe-zhang.c L88  $N使出「灵蛇游八方」，身形散作八处同时向$n的$l出掌攻击
+jinshe-zhang.c L97  $N使出金蛇游身掌法「金蛇探头」，如鬼魅般欺至$n身前，一掌拍向$n的$l
+jinshe-zhang.c L106  $N内气上提，全身拔起，一招「金龙升天」，双掌凌空拍下，$n的全身都被笼罩在掌力之下
+jinwu-daofa.c L4  $N藏刀内收，一招「开门楫盗」，刀锋自下而上划了个半弧，向$n的$l挥去
+jinwu-daofa.c L14  $N左掌虚托右肘，一招「梅雪逢夏」，手中$w笔直划向$n的$l
+jinwu-daofa.c L24  $N一招「千钧压驼」，$w绕颈而过，刷地一声自上而下向$n猛劈
+jinwu-daofa.c L34  $N右手反执刀柄，一招「赤日金鼓」，猛一挫身，$w直向$n的颈中斩去
+jinwu-daofa.c L44  $N一招「汉将当关」，无数刀尖化作点点繁星，向$n的$l挑去
+jinwu-daofa.c L54  $N双手合执$w，一招「鲍鱼之肆」，拧身急转，刀尖直刺向$n的双眼
+jinwu-daofa.c L64  $N一招「旁敲侧击」，手中$w划出一个大平十字，向$n纵横劈去
+jinwu-daofa.c L74  $N反转刀尖对准自己，一招「长者折枝」，全身一个翻滚，$w向$n拦腰斩去
+jinwu-daofa.c L84  $N一招「赤日炎炎」，$w的刀光仿佛化成一簇簇烈焰，将$n团团围绕
+jinwu-daofa.c L94  $N刀尖平指，一招「大海沉沙」，一片片切骨刀气如飓风般裹向$n的全身
+jinwu-goufa.c L7  $N手中$w一抖，一式「灵蛇吐信」，闪电般的疾刺向$n的$l
+jinwu-goufa.c L16  $N身形突闪，招式陡变，手中$w从一个绝想不到的方位斜刺向$n的$l
+jinwu-goufa.c L25  $N一式「柔丝轻系」，剑意绵绵不绝，化做一张无形的大网将$n困在当中
+jinwu-goufa.c L34  $N一声阴笑，飞身纵起，一式「张牙舞爪」，手中$w狂舞，幻出千万条手臂，合身扑向$n
+jinwu-goufa.c L43  $N身形一旋看似欲走，手中$w却倏的从腋下穿过，疾刺向$n的$l，好一式「天蝎藏针」
+jinwu-goufa.c L52  $N脚步踉跄，身形忽的向前跌倒，一式「井底望月」，掌中$w自下而上直刺$n的小腹
+jinwu-goufa.c L61  $N身形一晃，一式「金蛇缠腕」，手中$w如附骨之蛆般无声无息地刺向$n的手腕
+jinwu-goufa.c L70  $N一声厉啸，身形冲天而起，一式「神蟾九变」，掌中$w如鬼魅般连刺$n全身九道大穴
+jinwu-goufa.c L79  $N缓缓低首，手中$w中宫直进，一式「蜈化龙形」，迅捷无比地往$n的$l刺去
+jinwu-goufa.c L88  $N深吸一口起，招演「万毒至尊」，$w尖端透出一条强劲的黑气，闪电般的袭向$n
+jinyu-quan.c L6  $N一招「金光灿烂」，双拳一上一下, 向$n挥去
+jinyu-quan.c L14  $N一招「其利断金」，幻出一片拳影，气势如虹，击向$n的头部
+jinyu-quan.c L22  $N身影向上飘起，脸浮微笑，一招「蓝田美玉」，轻轻拍向$n的$l
+jinyu-quan.c L30  $N一招「金玉其外」，双拳一合，$n只觉到处是$N的拳影
+jinyu-quan.c L38  $N满场游走，拳出如风，不绝击向$n，正是一招「金玉满堂」
+jinyu-quan.c L46  只见$N一个侧身退步，迅如崩雷，一招「点石成金」击向$n的前胸
+jinyu-quan.c L54  $N一招「众口铄金」，扑向$n，似乎$n的全身都被拳影笼罩
+jinyuan-gun.c L5  $N身形稍退，手中$w迎风一抖，朝着$n劈头盖脸地砸将下
+jinyuan-gun.c L14  $N仰天长笑，看也不看，随手一棒向$n当头砸下
+jinyuan-gun.c L23  $N一个虎跳，越过$n头顶，手中$w抡个大圆，砸向$n$l
+jinyuan-gun.c L32  $N一声巨喝，$n一愣之间，$N手中$w已呼啸而至，扫向$n的$l
+jinyuan-gun.c L41  $N身形稍退，手中$w迎风一抖，朝着$n劈头盖脸地砸将下
+jinyuan-gun.c L50  $N脚步跄踉，左一棒，右一棒，打得$n手忙脚乱，招架不迭
+jinyuan-gun.c L59  $N连翻几个筋斗，手中$w转得如风车一般，一连三棒直击$n顶门
+jinyuan-gun.c L68  $N手中$w化为万道霞光，乘$n目眩之时，$w已到了$n的$l
+jiuqu-jian.c L5  $N左晃右蹿，手中$w突然刺向$n$l，正是一招「千沟万壑」
+jiuqu-jian.c L27  $N以攻为守，以进为退，手中$w刷的一剑「天外飞凤」，向$n$l刺去
+jiuqu-zhegufa.c L9  $N一声冷哼，以掌化爪，五指如钩，直逼$n的膻中要穴
+jiuqu-zhegufa.c L18  $N左手虚晃，右手上下直击，反扣$n的肩井大穴
+jiuqu-zhegufa.c L27  $N一矮身，掌指齐出，拍拿并施，拿向$n的三路要害
+jiuqu-zhegufa.c L36  $N左手鹰抓，右手蛇举，身形微微晃动，双手疾扣$n的中节大脉
+jiuqu-zhegufa.c L45  $N上前一步，四面八方出现无数掌影，一爪突出，抓向$n的胸口
+jiuqu-zhegufa.c L54  $N大喝一声，两手环扣，全身关节啪啪作响，击向$n的$l
+jiuqu-zhegufa.c L63  $N身形一展，十指齐伸，遮天蔽日般地笼罩$n的全身要穴
+jiuqu-zhegufa.c L72  $N岳立霆峙，在一阵暴雷声中，双手同时拍向$n的全身各处
+jiuyang-shengong.c L13  $N飞身一跃而起，身法陡然加快，朝着$n$l快速攻出数十拳
+jiuyang-shengong.c L21  $N沉身运气，一拳击向$n，刹那间，$N全身竟浮现出一道金光
+jiuyang-shengong.c L29  $N将九阳神功运劲于臂，一掌凌空劈斩而出，划出一道炽热的黄芒
+jiuyang-shengong.c L37  $N跨步上前，身形微微一展，双掌对准$n$l一并攻出
+jiuyang-shengong.c L45  $N急催九阳神功内劲，猛的一拳在呼啸声中陡然挥击而出
+jiuyang-shengong.c L53  $N一声暴喝，十指暮的张开，一股雄厚的内劲澎湃而出
+jiuyang-shengong.c L64  $N攻势忽缓而不疏，$w变化无常，捉摸不定向$n慢慢卷去
+jiuyang-shengong.c L71  $N手中的$w突焕气象森严，便似千军万马奔驰而来，$w幻作一道红芒贯向$n
+jiuyang-shengong.c L78  $N卷起手中的$w，霎时剑芒暴涨，宛如骄阳烈火直射向$n而去
+jiuyang-shengong.c L85  $N运用$w幻化做一个一个圆圈，顿时无数火圈将$n团团包围
+jiuyang-shengong.c L92  $N回转$w遥指$n，顿时$w顶端顿时透出一道吞吐不定的火光，电射而出
+jiuyin-baiguzhao.c L5  $N左爪虚晃，右爪蓄力，一招「勾魂夺魄」直插向$n的$l
+jiuyin-baiguzhao.c L15  $N双手连环成爪，爪爪钩向$n，「九子连环」已向$n的$l抓出
+jiuyin-baiguzhao.c L25  $N双手使出「十指穿心」，招招不离$n的$l
+jiuyin-baiguzhao.c L35  $N身形围$n一转，使出「天罗地网」，$n的$l已完全笼罩在爪影下
+jiuyin-baiguzhao.c L45  $N使一招「风卷残云」，双爪幻出满天爪影抓向$n全身
+jiuyin-baiguzhao.c L55  $N吐气扬声，一招「唯我独尊」双爪奋力向$n天灵戳下
+jiuyin-shengong.c L33  $N伸手一探，顿时气流呼啸而至，单手毫无花巧的插向$n$l
+jiuyin-shengong.c L41  $N双手齐抓，幻出千万道耀眼的金光，齐齐照向$n的$l
+jiuyin-shengong.c L49  $N身形一转，拳头携着疾速旋转的气流挥出，疾如闪电，势如雷霆，击向$n
+jiuyin-shengong.c L57  $N移步向前，一掌不紧不慢的拍向$n的$l，空气中顿时传来一阵刺耳的暴响
+jiuyin-shengong.c L65  $N身体一侧，一掌凌空劈出，一股凛冽的气流顿时澎湃涌至$n的$l处
+jiuyin-shengong.c L73  $N双手合拳，蓦的张开，只听“嗤嗤”破空之声，十道劲气一齐射向$n的$l
+jiuyin-shengong.c L84  $N攻势忽缓而不疏，$w变化无常，捉摸不定向$n慢慢卷去
+jiuyin-shengong.c L91  $N手中的$w突焕气象森严，便似千军万马奔驰而来，$w就如棍棒一般横扫$n
+jiuyin-shengong.c L98  $N卷起手中的$w，就如铁锤一般对着$n乱砍乱砸，没有半点章法
+jiuyin-shengong.c L105  $N运用$w幻化做一个一个圆圈，似乎要将$n团团包围
+jiuyin-shengong.c L112  $N含笑回转$w，伸手一指，颇得拈花指之意，点向$n的$l
+juemen-gun.c L15  $N斜里冲前一步，身法诡异，手中$w横扫$n的$l
+juemen-gun.c L35  $N突然一个急转身，$w横扫一圈后挟着猛烈的劲道打向$n的$l
+juemen-gun.c L41  $N向前扑出，顺势一滚，接着翻身跳起，手里$w斜向上击向$n的$l
+jueming-tui.c L4  $N左脚猛地飞起，一式「盘古开天」，脚尖踢向$n的$l
+jueming-tui.c L12  $N左脚顿地，右脚一式「流星赶月」，猛踹$n的$l
+jueming-tui.c L20  $N两臂舒张，右脚横踢，既猛且准，一式「横扫千军」踢向$n
+jueming-tui.c L28  $N突然跃起，双足连环圈转，一式「百步穿杨」，攻向$n的全身
+jueming-tui.c L36  $N双脚交叉踢起，一式「川流不息」，脚脚不离$n的面门左右
+jueming-tui.c L44  $N一个侧身，右脚自上而下「独踹华山」，照$n的面门直劈下来
+jueming-tui.c L52  $N使一式「夸父追日」，双足忽前忽后，迅猛无及踹向$n的胸口
+jueming-tui.c L60  $N开声吐气，大喝一声，一式「惊天动地」，双脚猛地踢向$n的$l
+jueqing-jian.c L5  $N手中$w忽地斜刺，嗡嗡作响，直指$n$l
+jueqing-jian.c L12  $N手中$w反转，踏步向前，一剑刺向$n$l
+jueqing-jian.c L20  寒光闪过，$N怒喝一声，飞身跃起，$w嗡嗡两声，已到$n$l
+jueqing-jian.c L28  $N手中$w化出一道弧线，紧接着剑势收回，却平平一剑刺向$n$l
+jueqing-jian.c L36  $N不慌不忙，猛地手中$w连续刺出，快如闪电，直指$n$l
+jueqing-zhang.c L5  $N使一招「情非得以」，右掌一翻，向$n的$l拍去
+jueqing-zhang.c L15  $N使一招「落花有意」，左手猛地拍向$n的$l
+jueqing-zhang.c L25  $N双目微闭，一式「不堪回首」，掌力浑厚，击向$n的$l
+jueqing-zhang.c L35  $N双手微抬，左右齐出，一招「回头太难」，已将$n$l笼罩
+jueqing-zhang.c L45  $N双掌翻腾，却欲停止，一式「覆水难收」，飘然不定，击向$n$l
+jueqing-zhang.c L55  $N单掌直出，内劲十足，一式「绝情绝义」，掌法一快一慢，向$n的$l打去
+jueqing-zhang.c L65  $N快步踏出，双掌暗自运劲，一招「恩断情绝」，掌风已到$n$l
+kanglong-youhui.c L4  $N双掌平平提到胸前，神色沉重的缓缓施出「亢龙有悔」推向$n的$l
+kongming-quan.c L5  $N使一招「空屋住人」，双手轻飘飘地箍向$n$l
+kongming-quan.c L15  $N左掌一平，右掌一伸，一招「空碗盛饭」直拍$n的$l
+kongming-quan.c L25  $N身形绕$n一转，双手上撩,一招「空钵装水」击向$n$l
+kongming-quan.c L35  $N左掌一按，右掌一挥,一招「虚怀若谷」拍向$n的$l
+kongming-quan.c L45  $N使一招「空山鸟语」，$n的$l已围在$N的重重掌影之下
+kongming-quan.c L55  $N神色一敛，使出「我心空明」，围绕$n的$l接连出掌
+kuangfeng-jian.c L8  $N纵身跃起手中$w轻挥，斩向$n后颈
+kuangfeng-jian.c L18  $N手中$w连划三个弧形，向$n的右臂齐肩斩落
+kuangfeng-jian.c L28  $N轻吁一声，刷刷刷刷四剑，向$n胸，腹，腰，肩四处连刺
+kuangfeng-jian.c L38  $N仰天一声清啸，斜行向前，$w横削直击，迅捷无比，击向$n的$l
+kuihua-mogong.c L30  $N倏的近前，身形快极，手指戳向$n的$l
+kuihua-mogong.c L37  $N扑向前来，身形如同鬼魅，令人难以捉摸，手指忽的刺向$n的$l
+kuihua-mogong.c L44  $N身形一转，手指刺出，直指$n的$l
+kuihua-mogong.c L51  $N飘然远去，忽又进前，速度快的不可思议，一指如闪电般刺向$n的$l
+kuihua-mogong.c L58  $N身体一晃，突然飞起一脚，踢向$n的$l
+kuihua-mogong.c L65  $N足下疾走，身形变幻莫测，突然一指插向$n的$l
+kuihua-mogong.c L75  $N倏的近前，身形快极，手中的$w戳向$n的$l
+kuihua-mogong.c L82  $N扑向前来，身形如同鬼魅，令人难以捉摸，手中的$w忽的刺向$n的$l
+kuihua-mogong.c L89  $N身形一转，$w刺出，直指$n的$l
+kuihua-mogong.c L96  $N飘然远去，忽又进前，速度快的不可思议，$w如闪电般刺向$n的$l
+kuihua-mogong.c L103  $N身体一晃，突然飞起一脚踢向$n的下阴，蓦的又收回，反手$w刺向$n的$l
+kuihua-mogong.c L110  $N足下疾走，身形变幻莫测，突然一扬手，$w飞也似的插向$n的$l
+kuimang-dao.c L4  $N手中$w斜指，一招「蝰蛇翻身」，反身一顿，一刀向$n的$l撩去
+kuimang-dao.c L13  $N一招「巨蟒缠身」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+kuimang-dao.c L22  $N展身虚步，提腰跃落，一招「蛇蜕于野」，刀锋一卷，拦腰斩向$n
+kuimang-dao.c L31  $N一招「曲蛇吐信」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+kuimang-dao.c L40  $N手中$w一沉，一招「蛇鹤相争」，双手持刃拦腰反切，砍向$n的胸口
+kuimang-dao.c L49  $N挥舞$w，使出一招「蝰蟒暴伸」，上劈下撩，左挡右开，齐齐罩向$n
+kunlun-jian.c L5  $N使一式「峭壁断云」，手中$w疾挥而下，幻出一道孤光刺向$n的$l
+kunlun-jian.c L15  $N错步上前，一招「无声无色」，剑意若有若无，$w淡淡刺向$n的$l
+kunlun-jian.c L25  $N一式「西域秋色」，纵身飘开数尺，又猛地错步上前，手中$w疾刺$n的$l
+kunlun-jian.c L35  $N纵身轻轻跃起，一式「雪融昆仑」，剑光如雨点般的洒向$n
+kunlun-jian.c L45  $N手中$w剑芒吞吐，挥洒而出，一式「大漠驼铃」，对准$n的$l直直刺出
+kunlun-jian.c L55  $N大喝一声，$w逼出丈许剑芒刺向$n，正是一式「群山叠影」，欲求与$n同亡
+kunlun-zhang.c L4  $N双掌骤起，一招「天清云淡」，一掌击向$n面门，另一掌却按向$n小腹
+kunlun-zhang.c L14  $N双掌互错，变幻莫测，一招「秋风不尽」，瞬息之间向$n攻出了四四一十六招
+kunlun-zhang.c L24  $N一声清啸，呼的一掌，一招「山回路转」，去势奇快，向$n的$l猛击过去，
+kunlun-zhang.c L34  $N双掌交错，若有若无，一招「天衣无缝」，自巧转拙，拍向$n的$l
+kunlun-zhang.c L44  $N一招「青山断河」，右手一拳击出，左掌紧跟着在右拳上一搭，变成双掌下劈，击向$n的$l
+kunlun-zhang.c L54  $N双手齐划，跟着双掌齐推，一招「北风卷地」，一股排山倒海的掌力，直扑$n面门
+kunlun-zhang.c L64  $N突然滴溜溜的转身，一招「天山雪飘」，掌影飞舞，霎时之间将$n四面八方都裹住了
+kunlun-zhang.c L74  $N仰天大笑，势若疯狂，衣袍飞舞，一招「群山叠影」，掌风凌厉，如雨点般向$n打去
+lanhua-shou.c L5  $N右手五指分开，微微一拂，一式「花疏云淡」拂向$n的膻中要穴
+lanhua-shou.c L13  $N侧身掠向$n，一式「轻云蔽月」，左手五指拨向$n的胸前大穴
+lanhua-shou.c L21  $N使一式「云破月来」，左掌虚攻，并指斜前翻出，拍向$n的肩井穴
+lanhua-shou.c L29  $N微微侧身，右掌勾上，一式「幽兰弄影」，缓缓拂向$n的天突穴
+lanhua-shou.c L37  $N使一式「芳兰竟体」，身影不定地掠至$n身后，猛地拍向$n的大椎穴
+lanhua-shou.c L45  $N施出「兰桂齐芳」，双手向外一拨，逼向$n的华盖、璇玑、紫宫几处大穴
+lanhua-shou.c L53  $N一式「月影花香」，居高临下，拂出一道劲力罩向$n的百会大穴
+lanhua-shou.c L61  $N施展出「花好月圆」，双手疾拂，一环环的劲气逼向$n的上中下各大要穴
+lansha-shou.c L8  $N跨前一步，双掌陡然攻出，带着丝丝阴风击向$n的$l
+lansha-shou.c L16  $N左掌护胸，右掌掌心带着极寒之气拍向$n的$l
+lansha-shou.c L24  $N双掌拍出满天阴风，忽然右掌悄无声息的拍向$n的$l
+lansha-shou.c L32  $N怪叫一声，身形一跃，左掌快若疾电般击向$n的$l
+lansha-shou.c L40  $N阴笑一声，双掌一错，右掌忽然暴长数尺击向$n的$l
+lansha-shou.c L48  $N身形急晃，一跃而至$n跟前，右掌带着冲天寒气击向$n的$l
+lansha-shou.c L56  $N仰天长啸，双掌掌风似千古不化的寒冰般扑向$n的$l
+lansha-shou.c L64  $N身法陡然一变，掌影千变万幻，令$n无法躲闪
+lansha-shou.c L72  $N仰天一声狂啸，双掌携带着万古冰坚直直贯向$n
+leiming-bian.c L5  $N将身一纵，跃在半空，一式「彩凤栖梧」，手中$w盘旋而下，鞭势灵动之至，击向$n$l
+leiming-bian.c L15  $N沉肩滑步，手中$w一抖，一式「凤凰展翅」，迅捷无比地分打左右两侧，$n顿时左右支绌，慌了手脚
+leiming-bian.c L25  $N将内力注入$w，蓦地使出一式「蛟龙戏凤」，$w矫夭飞舞，直如神龙破空一般抽向$n
+leiming-bian.c L35  $N一声清啸，手中$w一招「龙飞凤舞」，划出漫天鞭影铺天盖地地向$n卷来，势道猛烈之极
+leiming-bian.c L45  $N面露微笑跨前一步，右手$w轻扬，缓缓使出一式「龙凤呈祥」，鞭势平和中正，不带丝毫霸气
+leiting-fu.c L5  $N立定当地，手中的$w在面前移动，突然一招「春雷炸空」向$n劈去
+leiting-fu.c L15  $N渊停岳峙，身形猛的升起五丈，一招「飞惊落虹」寒光乍现般向$n劈去
+leiting-fu.c L25  $N突然暴喝一声，手里的$w一挫，一招「苍穹开破」猛的劈向$n而去
+leiting-fu.c L35  $N斜移两步，手中$w发出阵阵寒光，陡然间一招「破碎虚空」劈向$n
+leiting-fu.c L45  $N双手一顿，一招「火雨流星」，手中的$w以极快的速度向$n连劈数下
+leiting-fu.c L55  $N将$w舞得尤如万条金龙，使人不敢靠近，猛的一招「魂冥千屠」向$n劈去
+leiting-fu.c L65  $N手中的$w“铛”的一声，斧锋侧翻，光铧骤闪，一招「绝寰电闪」劈向$n
+leiting-fu.c L75  $N斧尖指天，斧锋骤颤，陡然施出一招「泣血惊天」，数十道冷光劈向$n
+leiting-fu.c L85  $N突然一招「创刃无还」，手中的$w像是穹苍中的一道闪电般劈向$n
+leiting-fu.c L95  $N一越拔空，长啸仿如龙吟，施一招「天外归星」，$w犹如一个光球劈向$n
+liangyi-jian.c L37  $N长剑下指，剑意流转，一招「水泛青黄」直取$n的$l
+lianhua-zhi.c L6  $N侧身抬臂，右指划了个半圈，一式「腊月开莲」击向$n的$l
+lianhua-zhi.c L15  $N左掌虚托，一式「莲蕊璨目」，右指穿腋疾出，指向$n的胸前
+lianhua-zhi.c L24  $N俯身斜倚，左手半推，右手一式「荷内莲香」，向$n的$l划过
+lianhua-zhi.c L33  $N双目微睁，一式「杏莲九出」，双手幻化出千百个指影，拂向$n的$l
+lianhua-zhi.c L43  $N一式「七宝莲花」，左掌护住丹田，右手斜指苍天，蓄势点向$n的$l
+lianhua-zhi.c L53  $N双掌平托胸前，十指叉开，一式「叶底留莲」，指向$n的周身大穴
+lianhuan-mizongtui.c L13  $N双手虚晃，左脚猛地飞起，一式「荡寇金汤」，脚尖晃动，踢向$n的$l
+lianhuan-mizongtui.c L23  $N左脚顿地，别转身来抽身欲走，只一刹那间一回身，右脚一式「幻影腿」，猛踹$n的$l
+lianhuan-mizongtui.c L33  $N左手一挣，右脚飞一般踹出，既猛且准，一式「聚精汇积」，踢中的$n的胸口
+lianhuan-mizongtui.c L43  $N突然跃起，双足连环圈转，一式「无影无踪」，足带风尘，攻向$n的全身
+lianhuan-mizongtui.c L53  $N两手护胸，双脚交叉踢起，一式「双龙开破」，脚脚不离$n的面门左右
+lianhuan-mizongtui.c L63  $N突然侧身，却步后退，一个前空翻，右脚自上而下一式「流星飞坠」，照$n的面门直劈下来
+lianhuan-mizongtui.c L73  $N使一式「无形定位」，全身突然飞速旋转，双足忽前忽后，迅猛无及踹向$n的胸口
+lianhuan-mizongtui.c L83  $N抽身跃起，开声吐气，大喝一声，一式「连环迷踪」，双脚如旋风般踢向$n的$l
+lingshe-quan.c L6  $N一式「灵蛇出洞」，右手虚晃，左手扬起，突然拍向$n的背后二穴
+lingshe-quan.c L14  $N侧身一晃，一式「虎头蛇尾」，左手拿向$n的肩头，右拳打向$n的胸口
+lingshe-quan.c L22  $N一式「画蛇添足」，右手环拢成爪，一出手就向扣$n的咽喉要害
+lingshe-quan.c L31  $N左手虚招，右掌直立，一式「杯弓蛇影」，错步飘出，疾拍$n的面门
+lingshe-quan.c L40  $N使一式「蛇行鼠窜」，左拳上格，右手探底突出，抓向$n的裆部
+lingshe-quan.c L49  $N一式「蛇磐青竹」，十指伸缩，虚虚实实地袭向$n的全身要穴
+lingshe-quan.c L58  $N双手抱拳，一式「万蛇汹涌」，掌影翻飞，同时向$n施出九九八十一招
+lingshe-quan.c L67  $N一式「白蛇吐信」，拳招若隐若现，若有若无，急急地拍向$n的丹田
+lingshe-zhangfa.c L8  $N使出一招「灵蛇出洞」，手中$w大开大阖扫向$n的$l
+lingshe-zhangfa.c L17  $N手中$w阵阵风响，一招「摇头摆尾」向$n的$l攻去
+lingshe-zhangfa.c L26  $N举起$w，居高临下使一招「灵蛇下涧」砸向$n的$l
+lingshe-zhangfa.c L35  $N一招「灵蛇挺身」，手中$w猛烈扫向$n的$l
+lingshe-zhangfa.c L44  $N使出一招「蛇游蟒走」，$w左右迂回向$n的$l扫去
+lingshe-zhangfa.c L53  $N手中$w一挥，使出一招「蛇缠左右」，忽左忽右扫向$n的$l
+lingshe-zhangfa.c L62  $N使出一招「巨蟒下山」，高举手中$w，劈头砸向$n的$l
+lingshe-zhangfa.c L71  $N使出一招「灵蛇出洞」，手中$w猛一探，直扫$n的$l
+lingxiao-quan.c L4  $N站立如松，一式「冲天」，两股拳风破气而发，击向$n的$l
+lingxiao-quan.c L14  $N一式「破地」，左拳下击，右拳随后直冲，势如地裂
+lingxiao-quan.c L24  $N腾空飞起，一式「腾风」，拳式变腿招踢出，$n急忙躲闪
+lingxiao-quan.c L34  $N双拳划开，疾风突起，一式「劈海」，向$n发出
+lingxiao-quan.c L44  $N两臂后展，拳招变掌，一式「开山」，插向$n的掖下死穴
+lingxiao-quan.c L54  $N一式「袭火」，拳变指，点向$n的胸前死穴
+lingxiao-quan.c L64  $N出其不意，从上而下，一式「碎冰」，四周空气先凝集后突爆开
+lingxiao-quan.c L74  $N眼眉一皱，双拳破气齐发，一式「凌霄总决」，击向$n的头额
+lingyun-jian.c L5  $N飞身跃起，挺剑刺向$n$l，正是一招「盛气凌人」
+lingyun-jian.c L15  $N气运于剑，陡然直进，一招「一剑穿心」已然使出，$w直指$n$l
+lingyun-jian.c L26  $N剑势突变，飘忽不定，一式「千变万化」，向$n$l刺去
+lingyun-jian.c L37  $N轻啸一声，$w一抖，一式「气冠长虹」，眨眼间$w已到$n$l
+lingyun-jian.c L48  $N踏前半步，手中$w如影如幻，竟向$n$l刺去，正是一招「壮志凌云」
+lishe-dachuan.c L4  $N施出一招「利涉大川」，右掌插腰，左掌劈向$n的$l
+liuhe-bian.c L4  $N手中$w斜指，一招「展鞭诀」，反身一顿，一鞭向$n的$l撩去
+liuhe-bian.c L13  $N一招「抹鞭诀」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+liuhe-bian.c L22  $N展身虚步，提腰跃落，一招「剁鞭诀」，鞭锋一卷，拦腰斩向$n
+liuhe-bian.c L31  $N一招「钩鞭诀」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+liuhe-bian.c L40  $N手中$w一沉，一招「砍鞭诀」，双手持刃拦腰反切，砍向$n的胸口
+liuhe-bian.c L49  $N挥舞$w，使出一招「劈鞭诀」，上劈下撩，左挡右开，齐齐罩向$n
+liuhe-bian.c L58  $N一招「六合总诀」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+liuhe-bian.c L67  $N盘身驻地，一招「六势合一」，挥出一片流光般的鞭影，向$n的全身涌去
+liuhe-dao.c L4  $N手中$w斜指，一招「展刀诀」，反身一顿，一刀向$n的$l撩去
+liuhe-dao.c L13  $N一招「抹刀诀」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+liuhe-dao.c L22  $N展身虚步，提腰跃落，一招「剁刀诀」，刀锋一卷，拦腰斩向$n
+liuhe-dao.c L31  $N一招「钩刀诀」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+liuhe-dao.c L40  $N手中$w一沉，一招「砍刀诀」，双手持刃拦腰反切，砍向$n的胸口
+liuhe-dao.c L49  $N挥舞$w，使出一招「劈刀诀」，上劈下撩，左挡右开，齐齐罩向$n
+liuhe-dao.c L58  $N一招「六合总诀」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+liuhe-dao.c L67  $N盘身驻地，一招「六势合一」，挥出一片流光般的刀影，向$n的全身涌去
+liuhe-quan.c L4  $N马步一立，身子微曲，暗喝一声，一招「猫蹿」，一拳直捅$n的$l
+liuhe-quan.c L14  $N哈哈一笑，左拳由下至上，右拳平平击出，一招「兔滚」，交替打向$n
+liuhe-quan.c L24  $N对$n一声大喝，使一招「鹰翻」，左拳击出，随即右拳跟上，两重力道打向$n的$l
+liuhe-quan.c L34  $N闷喝一声，双拳向上分开，一记「鹞子翻身」，拳划弧线，左右同时击向$n的$l
+liuhe-quan.c L44  $N施出「细胸巧」，一声大吼，一拳凌空打出，拳风直逼$n的$l
+liuhe-quan.c L54  $N一声长啸，双拳交错击出，一招「跺子脚」，拳风密布$n的前后左右
+liuhe-quan.c L64  $N怒吼一声，凌空飞起，一式「松子灵」，双拳居高临下，齐齐捶向$n
+liuhe-zhang.c L4  $N一招「正掌还经」，单掌平势缓推而出，陡然拍向$n的$l
+liuhe-zhang.c L14  $N使一招「合掌擎天」，右手划了一个圈子，左手挥出，劈向$n的$l
+liuhe-zhang.c L24  $N右手由钩变掌，使一招「切掌现影」，单掌登时横扫$n的$l
+liuhe-zhang.c L34  $N双手划弧，右手向上，左手向下，使一招「翻掌劈山」砍向$n的面门
+liuhe-zhang.c L44  $N左手划了一个大圈，使一招「穿掌行柳」，击向$n的$l
+liuhe-zhang.c L54  $N双手合掌，使一招「引掌开峰」，双掌分别向$n的$l打去
+liuxing-chui.c L6  $N一招「星光灿烂」，$w连连闪动，攻向$n的$l
+liuxing-chui.c L14  $N一招「流星赶月」，$w气势如虹，击向$n的$l
+liuxing-chui.c L22  $N身影飘动，一招「星过长空」，$w快速砸向$n的$l
+liuxing-chui.c L30  $N一招「群星闪烁」，$w数分数合，$n只觉无处躲避
+liuxing-chui.c L38  $N突然猛跨两步，$w陡出，迅如崩雷，一招「流星火雨」击向$n的前胸
+liuyang-zhang.c L6  $N一招「落日熔金」，左掌叠于右掌之上，劈向$n
+liuyang-zhang.c L16  $N一招「安禅制毒龙」，面色凝重，双掌轻飘飘地拍向$n
+liuyang-zhang.c L26  $N一招「日斜归路晚霞明」，双掌幻化一片掌影，将$n笼罩于内。
+liuyang-zhang.c L37  $N一招「阳关三叠」，向$n的$l连击三掌
+liuyang-zhang.c L47  $N一招「阳春一曲和皆难」，只见一片掌影攻向$n
+liuyang-zhang.c L58  $N双掌平挥，一招「云霞出海曙」击向$n
+liuyang-zhang.c L68  $N一招「白日参辰现」，只见一片掌影攻向$n
+liuyang-zhang.c L79  $N左掌虚晃，右掌一记「云霞出薛帷」击向$n的头部
+liuyang-zhang.c L89  $N施出「青阳带岁除」，右手横扫$n的$l，左手攻向$n的胸口
+liuyang-zhang.c L99  $N施出「阳歌天钧」，双掌同时击向$n的$l
+liuyue-jian.c L4  $N向前斜跨一步，一招「剑气封喉」，手中$w直刺$n的喉部
+liuyue-jian.c L13  $N错步上前，一招「明月千里」，剑意若有若无，$w淡淡地向$n的$l挥去
+liuyue-jian.c L22  $N一式「怀中抱月」，纵身飘开数尺，运发剑气，手中$w遥摇指向$n的$l
+liuyue-jian.c L31  $N纵身轻轻跃起，一式「大风起兮」，剑光如水，一泻千里，洒向$n全身
+liuyue-jian.c L40  $N错步上前，一招「明月千里」，剑意若有若无，$w淡淡地向$n的$l挥去
+liuyue-jian.c L49  $N手中$w中宫直进，一式「定天一针」，无声无息地对准$n的$l刺出一剑
+liuyue-jian.c L58  $N手中$w一沉，一式「星归月向」，无声无息地滑向$n的$l
+liuyue-jian.c L67  $N手中$w斜指苍天，剑芒吞吐，一式「映月无声」，对准$n的$l斜斜击出
+liuyue-jian.c L76  $N左指凌空虚点，右手$w逼出丈许雪亮剑芒，一式「情连航慈」刺向$n的咽喉
+liuyue-jian.c L85  $N合掌跌坐，一式「影玉徵辉」，$w自怀中跃出，如疾电般射向$n的胸口
+liuyun-zhang.c L5  $N使一招「天马行空」，右掌一翻，向$n的$l拍去
+liuyun-zhang.c L15  $N使一招「探手截流」，右手斜出，劈向$n的$l
+liuyun-zhang.c L25  $N双手带风，一式「风吹云散」，掌力浑厚，击向$n的$l
+liuyun-zhang.c L35  $N双手微抬，左右齐出，一招「云深雾锁」，已将$n$l笼罩
+liuyun-zhang.c L45  $N双掌翻腾，掌风凌厉，一式「云雾缭绕」，飘然不定，击向$n$l
+liuyun-zhang.c L55  $N双掌拍出，一式「顺流逆流」，掌法一快一慢，向$n的$l打去
+liuyun-zhang.c L65  $N快步向前，身法陡快，一招「行云流水」，掌风已到$n$l
+lonely-sword.c L50  $N剑势忽缓而不疏，剑意有余而不尽，化恒山剑法为一剑，向$n慢慢推去
+lonely-sword.c L59  $N剑意突焕气象森严，便似千军万马奔驰而来，长枪大戟，黄沙千里，尽括嵩山剑势击向$n
+lonely-sword.c L167  $N满场游走，东刺一剑，西刺一剑，令$n莫明其妙，分不出$N剑法的虚实
+lonely-sword.c L176  $N抱剑旋身，转到$n身后，杂乱无章地向$n刺出一剑，不知使的是什么剑法
+lonely-sword.c L185  $N突然一剑点向$n的$l，虽一剑却暗藏无数后着，$n手足无措，不知如何是好
+lonely-sword.c L194  $N剑挟刀势，大开大阖地乱砍一通，但招招皆击在$n攻势的破绽，迫得$n不得不守
+lonely-sword.c L203  $N反手横剑刺向$n的$l，这似有招似无招的一剑，威力竟然奇大，$n难以看清剑招来势
+lonely-sword.c L212  $N举剑狂挥，迅速无比地点向$n的$l，却令人看不出其所用是什么招式
+lonely-sword.c L221  $N随手一剑指向$n，落点正是$n的破绽所在，端的是神妙无伦，不可思议
+lonely-sword.c L230  $N脸上突现笑容，似乎已看破$n的武功招式，胸有成竹地一剑刺向$n的$l
+lonely-sword.c L240  $N将$w随手一摆，但见$n自己向$w撞将上来，神剑之威，实人所难测
+longcheng-shendao.c L6  $N手中$w轻挥，一招「冬去春来」，身形一转，一刀向$n的$l撩去
+longcheng-shendao.c L16  $N一招「月上西楼」，左脚虚点，$w一收一推，平刃挥向$n的脸部
+longcheng-shendao.c L26  $N虚步侧身，一招「推窗望月」，刀锋一卷，拦腰斩向$n
+longcheng-shendao.c L36  $N一招「梦断巫山」，$w自上而下划出一个大弧，笔直劈向$n
+longcheng-shendao.c L46  $N侧步拧身，一招「似是而非」，拦腰反切，$w砍向$n的胸口
+longcheng-shendao.c L56  $N挥舞$w，使出一招「月挂中天」，幻起片片刀影，齐齐罩向$n
+longcheng-shendao.c L66  $N一招「日月交辉」，只见漫天刀光闪烁，重重刀影向$n的全身涌去
+longxiang-gong.c L12  $N单掌一抖，运聚龙象般若功功力，呼啸着向$n的$l处拍去
+longxiang-gong.c L19  $N右拳横移，左掌运起龙象般若功的劲力，猛地拍向$n的$l
+longxiang-gong.c L26  $N吐气扬声，双拳同时运满龙象般若功功力，朝$n$l处贯去
+longxiang-gong.c L33  $N运足龙象般若功，双拳平推，顿时一股凌厉的罡劲直袭$n
+longxing-jian.c L5  $N使一招「苍龙无形」手中$w一提，插向$n的$l
+longxing-jian.c L12  $N使出「飞龙擎天」，身形微弓,手中$w倏的向$n的$l戳去
+longxing-jian.c L20  $N身子微曲，左足反踢，乘势转身，使一招「龙形万裂」，右手$w已戳向$n$l
+longxing-jian.c L28  $N使一式「神龙初现」，身子往下一缩,$w掠过其咽喉,急奔$n急射而来
+longxing-jian.c L36  $N忽的在地上一个筋斗,使一招「金龙腾空」,从$n胯下钻过,手中$w直击$n
+longxing-jian.c L44  $N双腿一缩，似欲跪拜，一招「龙飞凤舞」左手抓向$n右脚足踝，右手$w直击$n小腹
+longxing-jian.c L52  $N突然一个倒翻筋斗，一招「狄青降龙」，双腿一分，跨在肩头，双掌直击$n
+longzhan-yuye.c L4  $N脚下一转，突然欺到$n身前，一招「龙战于野」拍向$n的$l
+longzhua-gong.c L8  在呼呼风声中，$N使一招「捕风式」，双手如钩如戟，插向$n的$l
+longzhua-gong.c L18  $N猛地向前跃出，一招「捉影式」，两腿踢出，双手抓向$n的面门
+longzhua-gong.c L28  $N双手平伸，十指微微上下抖动，一招「抚琴式」打向$n的$l
+longzhua-gong.c L38  $N左手上拦，右手内挥，一招「击鼓式」击向$n胸口
+longzhua-gong.c L48  $N右手虚握，左手掌立如山，一招「批亢式」，猛地击向$n的$l
+longzhua-gong.c L58  $N腾步上前，左手护胸，右手探出，一招「掏虚式」击向$n的裆部
+longzhua-gong.c L68  $N双手平提胸前，左手护住面门，一招「抱残式」右手推向$n的$l
+longzhua-gong.c L78  $N两手胸前环抱，腋下含空，五指如钩，一招「守缺式」插向$n的顶门
+longzhua-gong.c L88  $N右腿斜插$n二腿之间，一招「抢珠式」，上手取目，下手反勾$n的裆部
+longzhua-gong.c L98  $N一手虚指$n的剑诀，一招「夺剑式」，一手劈空抓向$n手中的长剑
+lunhui-jian.c L4  $N使一式「人间道」，手中$w嗡嗡微振，幻成一条疾光刺向$n的$l
+lunhui-jian.c L14  $N错步上前，使出「畜生道」，剑意若有若无，$w淡淡地向$n的$l挥去
+lunhui-jian.c L24  $N一式「饿鬼道」，纵身飘开数尺，运发剑气，手中$w遥摇指向$n的$l
+lunhui-jian.c L34  $N纵身轻轻跃起，一式「修罗道」，剑光如轮疾转，霍霍斩向$n的$l
+lunhui-jian.c L44  $N手中$w中宫直进，一式「地狱道」，无声无息地对准$n的$l刺出一剑
+lunhui-jian.c L54  $N手中$w斜指苍天，剑芒吞吐，一式「天极道」，对准$n的$l斜斜击出
+lunhui-jian.c L64  $N左指凌空虚点，右手$w逼出丈许雪亮剑芒，一式「六道轮回」翻转向$n
+luohan-gun.c L6  $N一招「罗汉问路」，手中$w如罗汉长手，招招向$n的下盘点去
+luohan-gun.c L16  $N把$w平提胸口，一拧身，一招「罗汉翻身」，$w猛地撩向$n的颈部
+luohan-gun.c L26  $N一招「平地龙飞」，全身滴溜溜地在地上打个大转，举棍向$n的胸腹间戳去
+luohan-gun.c L36  $N伏地一个滚翻，一招「伏虎听风」，$w挟呼呼风声迅猛扫向$n的足胫
+luohan-gun.c L46  $N一招「流星赶月」，身棍合一，棍端逼成一条直线，流星般向顶向$n的$l
+luohan-gun.c L56  $N双手持棍划了个天地大圈，一招「红霞贯日」，一棍从圆心正中击出，撞向$n的胸口
+luohan-gun.c L66  $N一招「投鞭断流」，$w高举，以雷霆万钧之势对准$n的天灵当头劈下
+luohan-gun.c L75  $N潜运真力，一招「苍龙归海」，$w顿时长了数丈，矫龙般直射$n的胸口
+luohan-jian.c L7  $N握紧手中$w一招「来去自如」点向$n的$l
+luohan-jian.c L15  $N一招「日月无光」，无数$w上下刺出，直向$n逼去
+luohan-jian.c L23  $N向前跨上一步，手中$w使出「剑气封喉」直刺$n的喉部
+luohan-jian.c L31  $N虚恍一步，使出「心境如水」手中$w直刺$n的要害
+luohan-jian.c L39  只见$N抡起手中的$w，使出「佛光普照」万点金光直射$n
+luohan-jian.c L47  $N抡起手中的$w，使出「风行叶落」无数剑光直射$n
+luohan-jian.c L55  $N使出「声东击西」，手中$w如刮起狂风一般闪烁不定，刺向$n
+luohan-jian.c L63  $N随手使出剑法之奥义「无影无踪」，手中$w如鬼魅一般铺天盖地的刺向$n
+luohan-quan.c L6  $N连续上步，一式「黄莺落架」，左右手分靠，变拳为掌，击向$n的$l
+luohan-quan.c L15  $N左脚虚踏，全身右转，一招「丹凤朝阳」，右掌猛地插向$n的$l
+luohan-quan.c L24  $N双手大开大阖，宽打高举，使一招「洛钟东应」，双拳向$n的$l打去
+luohan-quan.c L33  $N左掌圈花扬起，屈肘当胸，虎口朝上，一招「偏花七星」打向$n的$l
+luohan-quan.c L42  $N使一招「苦海回头」，上身前探，双手划了个半圈，击向$n的$l
+luohan-quan.c L51  $N双掌划弧，一记「挟山超海」，掌出如电，一下子切到$n的手上
+luohan-quan.c L60  $N施出「慑服外道」，双拳拳出如风，同时打向$n头，胸，腹三处要害
+luohan-quan.c L69  $N左脚内扣，右腿曲坐，一式「三入地狱」，双手齐齐按向$n的胸口
+luoyan-jian.c L5  $N手中$w一转，回身一剑，刺向$n$l，正是一招「回剑式」
+luoyan-jian.c L15  只见$N身法陡然加快，施展出「拂风式」，剑风荡漾，$w瞬间已至$n$l
+luoyan-jian.c L25  $N纵身跃起，使出一招「落剑式」，陡见$w从半空直指$n$l
+luoyan-jian.c L35  $N腾空而起，一招「雁翔式」来势又准又快，手中$w已到$n$l
+luoyan-jian.c L45  $N剑锋忽转，一剑笔直地向$n$l刺来，内劲十足，正是一招「平剑式」
+luoyan-jian.c L55  $N手中$w猛然回撤，紧接着一剑，气势磅礴，剑气纵横，正是「凝剑式」
+luoying-shenjian.c L6  $N使一招「落英缤纷」，身形向上飘起，手中$w幻出万点剑花撒向$n
+luoying-shenjian.c L14  $N一式「人面桃花」，左手向$n面门一晃，右手$w抖出几朵剑花刺向$n
+luoying-shenjian.c L22  $N身形一转，手中$w望空一指，一式「急风骤雨」幻出满天剑影刺向$n$l
+luoying-shenjian.c L30  $N身形飘然而起，悠然一式「江城飞花」，手中$w若有若无刺向$n的$l
+luoying-shenjian.c L38  $N纵起丈余，一招「万花齐落」手中$w舞成一个光球罩向$n的$l
+luoying-shenjian.c L46  $N一声大喝使出「漫天花雨」，手中$w幻出漫天花瓣，迅若奔雷射向$n的$l
+luoying-shenjian.c L54  $N轻叹一声，手中$w怀中一抱，一式「落花无意」，$w顿时飘然飞向$n的$l
+luoying-shenzhang.c L4  $N双手平伸，向外掠出，一式「春云乍展」，指尖轻轻反点$n的$l
+luoying-shenzhang.c L14  $N右手五指缓缓一收，一式「回风拂柳」，五指忽然拂向$n五处大穴
+luoying-shenzhang.c L24  $N陡然一个轻巧转身，单掌劈落，一式「江城飞花」，拍向$n的头顶
+luoying-shenzhang.c L34  $N突然跃起，双手连环，运掌如剑，一式「雨急风狂」，攻向$n的全身
+luoying-shenzhang.c L44  $N伸出右手并拢食指中指，捻个剑决，一式「星河在天」，直指$n中盘
+luoying-shenzhang.c L54  $N突然抽身而退，一式「流华纷飞」，平身飞起，双掌向$n连拍数掌
+luoying-shenzhang.c L64  $N突然抽身跃起，右掌翻滚，一式「彩云追月」抢在左掌前向$n的$l拍去
+luoying-shenzhang.c L74  $N使一式「天如穹庐」，全身飞速旋转，双掌忽前忽后猛地拍向$n的胸口
+luoying-shenzhang.c L84  $N前后一揉，一式「朝云横度」，化掌如剑，一股凌厉剑气袭向$n下盘
+luoying-shenzhang.c L94  $N使一式「白虹经天」，双掌舞出无数圈劲气，一环环向$n的$l斫去
+luoying-shenzhang.c L104  $N双手食指和中指一和，一式「紫气东来」，一股强烈的气流涌向$n全身
+luoying-shenzhang.c L114  $N一式「落英漫天」，双掌在身前疾转，掌花飞舞，铺天盖地直指向$n
+luoyun-dao.c L5  $N手中$w平平一刀，一式「万里乌云」，挥向$n$l
+luoyun-dao.c L13  $N手中$w自空而下，一式「云深雾锁」，劈向$n$l
+lutou-zhang.c L4  $N右手托住杖端，一招「拦鹊式」，左掌居中一击，令其凭惯性倒向$n的肩头
+lutou-zhang.c L13  $N双眼发红，将手中$w舞成千百根相似，根根砸向$n全身各处要害
+lutou-zhang.c L22  $N快步跨出，左手平托$w，右掌猛推杖端，顶向$n的胸口
+lutou-zhang.c L31  $N大喝一声，手中$w如飞龙般自掌中跃出，直向$n的胸口穿入
+lutou-zhang.c L40  $N横持$w，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+lutou-zhang.c L49  横持$w，一招「苍龙摆尾」，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+lutou-zhang.c L58  $N全身滚倒，$w盘地横飞，突出一招「大蟒翻身」，杖影把$n裹了起来
+lutou-zhang.c L67  $N单腿独立，$w舞成千百根相似，根根砸向$n全身各处要害
+lvshuang-bingzhi.c L4  $N门户大开，一招「履霜冰至」向$n的$l劈去
+meinv-quan.c L4  $N使一招「红玉击鼓」 ，双臂交互快击
+meinv-quan.c L12  $N突然变为「红拂夜奔」，出其不意的叩关直入，令$n大吃一惊
+meinv-quan.c L20  $N招式一变成「绿珠坠楼」，扑地攻敌下盘，委实难测
+meinv-quan.c L28  $N双掌连拍数下，接著连绵不断拍出，原来是「文姬归汉」，共胡笳十八拍
+meinv-quan.c L36  $N使出「红线盗盒」，以空手入白刃之技向$n手中兵刃夺去
+meinv-quan.c L44  $N一式「木兰弯弓」，左手如抱满月，右手疾挥而过，令$n目瞪口呆
+meinv-quan.c L52  $N忽然昂首如吟明月，双掌从不可思议的角度攻了过来，原来是一招「班姬赋诗」
+meinv-quan.c L60  $N使招「蛮腰纤纤」，腰肢轻摆避开，紧跟着挥掌攻击$n的前胸
+meinv-quan.c L68  $N五指在自己头发上一梳，跟著软软的挥了出去，脸上微微一笑，却是一招「丽华梳装」。
+meinv-quan.c L76  $N见$n呆住，伸指戳出，却是一招「萍姬针神」。
+meinv-quan.c L84  $N突然间蹙起眉头，宛如「西子捧心」，双掌自自己胸口攻出
+meinv-quan.c L92  $N脚下翩若惊鸦、矫若游龙，犹如在水上漂行一般，却是一招「洛神微步」
+meinv-quan.c L100  $N使招「曹令割鼻」，挥手在自己脸上斜削一掌，左掌削过，右掌又削，连绵不断
+miaojia-jian.c L6  $N面露微笑，一招「苏秦背剑」，手中$w一抖，剑光暴长，洒向$n的$l
+miaojia-jian.c L16  $N一招「下步劈山」，身形突闪，剑招陡变，手中$w从后部斜刺向$n的$l
+miaojia-jian.c L26  $N暴退数尺，一招「抱剑归山」，低首抚剑，随后手中$w骤然穿上，刺向$n的$l
+miaojia-jian.c L36  $N身形一晃，疾掠而上，使一招「丹凤朝阳」，手中$w龙吟一声，对准$n连递数剑
+miaojia-jian.c L46  $N身形一展，施展出「随形腿弄花葬剑」，如影相随，手中$w疾往$n的$l刺去
+miaojia-jian.c L56  $N一招「阴阳扇折枝开合」，侧过身子，手中$w疾往斜上挑起，直指$n的$l
+miaojia-jian.c L66  $N微微一个转身，一招「空剑抚琴挥鞭」，手中$w却已自肋下穿出，罩向$n的$l
+miaojia-jian.c L76  $N神色微变，一招「翻云手剑指澜关」，剑招顿时变得凌厉无比，手中$w闪电般射向$n
+miaojia-jian.c L86  $N缓缓低首，接着一招「洗剑怀中抱月」，手中$w中宫直进，迅捷无比地往$n刺去
+miaojia-jian.c L107  $N矮身侧步，一招「返腕翼德闯帐」，手中$w反手疾挑而出，“唰”的一声往$n刺去
+miaojia-zhang.c L4  $N划身错步，双掌内拢外托，缓缓向$n的左肩处拍去
+miaojia-zhang.c L14  $N跨前一步，双掌以迅雷不及掩耳之势，劈向$n两额太阳穴
+miaojia-zhang.c L24  $N单掌突起，劲气弥漫，双掌如轮，一环环向$n的后背斫去
+miaojia-zhang.c L34  $N双掌似让非让，似顶非顶，气浪如急流般使$n陷身其中
+mingwang-jian.c L4  $N怒目圆睁，使出一招「不动」，手中$w一抖，直刺$n的$l
+mingwang-jian.c L12  $N使出一式「起手出剑」，足下一滑，剑芒闪向$n的$l
+mingwang-jian.c L20  $N使出一招「山崩」，纵身跃入半空，$w如山崩般劈向$n的$l
+mingwang-jian.c L28  $N使出「千旋转」，将$w舞得如纺车一般，忽然一剑刺向$n的$l
+mingwang-jian.c L36  $N使出一招「降魔舞」，全身劲气贯于$w中，剑气直指$n的$l
+mingwang-jian.c L44  $N单足独立，使出一式「鹤舞」，一道剑光如白影般向$n的$l扫去
+mingwang-jian.c L52  $N使出一招「龙腾」，手中$w便如游龙一般扑向$n的$l
+mingwang-jian.c L60  $N飞身一跃，居高临下使出「花雨满天」，顿时剑尖如雨刺向$n的$l
+miyun-buyu.c L4  $N使出「密云不雨」，左掌封住$n的退路，右掌斜斜地劈向$l
+mizong-houquan.c L4  $N单腿微曲，忽的向前扑出，一式「仙猴摘桃」，二爪直出，抓向$n的双眼
+mizong-houquan.c L14  $N左手虚晃，一式「灵猴攀枝」，右手直击，反扣$n的肩井大穴
+mizong-houquan.c L24  $N一臂前伸，一臂后指，一式「猿臂轻舒」，攻向$n的两肋
+mizong-houquan.c L34  $N忽然缩成一团，使一式「八方幻影」，双掌无形无定，一爪抓向$n的胸口
+mizong-houquan.c L44  $N猛吸一口气，一弯腰，使一式「水中揽月」，双爪疾扣向$n的小腹
+mizong-houquan.c L54  $N猛的向上高高跃起，一式「落地摘星」，居高临下，一爪罩向$n的头骨
+murong-jian.c L6  $N向前跨上一步，一招「横扫千军」，手中$w自左向右横斩$n的$l
+murong-jian.c L15  $N左手剑诀，右手一抖，$w剑芒闪耀，一式「千钧一发」直劈$n的$l
+murong-jian.c L24  $N一招「万马奔腾」，$w闪起无数道寒光，罩住$n的$l
+murong-jian.c L33  $N一招「气吞万里」，手中$w似扫似劈，琢磨不定的攻向$n的$l
+murong-jian.c L42  $N使出「阳关三叠」，$w挽出三个剑花，源源不断划向$n的$l
+murong-jian.c L61  $N一招「沙场点兵」，手中的$w指指戳戳，剑光登时笼罩了$n
+murong-jian.c L70  $N身影急动, 一招「逐鹿中原」，手中的$w去势快得异常，疾刺$n的$l
+murong-sword.c L6  $N向前跨上一步，一招「横扫千军」，手中$w自左向右横斩$n的$l
+murong-sword.c L15  $N左手剑诀，右手一抖，$w剑芒闪耀，一式「千钧一发」直劈$n的$l
+murong-sword.c L24  $N一招「万马奔腾」，$w闪起无数道寒光，罩住$n的$l
+murong-sword.c L33  $N一招「气吞万里」，手中$w似扫似劈，琢磨不定的攻向$n的$l
+murong-sword.c L42  $N使出「阳关三叠」，$w挽出三个剑花，源源不断划向$n的$l
+murong-sword.c L61  $N一招「沙场点兵」，手中的$w指指戳戳，剑光登时笼罩了$n
+murong-sword.c L70  $N身影急动, 一招「逐鹿中原」，手中的$w去势快得异常，疾刺$n的$l
+never-defeated.c L20  $N攻势忽缓而不疏，似剑法又似刀法，捉摸不定向$n慢慢推去
+never-defeated.c L28  $N手中的$w突焕气象森严，便似千军万马奔驰而来，横扫$n
+never-defeated.c L36  $N举起手中的$w，对着$n乱砍乱砸，没有半点章法
+never-defeated.c L44  $N运用$w幻化做一个一个圆圈，似乎要将$n包围
+never-defeated.c L52  $N含笑回转$w，伸手一指，颇得拈花指之意，点向$n的$l
+never-defeated.c L60  $N长叹一声，将$w随手递出，连自己也不知道也攻向哪里
+never-defeated.c L68  $N神色凝重，$w上劈下切左右横扫，挟雷霆万钧之势逼往$n
+never-defeated.c L76  $N运起$w，就如狂风暴雨，霍霍亮光中反攻$n的$l，尝试逼$n自守
+never-defeated.c L84  $N突然如痴如狂，手中的$w猛然向$n周身乱刺乱削
+never-defeated.c L92  $N将$w随手一摆，$n反而自己向$w撞将上来，神兵之威，实人所难测
+never-defeated.c L100  $N手中的$w忽起剑势，却似或刀法，又夹杂棍杖之意，令$n眩目
+never-defeated.c L111  $N攻势忽缓而不疏，$w变化无常，捉摸不定向$n慢慢卷去
+never-defeated.c L119  $N手中的$w突焕气象森严，便似千军万马奔驰而来，$w就如棍棒一般横扫$n
+never-defeated.c L127  $N卷起手中的$w，就如铁锤一般对着$n乱砍乱砸，没有半点章法
+never-defeated.c L135  $N运用$w幻化做一个一个圆圈，似乎要将$n团团包围
+never-defeated.c L143  $N含笑回转$w，伸手一指，颇得拈花指之意，点向$n的$l
+nianhua-zhi.c L4  $N侧身抬臂，右指划了个半圈，一式「瓶花落砚」击向$n的$l
+nianhua-zhi.c L13  $N左掌虚托，一式「寒梅吐蕊」，右指穿腋疾出，指向$n的胸前
+nianhua-zhi.c L22  $N俯身斜倚，左手半推，右手一式「初杏问酒」，向$n的$l划过
+nianhua-zhi.c L31  $N双目微睁，一式「露草斜阳」，双手幻化出千百个指影，拂向$n的$l
+nianhua-zhi.c L41  $N一式「仰月承霖」，左掌护住丹田，右手斜指苍天，蓄势点向$n的$l
+nianhua-zhi.c L51  $N双掌平托胸前，十指叉开，一式「叶底留莲」，指向$n的周身大穴
+nianhua-zhi.c L61  $N双掌翻飞，一式「清风拂桂」，指端迸出无数道劲气，射向$n的全身
+nianhua-zhi.c L71  $N一式「菊圃秋霜」，并指如刃，一束束锐利无俦的刀气，凌虚向$n的$l砍去
+nianhua-zhi.c L81  $N一式「伽叶微笑」，双手食指交叉，指端射出一缕罡气，穿过$n的$l
+nianhua-zhi.c L91  $N左掌竖立胸前，一式「佛祖拈花」，右手食指扣住拇指，轻轻对着$n一弹
+ningxue-shenzhao.c L5  $N全身拔地而起，半空中一个筋斗，一式「凶鹰袭兔」，迅猛地抓向$n的$l
+ningxue-shenzhao.c L15  $N单腿直立，双臂平伸，一式「雄鹰展翅」，双爪一前一后拢向$n的$l
+ningxue-shenzhao.c L25  $N一式「拔翅鹰飞」，全身向斜里平飞，右腿一绷，双爪搭向$n的肩头
+ningxue-shenzhao.c L35  $N双爪交错上举，使一式「迎风振翼」，一拔身，分别袭向$n左右腋空门
+ningxue-shenzhao.c L45  $N全身滚动上前，一式「飞龙献爪」，右爪突出，鬼魅般抓向$n的胸口
+ningxue-shenzhao.c L55  $N伏地滑行，一式「顶天立地」，上手袭向膻中大穴，下手反抓$n的裆部
+ningxue-shenzhao.c L65  $N左右手掌爪互逆，一式「搏击长空」，无数道劲气破空而出，迅疾无比地击向$n
+ningxue-shenzhao.c L75  $N腾空高飞三丈，一式「鹰扬万里」，天空中顿时显出一个巨灵爪影，缓缓罩向$n
+ningxue-shenzhao.c L85  $N忽的拨地而起，使一式「苍龙出水」，身形化作一道闪电射向$n
+ningxue-shenzhao.c L95  $N微微一笑，使一式「万佛朝宗」，双手幻出万道金光,直射向$n的$l
+ningxue-zhang.c L4  $N纵步上前，手中$w自下而上，沉猛无比地向$n的小腹挑去
+ningxue-zhang.c L13  $N快步跨出，左手平托$w，右掌猛推杖端，顶向$n的胸口
+ningxue-zhang.c L22  $N高举$w，全身跃起，手中$w朝着$n头盖天灵盖猛然击落下去
+ningxue-zhang.c L31  $N双手持杖如橹，对准$n猛地一搅，如同平地刮起一阵旋风
+ningxue-zhang.c L40  $N横持$w，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+ningxue-zhang.c L49  $N全身滚倒，$w盘地横飞，化出漫天杖影，杖影把$n裹了起来
+ningxue-zhang.c L58  $N双手和十，躬身一递出$w，只见$w自肘弯飞出，拦腰向$n撞去
+ningxue-zhang.c L67  $N大喝一声，手中$w如飞龙般自掌中跃出，直向$n的胸口穿入
+paiyun-shou.c L6  $N跨开马步，右掌前出，十指伸缩，虚虚实实地袭向$n的全身要穴
+paiyun-shou.c L14  $N退后一步，双掌一起排出，如钩如戟，插向$n的$l
+paiyun-shou.c L22  $N忽的一转身，两手环扣，拢成圈状，猛击$n的下颌
+paiyun-shou.c L30  $N双手平伸，十指微微上下抖动，戳向$n的$l
+paiyun-shou.c L38  $N左手护胸，腋下含空，右手五指如钩，打向$n的要穴
+paiyun-shou.c L46  $N右腿斜上，上手取目，下手反勾$n的裆部
+paiyun-shou.c L54  $N一手虚指$n的剑诀，劈空抓向$n手中的兵刃
+paiyun-shou.c L62  $N左手指向$n胸前的五道大穴，右手斜指太阳穴，两面夹击$n
+paiyun-shou.c L70  $N一手撑天，一手指地，劲气笼罩$n的全身
+paiyun-shou.c L78  $N拳掌招若隐若现，若有若无，缓缓地拍向$n的丹田
+pangu-qishi.c L5  $N左手单臂抡起$w，一招「开山」，夹杂着阵阵风声向$n$l劈去
+pangu-qishi.c L15  $N将手中$w划出一道半弧，一式「断岳」斧刃挟着劲风，直劈$n
+pangu-qishi.c L25  突然间$N手中$w挟着无上劲力，一招「劈天」施出，飞砍向$n而去
+pangu-qishi.c L35  $N嗔目大喝，施一招「分海」，$w在劲力推动之下，斧刃向$n迎面劈来
+pangu-qishi.c L45  $N紧握$w，那势「还虚」的劲力便如同排山倒海般朝$n飞旋而出
+pangu-qishi.c L55  $N高举$w，那势「破衲」的劲力便如同排山倒海般朝$n飞旋而出
+pangu-qishi.c L65  $N反转$w，那势「克己」的劲力便如同排山倒海般朝$n飞旋而出
+panlong-suo.c L5  $N端坐不动，一招「破元势」，手中$w抖得笔直，对准$n的胸腹要害连刺数鞭
+panlong-suo.c L15  $N身形一转，一招「吞金势」，手中$w如矫龙般腾空一卷，猛地向$n劈头打下
+panlong-suo.c L25  $N力贯鞭梢，一招「荡妖势」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+panlong-suo.c L35  $N力贯鞭梢，一招「伏魔势」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+panlong-suo.c L45  $N力贯鞭梢，一招「寰穹势」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+panlong-suo.c L55  $N力贯鞭梢，一招「戮神势」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+panlong-suo.c L65  $N力贯鞭梢，一招「雷轰势」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+panlong-suo.c L75  $N力贯鞭梢，一招「盘龙势」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+panlong-zhao.c L5  在呼呼风声中，$N使一招「越爪攀阳势」，双手如钩如戢，插向$n的$l
+panlong-zhao.c L15  $N身形一跃，费神扑上，使出一招「赤影铺天」，右手直直抓向$n的$l
+panlong-zhao.c L25  $N双手平伸，十指微微上下抖动，一招「崩雷劲」打向$n的$l
+panlong-zhao.c L35  $N使出一招「追风逐电」，悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+panlong-zhao.c L45  $N双手平提胸前，左手护住面门，一招「下步守残势」右手推向$n的$l
+panlong-zhao.c L55  $N使出「上步守残势」，低喝一声，双手化掌为爪，一前一后抓向$n的$l
+panlong-zhao.c L65  $N右腿斜插$n二腿之间，一招「盘蛟手」，上手取目，下手反勾$n的裆部
+panlong-zhao.c L75  $N使出「疾电穿空势」，双爪如狂风骤雨般对准$n的$l连续抓出
+panyang-zhang.c L4  $N划身错步，一式「洪炉焚天」，双掌内拢外托，攻向$n的左肩
+panyang-zhang.c L14  $N一式「举火烧天」，双掌以迅雷不及掩耳之势，劈向$n的两额太阳穴
+panyang-zhang.c L24  $N使一式「偷星换日」，劲气弥漫，双掌如轮，一环环向$n的后背斫去
+panyang-zhang.c L34  $N一式「烈阳繁生」，双掌似让非让，似顶非顶，气浪如急流般使$n陷身其中
+piaofeng-quan.c L4  $N使一招「雪花飘零」，双拳飞出，袭向$n$l
+piaofeng-quan.c L14  $N左右双拳连环击出，一招「天地同寿」，拳风骤响，袭向$n$l
+piaofeng-quan.c L24  $N左掌圈花扬起，屈肘当胸，右手虎口朝上，一招「千斤坠地」打向$n的
+piaomiao-zhang.c L4  $N一式「白云出岫」，双掌间升起一团淡淡的白雾，缓缓推向$n的$l
+piaomiao-zhang.c L13  $N并指如剑，一式「白虹贯日」，疾向$n的$l戳去
+piaomiao-zhang.c L22  $N使一式「云断秦岭」，左掌微拂，右掌乍伸乍合，猛地插往$n的$l
+piaomiao-zhang.c L31  $N双掌隐隐泛出青气，一式「青松翠翠」，幻成漫天碧绿的松针，雨点般向$n击去
+piaomiao-zhang.c L40  $N身形往上一纵，使出一式「天绅倒悬」，双掌并拢，笔直地向$n的$l插去
+piaomiao-zhang.c L49  $N身形一变，使一式「无边落木」，双掌带着萧刹的劲气，猛地击往$n的$l
+piaomiao-zhang.c L58  $N使一式「高山流水」，左掌凝重，右掌轻盈，同时向$n的$l击去
+piaomiao-zhang.c L67  $N突地一招「金玉满堂」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+piaomiao-zhang.c L76  $N一式「风伴流云」，双掌缦妙地一阵挥舞，不觉已击到$n的$l上
+piaomiao-zhang.c L85  $N一式「烟雨飘渺」，身形凝立不动，双掌一高一低，看似简单，却令$n无法躲闪
+piaoxu-zhang.c L4  $N一式「白云出岫」，双掌间升起一团淡淡的白雾，缓缓推向$n的$l
+piaoxu-zhang.c L13  $N并指如剑，一式「白虹贯日」，疾向$n的$l戳去
+piaoxu-zhang.c L22  $N使一式「云断秦岭」，左掌微拂，右掌乍伸乍合，猛地插往$n的$l
+piaoxu-zhang.c L31  $N双掌隐隐泛出青气，一式「青松翠翠」，幻成漫天碧绿的松针，雨点般向$n击去
+piaoxu-zhang.c L40  $N身形往上一纵，使出一式「天绅倒悬」，双掌并拢，笔直地向$n的$l插去
+piaoxu-zhang.c L49  $N身形一变，使一式「无边落木」，双掌带着萧刹的劲气，猛地击往$n的$l
+piaoxu-zhang.c L58  $N使一式「高山流水」，左掌凝重，右掌轻盈，同时向$n的$l击去
+piaoxu-zhang.c L67  $N突地一招「金玉满堂」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+piaoxu-zhang.c L76  $N一式「风伴流云」，双掌缦妙地一阵挥舞，不觉已击到$n的$l上
+piaoxu-zhang.c L85  $N一式「烟雨飘渺」，身形凝立不动，双掌一高一低，看似简单，却令$n无法躲闪
+piaoxue-zhang.c L5  $N划身错步，一式「追风逐电」，双掌内拢外托，同时攻向$n的左肩
+piaoxue-zhang.c L15  $N一式「云飘四海」，双掌虚虚实实，以迅雷不及掩耳之势劈向$n
+piaoxue-zhang.c L25  $N使一式「八方云涌」，劲气弥漫，双掌如轮，一环环向$n的后背斫去
+piaoxue-zhang.c L35  $N一式「龙卷暴伸」，双掌似让非让，似顶非顶，气浪如急流般使$n陷身其中
+piaoxue-zhang.c L45  $N一式「冰封万里」，掌影层层叠叠，飘飘渺渺，凌厉的掌风直涌$n而去
+piaoxue-zhang.c L55  $N双手变幻，五指轻弹，一招「穹寰飞仙」，力分五路，招划十方笼罩$n
+pichen-jian.c L4  $N剑尖剑芒暴长，一招「碧漾剑」，手中$w大开大阖，剑芒直刺$n的$l
+pichen-jian.c L14  $N剑芒吞吐，单手$w一招「傲寒剑」，剑势曼妙，剑光直逼向$n的$l
+pichen-jian.c L24  $N一式「刺骨剑」，屈腕云剑，剑光如彩碟纷飞，幻出点点星光飘向$n
+pichen-jian.c L34  $N挥剑分击，剑势自胸前跃出，$w一式「惊神剑」，毫无留恋之势，刺向$n
+pichen-jian.c L44  $N左手剑指划转，腰部一扭，右手$w一记「辟尘剑」自下而上刺向$n的$l
+pikong-zhang.c L4  $N双掌一错，一招「雨疾风狂」，狂风般扫向$n的$l
+pikong-zhang.c L13  $N一招「残霞满天」，身形突然旋转起来扑向$n，双掌拍向$n的$l
+pikong-zhang.c L22  $N将内力运至左手，一招「缤纷落影」，迅疾无比地抓向$n的$l
+pikong-zhang.c L31  $N后退一步，突然一招「掌打飞花」，掌力拍向$n的$l
+pili-quan.c L4  $N使一招「霹雳闪」，双拳飞出，袭向$n$l
+pili-quan.c L14  $N左右双拳连环击出，一招「天雷轰」，拳风骤响，袭向$n$l
+pili-quan.c L24  $N左掌圈花扬起，屈肘当胸，右手虎口朝上，一招「天地绝」打向$n的
+pili-shou.c L7  $N一式「五指连心」，右掌直取$n的$l
+pili-shou.c L16  $N大喝一声，一式「火上心头」，双掌掌力雄浑无比，连连拍向$n的$l
+pili-shou.c L25  $N使一式「混元无际」，左掌虚出，右掌猛然跟进，直取$n的$l
+pili-shou.c L34  $N两掌一分，一式「晴空霹雳」，隐隐带有风雷之势，向$n劈去
+pili-shou.c L43  $N身形一转，使出一式「混元刀」，但见$N右掌犹如一把利刀直下，劈向$n
+pili-shou.c L52  $N突然飞身而起，使出一式「霹雳雨」，双掌连连而出，犹如暴雨般拍向$n全身
+pili-shou.c L61  $N使一式「晴空万里」，双掌一分，猛地劈向$n的$l
+pili-shou.c L70  $N一招「烈炎飞空」，双掌带着萧瑟的烈炎之气，拍向$n的$l
+pili-shou.c L79  $N身法陡然一变，使出一式「混阳式」，掌影千变万幻，令$n无法躲闪
+pili-shou.c L88  $N清啸一声，一式「雄心万里」，双掌挥舞，气势非凡，击向$n的$l
+pixie-jian.c L18  突然之间，白影急幌，$N向后滑出丈余，立时又回到了原地
+pixie-jian.c L28  $N右手伸出，在$n手腕上迅速无比的一按，$n险些击中自己小腹
+pixie-jian.c L38  蓦地里$N猱身而上，蹿到$n的身后，又跃回原地
+pixie-jian.c L48  $N突然间招法一变，$w忽伸忽缩，招式诡奇绝伦。$n惊骇之中方寸大乱
+pixie-jian.c L58  $N身形飘忽，有如鬼魅，转了几转，移步到$n的左侧
+pixie-jian.c L68  $N一声冷笑，蓦地里疾冲上前，一瞬之间，与$n相距已不到一尺，$w随即递出
+pixie-jian.c L78  $N喝道：“好！”，便即拔出$w，反手刺出，跟着转身离去
+pixie-jian.c L88  $n只觉眼前一花，似乎见到$N身形一幌，但随即又见$N回到原地，却似从未离开
+pixie-jian.c L98  $N向后疾退，$n紧追两步，突然间$N闪到$n面前，手中$w直指$n的$l
+pixie-jian.c L108  $N蓦地冲到$n面前，手中$w直刺$n右眼！$n慌忙招架，不想$N的$w突然转向
+pixie-jian.c L118  $N飞身跃起，$n抬眼一望，但见得$N从天直落而下，手中$w刺向$n的$l
+pixie-jian.c L128  $N腰枝猛摆，$n眼前仿佛突然出现了七八个$N，七八只$w一起刺向$n
+pixie-sword.c L8  $N使一招「群邪辟易」，手中$w圈起，倏地刺出，银星点点，剑尖直向$n的$l刺去
+pixie-sword.c L14  $N一招「钟馗抉目」，剑随身转，围着$n身围疾刺，剑光霍霍罩向$n的$l
+pixie-sword.c L20  $N舞动$w，一招「花开见佛」挟著无数剑光刺向$n的$l
+pixie-sword.c L26  $N手中$w一声清啸，祭出「流星赶月」剑锋闪烁不定，银光飞舞，猛地里一剑挺出，直刺$n$l
+pixie-sword.c L32  $N手中$w剑光暴长，一招「飞燕穿柳」往$n$l刺去
+pixie-sword.c L38  $N手中$w化成一道光弧，直指$n$l，一招「江上弄笛」发出虎哮龙吟刺去
+pobei-tui.c L4  $N双手虚晃，左脚猛地飞起，一式「开山腿」，踢向$n的$l
+pobei-tui.c L14  $N左脚顿地，身形猛转，右脚一式「劈碑腿」，猛踹$n的$l
+pobei-tui.c L24  $N右脚飞一般踹出，既猛且准，一式「碎石腿」，踢向的$n
+pobei-tui.c L34  $N双足连环圈转，一式「裂地腿」，足带风尘，攻向$n的全身
+pobei-tui.c L44  $N双脚交叉踢起，一式「钻天腿」，脚脚不离$n的面门左右
+poguang-dao.c L5  $N手中$w横空而出，一式「破空式」，$w已到$n$l
+poguang-dao.c L15  $N手中$w平平挥出，一式「横空式」，$w砍向$n$l
+poguang-dao.c L25  $N纵身跃起，施出一式「冷光式」，$w寒光一闪已到$n$l
+poguang-dao.c L35  $N腾空而起，一式「穿阳式」，手中$w直砍向$n$l
+poguang-dao.c L45  $N刀峰忽转，施出一式「回旋式」，$w蜿蜒而进，袭向$n$l
+poguang-dao.c L55  $N怒喝一声，手中$w狂舞不定，一式「狂风式」，如无数把$w罩向$n
+pokong-quan.c L5  $N使一招「空空如也」，左手斜出，一拳向$n的$l打去
+pokong-quan.c L13  $N使一招「长空无限」，右手挥出，劈向$n的$l
+pokong-quan.c L21  $N双手回撤，忽地反转，一式「天下大乱」，击向$n的$l
+pokong-quan.c L29  $N双手分开，左右齐出，一招「力破千军」，分击$n的面门和$l
+pokong-quan.c L37  $N单脚踏出，屈身向前，一式「无声无息」，击向$n$l
+pokong-quan.c L45  $N双手猛然回收，突然右拳直出，一式「鹰击长空」向$n的$l打去
+pokong-quan.c L53  $N快步向前，一招「空玄来风」，左拳直击$n$l
+pokong-quan.c L61  $N拳风凌厉，拳速猛然变快，一式「长吟破空」双拳已到$n$l
+pomopima-jian.c L4  $N使一招「白虹贯日」，手中$w轻飘飘地向$n的$l刺去！
+pomopima-jian.c L13  $N金刃劈风，$w随著一招「腾蛟起风」由下而上撩往$n的$l
+pomopima-jian.c L22  $N身形一转，一招「春风杨柳」$w剑光闪烁不定，刺向$n的$l
+pomopima-jian.c L31  $N舞动$w，一招「心驰神遥」迅捷无伦地射向$n的$l
+pomopima-jian.c L40  $N手中$w一晃，一招「青山依旧」往$n的$l斜斜刺出一剑
+pomopima-jian.c L49  $N提剑过肩，蓄劲发力，一招「玉龙倒悬」直劈$n$l
+pomopima-jian.c L58  $N手中$w向外一分，一招「柳暗花明」反手对准$n$l一剑刺去
+pomopima-jian.c L67  $N移步侧身，使一招「漫山遍野」剑光霍霍完全笼罩$n的$l
+pona-gong.c L6  $N一式「起手式」，身体右甩，屈肘反切，双拳蓄势而发，击向$n的$l
+pona-gong.c L14  $N一式「石破天惊」，左掌向上，右掌向下，拳风吡啪爆响，一股劲力直冲$n的$l
+pona-gong.c L23  $N全身提气，腾空飞起，一式「铁闩横门」，双拳双腿齐出，来势汹汹，令$n无可躲藏
+pona-gong.c L32  $N神情凝重，双掌虚含，掌缘下沉，大喝一声，一式「千斤坠地」，缓缓向$n推出
+pona-gong.c L41  $N一臂前伸，一臂后指，一式「傍花拂柳」，身形急闪至$n身前，攻向$n的$l
+pona-gong.c L50  $N一式「金刚挚尾」，右拳由下至上，左拳从左到右，迅雷不及掩耳之势双双击向$n的$l
+pona-gong.c L59  $N两目内视，双手内笼，一式「封闭手」，双拳打向$n，只见$n躲闪过去，又击向$n的$l
+pona-gong.c L68  $N调整内息，紧握双拳，一式「粉石碎玉」，全身发出爆豆般的响声，用尽全身力量击向$n的$l
+poshui-zhang.c L4  $N纵步上前，手中$w自下而上，沉猛无比地向$n的小腹挑去
+poshui-zhang.c L13  $N快步跨出，左手平托$w，右掌猛推杖端，顶向$n的胸口
+poshui-zhang.c L22  $N高举$w，全身跃起，手中$w朝着$n头盖天灵盖猛然击落下去
+poshui-zhang.c L31  $N双手持杖如橹，对准$n猛地一搅，如同平地刮起一阵旋风
+poshui-zhang.c L40  $N横持$w，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+poshui-zhang.c L49  $N全身滚倒，$w盘地横飞，化出漫天杖影，杖影把$n裹了起来
+poshui-zhang.c L58  $N双手和十，躬身一递出$w，只见$w自肘弯飞出，拦腰向$n撞去
+poshui-zhang.c L67  $N大喝一声，手中$w如飞龙般自掌中跃出，直向$n的胸口穿入
+poxu-daxuefa.c L4  $N身形一展，施出一招「横峰断云势」，$w疾风般刺向$n的$l
+poxu-daxuefa.c L14  $N一声叱喝，$w如灵蛇吞吐，施一招「青龙啸」向$n的$l刺去
+poxu-daxuefa.c L24  $N飞身一跃而起，$w使出一式「琉璃刃」，三刺连环，射向$n$l
+poxu-daxuefa.c L34  $N$w闪电般一晃，陡然使出一招「虚空无尽势」，飕的刺向$n$l
+poxu-daxuefa.c L44  $N飞身跃起，一式「天地重元势」，$w连环九刺，尽数射向$n而去
+poyang-jian.c L5  $N使一式「力破天下」，手中$w由左至右横扫向向$n的$l
+poyang-jian.c L14  $N踏上一步，「寒魄式」，手中$w盘旋飞舞出一道金光劈向$n的$l
+poyang-jian.c L23  $N手中$w一抖，一招「天降式」，斜斜反腕撩出，攻向$n的$l
+poyang-jian.c L32  $N手中$w连绕数个大圈，一式「龙舞九天」，一道光飞向$n的$l
+poyang-jian.c L41  $N手中$w斜指苍天，一式「天罡式」，对准$n的$l斜斜击出
+poyang-jian.c L50  $N一式「冷兵出鞘」，$w飞斩盘旋，如疾电般射向$n的胸口
+poyang-jian.c L59  $N手中$w一沉，一式「破光式」，无声无息地滑向$n的$l
+poyang-jian.c L68  $N手中$w斜指苍天，剑芒吞吐，一式「天孤冷月式」，对准$n的$l斜斜击出
+poyang-jian.c L77  $N左指凌空虚点，右手$w逼出丈许雪亮光芒，一式「剑气纵横」刺向$n的咽喉
+poyang-jian.c L86  $N合掌跌坐，一式「破阳无极」，$w自怀中跃出，如疾电般射向$n的胸口
+poyu-quan.c L6  $N右脚立定、左脚虚点，一式「起手式」，左右手一高一低，击向$n的$l
+poyu-quan.c L14  $N左脚虚踏，全身右转，一招「石破天惊」，右拳猛地击向$n的$l
+poyu-quan.c L22  $N双手大开大阖，宽打高举，使一招「铁闩横门」，双拳向$n的$l打去
+poyu-quan.c L30  $N左掌圈花扬起，屈肘当胸，右手虎口朝上，一招「千斤坠地」打向$n的$l
+poyu-quan.c L38  $N使一招「傍花拂柳」，上身前探，双拳划了个半圈，击向$n的$l
+poyu-quan.c L46  $N双拳划弧，一记「金刚挚尾」，掌出如电，一下子切到$n的手上
+poyu-quan.c L54  $N施出「封闭手」，双拳拳出如风，同时打向$n头，胸，腹三处要害
+poyu-quan.c L62  $N左脚内扣，右腿曲坐，一式「粉石碎玉」，双拳齐齐捶向$n的胸口
+poyue-zhao.c L5  在呼呼风声中，$N使一招「上步劈坤势」，双手如钩如戢，插向$n的$l
+poyue-zhao.c L15  $N身形一跃，费神扑上，使出一招「阴阳劲」，右手直直抓向$n的$l
+poyue-zhao.c L25  $N双手平伸，十指微微上下抖动，一招「追云手」打向$n的$l
+poyue-zhao.c L35  $N使出一招「崩山啸海势」，猛的冲至$n跟前，双爪暴风骤雨般抓向$n
+poyue-zhao.c L45  $N双手平提胸前，左手护住面门，一招「奔雷归穹势」右手推向$n的$l
+poyue-zhao.c L55  $N使出「抱残守缺势」，低喝一声，双手化掌为爪，一前一后抓向$n的$l
+poyue-zhao.c L65  $N右腿斜插$n二腿之间，一招「紫电穿云势」，上手取目，下手反勾$n的裆部
+poyue-zhao.c L75  $N使出「破岳疾劲势」，双爪如狂风骤雨般对准$n的$l连续抓出
+pudu-zhang.c L7  $N使一招「黄牛转角」，手中$w自下而上，沉猛无比地向$n的小腹挑去。
+pudu-zhang.c L17  $N快步跨出，一招「野马追风」，左手平托$w，右掌猛推杖端，顶向$n的胸口。
+pudu-zhang.c L27  $N高举$w，一招「猛虎跳涧」，全身跃起，手中$w搂头盖顶地向$n击去。
+pudu-zhang.c L37  $N一招「狮子摇头」，双手持杖如橹，对准$n猛地一搅，如同平地刮起一阵旋风。
+pudu-zhang.c L47  $N横持$w，一招「苍龙摆尾」，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中。
+pudu-zhang.c L57  $N全身滚倒，$w盘地横飞，突出一招「大蟒翻身」，杖影把$n裹了起来
+pudu-zhang.c L67  $N双手和十，躬身一招「胡僧托钵」，$w自肘弯飞出，拦腰向$n撞去。
+pudu-zhang.c L77  $N一招「慈航普渡」，$w如飞龙般自掌中跃出，直向$n的胸口穿入。
+qiankun-jian.c L5  $N手中的$w荡出，一招「太阳剑」，就如大江东去，势不可挡
+qiankun-jian.c L15  $N踏上一步，一招「少阴剑」，手中$w舞出一道剑光劈向$n的$l
+qiankun-jian.c L25  $N手中$w一抖，一招「少阳剑」，一剑刺向$n的$l，没有半点花巧
+qiankun-jian.c L35  $N手中$w微微颤动，一招「太阴剑」，忽然刺出，顿时一道剑光射向$n的$l
+qiankun-jian.c L45  $N身形一转，一招「天地定位」，横过$w，蓦然横扫$n，气势如宏
+qiankun-jian.c L55  $N手中的$w连削带刺，一招「山泽通气」，夹带着一阵旋风掠过$n全身
+qiankun-jian.c L65  $N身形一转，一招「雷风相薄」，手中$w猛然攻下，蓦然横扫$n，气势如宏
+qiankun-jian.c L75  $N手中的$w连削带刺，一招「水火不射」，夹带着一阵旋风掠过$n全身
+qiankun-jian.c L85  $N身形一转，一招「八卦相错」，横转$w蓦然横扫$n，气势如宏
+qiankun-jian.c L95  $N手中的$w连削带刺，一招「乾坤无极」，夹带着一阵旋风掠过$n全身
+qianlong-wuyong.c L4  $N左掌聚成拳状，右掌一招「潜龙勿用」缓缓推向$n的$l
+qiantian-zhi.c L4  $N施展出一招「雷风指」，右手拇指直刺$n$l处的要穴所在
+qiantian-zhi.c L12  $N使一招「山泽指」，左手轻轻一挥，右手刺向$n的檀中大穴
+qiantian-zhi.c L20  $N双掌翻飞，一招「乾坤指」，暗藏玄机，中指戳向$n的$l
+qiantian-zhi.c L28  $N一声大喝，一式「太阴指」，双指齐出，攻向$n的胸口和$l
+qiantian-zhi.c L36  $N连上数步，一招「少阳指」，左掌劈向$n，右手却暗袭$n的$l
+qiantian-zhi.c L44  $N双手不住晃动，缓缓逼近$n，一招「少阴指」，笼罩了$n的$l
+qiantian-zhi.c L52  $N一招「太阳指」，手指不住晃动，不离$n的$l方寸之间
+qianye-shou.c L7  $N一式「南海礼佛」，右手虚晃，左手扬起，突然拍向$n的背后二穴
+qianye-shou.c L16  $N侧身一晃，一式「金玉瓦砾」，左手拿向$n的肩头，右拳打向$n的胸口
+qianye-shou.c L25  $N一式「人命呼吸」，右手环拢成爪，一出手就向扣$n的咽喉要害
+qianye-shou.c L35  $N左手虚招，右掌直立，一式「镜里观影」，错步飘出，疾拍$n的面门
+qianye-shou.c L45  $N使一式「水中捉月」，左拳上格，右手探底突出，抓向$n的裆部
+qianye-shou.c L55  $N双拳挥舞，一式「浮云去来」，两手环扣，拢成圈状，猛击$n的下颌
+qianye-shou.c L65  $N一式「水泡出没」，十指伸缩，虚虚实实地袭向$n的全身要穴
+qianye-shou.c L75  $N双手抱拳，一式「梦里明明」，掌影翻飞，同时向$n施出九九八十一招
+qianye-shou.c L85  $N一式「觉后空空」，拳招若隐若现，若有若无，缓缓地拍向$n的丹田
+qianzhu-wandushou.c L6  $N身形一晃而至，一招「小鬼勾魂」，双掌带着一缕腥风拍向$n的前心
+qianzhu-wandushou.c L15  $N身形化做一缕轻烟绕着$n急转，一招「天网恢恢」，双掌幻出无数掌影罩向$n
+qianzhu-wandushou.c L24  $N怪叫一声，一招「阴风怒号」，双掌铺天盖地般拍向$n的$l
+qianzhu-wandushou.c L33  $N一照「凄雨冷风」，双掌拍出满天阴风，忽然右掌悄无声息的拍向$n的$l
+qianzhu-wandushou.c L42  $N大喝一声，一招「恶鬼推门」，单掌如巨斧开山带着一股腥风猛劈向$n的面门
+qianzhu-wandushou.c L71  $N厉叫一声，身形忽的蜷缩如球，飞身撞向$n，一招「黄蜂吐刺」单掌如剑，直刺$n的心窝
+qianzhu-wandushou.c L80  $N一个急旋，飞身纵起，半空中一式「毒龙摆尾」，反手击向$n的$l
+qilian-zhi.c L7  $N左手轻轻拨动，五指徐徐弹出拨，一式「绝经指」，拂向$n全身经脉
+qilian-zhi.c L15  $N俯身掠向$n，一式「绝脉指」，化掌成指，汹涌袭向$n，正是其要脉所在
+qilian-zhi.c L25  $N双手扭曲如灵蛇，一式「绝目指」施出，左右并用，陡然插向$n的双目
+qilian-zhi.c L35  $N一式「绝髓指」，左手抽回，右手前探，戟指点向$n的脑后脊髓
+qilian-zhi.c L45  $N使一式「绝心指」，身影变幻不定地掠至$n身后，猛地拍向$n左前胸
+qilian-zhi.c L55  $N两臂大开大阖，一式「天地绝灭」，劲力透彻，顿时激出数道劲气逼向$n
+qingliang-daxuefa.c L4  $N左手施展出一招「清心普善」，手中的$w疾点向$n的期门穴
+qingliang-daxuefa.c L14  $N吐气开声一招「寒梅映雪」，$w如灵蛇吞吐，向$n白海穴戳去
+qingliang-daxuefa.c L24  $N向前跨上一步，混身充满战意，手中$w使出「追风逐电」，疾点$n的地仓穴
+qingliang-daxuefa.c L34  $N手中的$w自左而右地一晃，使出「飞黄腾达」带着呼呼风声横打$n的章门穴
+qingliang-daxuefa.c L44  $N飞身跃起，一式「快马加鞭」，卷起漫天笔影，$w向$n电射而去
+qingliang-daxuefa.c L54  $N凝气守中，$w逼出尺许雪亮笔锋，挥出「灵台观景」，一笔快似一笔地攻向$n
+qingliang-daxuefa.c L64  $N使出一招「群山叠影」挺笔中宫直进，笔尖颤动，中途忽然转而向上变幻无方
+qingliang-daxuefa.c L74  $N侧身斜刺一笔，一招「风雷卷破」卷带着呼呼笔风，将$n包围紧裹
+qingliang-jian.c L5  $N举剑过顶，弯腰躬身，恭敬一式「清风送暖」，$w向$n的$l轻轻刺去，
+qingliang-jian.c L12  突然间剑光一吐，长剑化作一道白虹，$N使出一式「风清似水」，剑气古朴，$w直刺$n的$l
+qingliang-jian.c L19  $N左手向外一分，右手$w向右掠出一招「风声四起」，剑气森然地向$n的$l挥去
+qingliang-jian.c L26  $N一剑从空中疾劈而下，招式看似平平无奇，但呼的一声响，实有石破天惊的气势，一招「凉风决」$w如虹地刺向$n的$l
+qingliang-jian.c L33  $N一柄$w自半空中横过，剑身似曲似直，如一件活物一般，一式「清水凉风」奔腾矫夭，气势雄浑地斩向$n的$l
+qingliang-jian.c L40  $N威仪整肃一式「玉井天池」，$w轰然一动，犹如千军万马奔驰而来，疾疾刺向$n的$l
+qingliang-jian.c L47  $N剑转一式「叠翠浮青」，俨然长枪大戟，黄沙千里，$w电闪雷鸣，将$n笼罩于重重剑气之中
+qingliang-jian.c L54  $N剑尖向下，一招「清风影动」，$w忽然急转直上，剑气将$n的上身要害团团围住
+qingmang-zhang.c L34  $N左掌护胸，右拳凝劲后发，一式「铁索拦江」，缓缓推向$n的$l
+qingmang-zhang.c L53  $N合掌抱球，猛吸一口气，一式「怀中抱月」，双掌疾推向$n的肩头
+qingmang-zhang.c L62  $N向上高高跃起，一式「高山流水」，居高临下，掌力笼罩$n的全身
+qingyun-shou.c L4  $N跨前一步，一式「寒月初升」，单手一拂而过，拍向$n的$l
+qingyun-shou.c L14  $N一式「云雾茫茫」，双手缤纷拍出，同时击向$n的胸前几大要穴
+qingyun-shou.c L24  $N使一式「天际排云」，双掌纷飞，连续拍出，掌影向$n层层推进
+qingyun-shou.c L34  $N一式「平步青云」，单手一挥，手影虚虚实实，难辨真伪，完全笼罩$n
+qinna-shibada.c L6  $N马步一立，身子微曲，暗喝一声，一招「望月拜天」，似爪似拳直捅$n的$l
+qinna-shibada.c L14  $N“哈哈”一笑，左拳由下至上，右手似擒似推，一招「跨日向天」，交替打向$n
+qinna-shibada.c L22  $N对$n一声大喝，使一招「长虹经天」，左拳击出，右脚同时绊向$n的$l
+qinna-shibada.c L30  $N闷喝一声，双拳向上分开，一记「举火烧天」，拳划弧线，左右同时击向$n的$l
+qinna-shibada.c L38  $N施出「轻臂擎天」，左手凌空打出，直逼$n的$l
+qinna-shibada.c L46  $N一声长啸，双拳交错击出，一招「石破天惊」，拳风密布$n的前后左右
+qinna-shibada.c L54  $N怒吼一声，凌空飞起，一式「天崩地裂」，双拳居高临下，齐齐捶向$n
+qinna-shibada.c L62  $N仰天大笑，势若疯狂，衣袍飞舞，一招「无法无天」，左擒右拿，如雨点般向$n打去
+qinna-shibada.c L109  $N手中招式突然加快，一招“掌擒双绝”，隔空向$n击出一拳，随即双掌连环击出
+qishang-quan.c L7  $N气凝如山，一式「金戈铁马」，双拳蓄势而发，击向$n的$l
+qishang-quan.c L15  $N身形凝重，劲发腰背，一式「木已成舟」，缓缓向$n推出
+qishang-quan.c L23  $N步伐轻灵，两臂伸舒如鞭，一式「水中捞月」，令$n无可躲闪
+qishang-quan.c L31  $N身形跃起，一式「火海刀山」，双拳当空击下，势不可挡
+qishang-quan.c L39  $N身形一矮，一式「土载万物」，两拳自下而上，攻向$n
+qishang-quan.c L47  $N身形一转，一式「阴风惨惨」，攻向$n的身前身后
+qishang-quan.c L55  $N移形换位，步到拳到，一式「阳光普照」，四面八方都是拳影
+qishang-quan.c L63  $N长啸一声，向前踏出一步，双拳中宫直进，一式「七者皆伤」，骤然击向$n的前胸
+qishi-ji.c L6  $N双目怒睁，手中$w猛然刺出，疾若闪电
+qishi-ji.c L15  $N双手所持的$w转动不已，猛的疾刺向$n而去
+qishi-ji.c L24  $N手中的$w连续变换几个方向，最后突然直刺$n的$l
+qishi-ji.c L33  $N手中的$w猛然缩回，随即刺向$n，去势异常凶猛
+qishi-ji.c L42  $N跨前一步，双手将$w一压，斜斜的挑向$n的$l
+qishi-ji.c L51  $N大喝一声，$w便如闪电般刺出，携着一股旋风刺向$n
+qishi-ji.c L60  $N跨前几步，$w奋力前刺，义无反顾的攻向$n
+qiufeng-chenfa.c L8  $N端坐不动，一招「秋风拂叶」，手中$w带着一股劲风，击向$n的脸颊
+qiufeng-chenfa.c L16  $N单臂一挥，一招「玉带围腰」，手中$w直绕向$n的身后
+qiufeng-chenfa.c L24  $N身形一转，一招「流云断川」，手中$w如矫龙般腾空一卷，猛地向$n劈头打下
+qiufeng-chenfa.c L32  $N力贯尘梢，一招「春风化雨」，手中$w舞出满天幻影，排山倒海般扫向$n全身
+qiufeng-chenfa.c L40  $N忽的向前一跃，一招「野马分鬃」，手中$w分击$n左右
+qiufeng-chenfa.c L48  $N慢步上前，一招「竹影扫阶」，手中$w缓缓罩向$n前胸
+qixian-wuxingjian.c L11  $N使一招「弦外有音」，双手猛然击出，空气中暴响出“呜”的一声，一股气流如风一般卷向$n的$l
+qixian-wuxingjian.c L22  $N使出一招「吴阳琴音」，弹指向上一刺，接着再向下直划而出，顿时两股剑气如利刀般砍向$n
+qixian-wuxingjian.c L33  $N一声暴喝，陡然一招「天河紫气」，单手向$n凌空一劈，顿时一股劲气伴随着破空之声袭向$p$l
+qixian-wuxingjian.c L44  $N双掌缤纷拍出，劲气纵横，正是一式「七盘绝刹」，刹时“飕飕”破空声悠然而响，击向$n$l
+qixian-wuxingjian.c L55  $N凭空一指，一招「黄龙吐珠」斜斜袭出，手掌陡然生出半寸吞吐不定的青芒刺向$n的$l
+qixian-wuxingjian.c L66  $N双手向外一分，使一招「清心普善」，手若拨琴弄萧，弹射出一股破体剑气，直涌$n$l而去
+qixian-wuxingjian.c L77  $N忽然眼中精光四射，一招「星河气旋」使出，顿时数股淳厚无比的剑气从指尖激射而出，直逼$n
+qixian-wuxingjian.c L92  $N使一招「弦外有音」，手中$w弹出一股气流，如风一般卷向$n的$l
+qixian-wuxingjian.c L101  $N伸指在$w上一弹，一招「吴阳琴音」，整个剑身顿时发出一声龙吟，呼啸着斩向$n的$l
+qixian-wuxingjian.c L110  $N一招「天河紫气」，手中$w剑芒顿时暴长数尺，光华四射，直直削向$n的$l
+qixian-wuxingjian.c L119  $N手中$w一式「七盘绝刹」对准$n的$l一连刺出数剑，刹时剑气纵横，势不可挡
+qixian-wuxingjian.c L128  $N的$w凭空一指，一招「黄龙吐珠」直直刺出，剑尖陡然生出半寸吞吐不定的青芒刺向$n的$l
+qixian-wuxingjian.c L137  $N手中$w向外一分，使一招「清心普善」，单手在剑身轻轻弹拨，顿时一股剑气直涌$n$l而去
+qixian-wuxingjian.c L146  $N忽然眼中精光四射，一招「星河气旋」，一股淳厚无比的剑气从$w上激射而出，直逼$n
+qixing-gun.c L6  $N贴地斜飞，一招「雁行斜击」，尚未落地，$w已指向$n的后心
+qixing-gun.c L13  $N小步连跳，左手上举，右手$w使一式「浪迹天涯」直攻$n的左肋
+qixing-gun.c L20  $N一招「花前月下」，模拟冰轮横空，清光铺地之光景，自上而下搏击
+qixing-gun.c L27  $N棍柄提起，棍尖下指，一招「清饮小酌」，犹如提壶斟酒扫$n的下盘
+qixing-gun.c L34  $N使出「抚琴按箫」，$w提至唇边，如同清音出箫，棍掌直出，划向$n的$l
+qixing-gun.c L41  $N$w直截进击，自左而右，横扫数尺，一式「横行漠北」，迅疾逼向$n的肩头
+qixing-gun.c L48  $N一招「举案齐眉」，左手捏棍诀，跃步落地，右手$w斜刺$n的左腰
+qixing-gun.c L55  $N左掌前挥，右手扬棍跟随，一招「推窗望月」，身形前扬，往$n的$l杀至
+qixing-gun.c L62  $N一招「分花拂柳」，$w似左实有右，似右实左，虚实莫辩，点向$n的腹部
+qixing-gun.c L69  $N一招「锦笔生花」，英姿勃发，$w舞出数点寒心，若梅桃盛开，点向$n的$l
+qixing-jian.c L4  $N使一式「星辰满天」，手中$w由左至右横扫向$n的$l
+qixing-jian.c L13  $N踏上一步，「七星聚月」，手中$w盘旋飞舞出一道剑光劈向$n的$l
+qixing-jian.c L22  $N手中$w一抖，一招「偏花七星」，斜斜一剑反腕撩出，攻向$n的$l
+qixing-jian.c L31  $N手中$w连绕数个大圈，一式「星弛电闪」，一道剑光飞向$n的$l
+qixing-jian.c L40  $N一式「横移北斗」，左手伸展，右手$w挥向$n的$l
+qixing-jian.c L49  $N手中$w斜指苍天，一式「七星汇聚」，对准$n的$l斜斜击出
+qixing-jian.c L58  $N一式「朝拜天罡」，$w飞斩盘旋，如疾电般射向$n的胸口
+qixing-jian.c L67  $N使一式「剑转七星」，手中$w合身疾刺$n的胸口，威不可当
+qixing-quan.c L4  $N一招「星光灿烂」，双拳闪动, 攻向$n的$l
+qixing-quan.c L12  $N一招「摇光易位」，一拳横扫，气势如虹，击向$n的$l
+qixing-quan.c L20  $N身影向飘动，脸浮微笑，一招「星过长空」，右拳快速拍向$n的$l
+qixing-quan.c L28  $N一招「群星闪烁」，双拳数分数合，$n只觉到处是$N的拳影
+qixing-quan.c L36  $N施展开「千变万化」绕着$n一转，飞身游走，拳出如风，不住的击向$n。
+qixing-quan.c L53  $N一招「北斗生采」，拳影交错，上中下一齐攻向$n。
+qixing-shou.c L9  $N右手五指分开，微微一拂，一式「天枢指」拂向$n的膻中要穴
+qixing-shou.c L17  $N侧身掠向$n，一式「天旋指」，左手五指拨向$n的胸前大穴
+qixing-shou.c L25  $N使一式「天玑指」，左掌虚攻，并指斜前翻出，拍向$n的肩井穴
+qixing-shou.c L33  $N微微侧身，右掌勾上，一式「天权指」，缓缓拂向$n的天突穴
+qixing-shou.c L41  $N使一式「玉衡指」，身影不定地掠至$n身后，猛地拍向$n的大椎穴
+qixing-shou.c L49  $N施出「开阳指」，双手向外一拨，逼向$n的华盖、璇玑、紫宫几处大穴
+qixing-shou.c L57  $N一式「摇光指」，居高临下，拂出一道劲力罩向$n的百会大穴
+qixing-shou.c L65  $N施展出「璇玑开破」，双手疾拂，一环环的劲气逼向$n的上中下各大要穴
+qixing-zhi.c L7  $N一指点出，这一招「朝拜天罡」中宫直进，指气将$n压得揣不过气来
+qixing-zhi.c L15  $N身形不动，一招「七星汇聚」攻出。$n稍一犹豫，$N的中指已刺向自己
+qixing-zhi.c L25  只见$N一转身，正是一式「横移北斗」，一指由胁下穿出，疾刺$n的$l
+qixing-zhi.c L35  只见$N一招「偏花七星」，十指如穿花蝴蝶一般上下翻飞，全全笼罩$n
+qixing-zhi.c L45  只见$N面带微笑，负手而立，一招「彗星飞坠」，$n顿觉一道指力直扑而来
+qixing-zhi.c L55  忽听$N一声轻叱，一招「满天星辰」，左手划了个半弧，食指闪电般点向$n
+quanzhen-jian.c L5  $N使一式「探海屠龙」，手中$w由左至右横扫向$n的$l
+quanzhen-jian.c L14  $N踏上一步，「罡风扫叶」，手中$w盘旋飞舞出一道剑光劈向$n的$l
+quanzhen-jian.c L23  $N手中$w一抖，一招「顺水推舟」，斜斜一剑反腕撩出，攻向$n的$l
+quanzhen-jian.c L32  $N手中$w连绕数个大圈，一式「星弛电闪」，一道剑光飞向$n的$l
+quanzhen-jian.c L41  $N一式「白鹤亮翅」，左手伸展，右手$w挥向$n的$l
+quanzhen-jian.c L50  $N手中$w斜指苍天，一式「横行漠北」，对准$n的$l斜斜击出
+quanzhen-jian.c L59  $N一式「马蹴落花」，手腕急抖，挥洒出万点金光，刺向$n的$l
+quanzhen-jian.c L68  $N一式「九品莲台」，$w飞斩盘旋，如疾电般射向$n的胸口
+quanzhen-jian.c L77  $N使一式「荆轲刺秦」，手中$w合身疾刺$n的胸口，威不可当
+quanzhen-jian.c L86  $N手中$w划出一道长长的弧线，刺向$n的$l，却是一招「箫史乘龙」
+quanzhen-jian.c L95  $N回剑自守，使一式「深藏若虚」，蓦地手中$w向$n击出
+quanzhen-jian.c L104  $N左足踢起，一式「魁星踢斗」，$w从不可思议的角度刺向$n
+quanzhen-jian.c L113  $N一式「紫电穿云」，$w突然从天而降，一片金光围掠$n全身
+quemen-jian.c L6  $N纵身跃起手中$w轻挥，一招「残」字诀，斩向$n后颈
+quemen-jian.c L16  $N手中$w连话三个弧形，一招「破」字诀，向$n的右臂齐肩斩落
+quemen-jian.c L26  $N轻吁一声，飞身一跃而起，一招「戮」字诀，连续向$n刺出数剑
+quemen-jian.c L36  $N仰天一声清啸，斜行向前，一招「缺」字诀，$w横削直击，击向$n的$l
+qufannao-zhi.c L8  $N神色端庄，长吸一口气，左手食指突然点向$n胸口
+qufannao-zhi.c L19  $N飘然退后，右手中指三曲三伸，一股无形指力猛袭$n下腹
+qufannao-zhi.c L30  $N丝毫不为$n所动，双手交替中，一式“烦恼无归”已封住了$n的所有退路
+qufannao-zhi.c L41  $N中指划动，无形指力弥漫四周。$n顿时上蹿下跳狼狈躲避
+qufannao-zhi.c L52  $N忽然间化指为掌，“烦恼无形”意味古拙，掌力广被，$n莫辨其方向，难以招架
+qufannao-zhi.c L62  $N俯身前探，右手食指连点数下，已将去烦恼指发挥至极致
+qufannao-zhi.c L73  $N遥点数指，却是半点风声也无，$n胸口一紧，顿觉遍体冰凉
+qujing-gunfa.c L9  $N身形稍退，一招「大闹阎罗府」，手中$w迎风一抖，朝着$n劈头盖脸地砸将下
+qujing-gunfa.c L18  $N仰天长笑，看也不看，一招「谈笑退天兵」，随手一棒向$n当头砸下
+qujing-gunfa.c L27  $N一个虎跳，越过$n头顶，一招「勇斗二郎神」，手中$w抡个大圆，砸向$n$l
+qujing-gunfa.c L36  $N一声巨喝，一招「脱困老君炉」！$n一愣之间，$N手中$w已呼啸而至，扫向$n的$l
+qujing-gunfa.c L45  $N身形稍退，一招「大闹阎罗府」，手中$w迎风一抖，朝着$n劈头盖脸地砸将下
+qujing-gunfa.c L54  $N使出「醉闹蟠桃会」，脚步跄踉，左一棒，右一棒，打得$n手忙脚乱，招架不迭
+qujing-gunfa.c L63  $N连翻几个筋斗，使出「三打白骨精」，手中$w转得如风车一般，一连三棒直击$n顶门
+qujing-gunfa.c L72  $N一招「千钧澄玉宇」，手中$w化为万道霞光，乘$n目眩之时，$w已到了$n的$l
+ranmu-daofa.c L6  $N面带微笑，一招「烈火烧身」，举$w对着$n连砍了八八六十四刀，刀气纵横，迅雷不可挡
+ranmu-daofa.c L15  $N仰天长笑，施展出一招「天火燎原」，顿时幻出数柄$w同时斩向$n
+ranmu-daofa.c L24  $N腾身飞跃，越过$n头顶，一招「烈焰焚心」，手中$w直劈而下，斩向$n$l
+ranmu-daofa.c L33  $N运起内功一招「点木生火」，$w上带着无比劲气，划了一个大弧，从上而下劈向$n的$l
+ranmu-daofa.c L42  $N手臂一沉，一招「张弓望月」，双手持$w划出一道雪亮刀光，接着拦腰反切，砍向$n的$l
+ranmu-daofa.c L51  $N挥舞$w上劈下撩，左挡右开，使出一招「烈火腾云」，卷起阵阵刀风，齐齐罩向$n
+ranmu-daofa.c L60  $N一招「火中取栗」，左脚跃步落地，手中$w单刀往前，挟着炙热的风声劈向$n的$l
+ranmu-daofa.c L69  $N腾空而起，半空中一招「玉石俱焚」，手中$w挥出满天流光般的刀影，向$n的全身卷去
+raozhi-roujian.c L6  $N使出一招「天外流星」，手中$w如一条银蛇般刺向$n的$l
+raozhi-roujian.c L15  $N一式「落花满天」，手中$w化做满天剑影直刺向$n的$l
+raozhi-roujian.c L24  $N使出一招「窗含柔月」，手中$w挥舞，舞出数个剑花圈向$n的$l
+raozhi-roujian.c L33  $N轻轻一跃，一招「乘风归去」，却在转身之际对准$n$l斜斜挥出一剑
+raozhi-roujian.c L42  $N神态悠闲，手中$w凭空一指，一招「白云千载」轻妙地划向$n的$l
+raozhi-roujian.c L51  $N使出一招「星河影动」，剑光闪烁不定，若有若无地刺向$n$l
+raozhi-roujian.c L60  $N手中$w向外一分，一招「柳暗花明」反手对准$n$l一剑刺去
+raozhi-roujian.c L69  $N身形转个不停，突然一招「一点灵犀」使出，手中$w划出一道银弧，径刺$n$l
+riyue-bian.c L5  $N端坐不动，一招「裂石式」，手中$w抖得笔直，对准$n的胸腹要害连刺数鞭
+riyue-bian.c L15  $N身形一转，一招「断川式」，手中$w如矫龙般腾空一卷，猛地向$n劈头打下
+riyue-bian.c L25  $N力贯鞭梢，一招「破云式」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+riyue-bian.c L35  $N力贯鞭梢，一招「分海式」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+riyue-bian.c L45  $N力贯鞭梢，一招「裂空式」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+riyue-bian.c L55  $N力贯鞭梢，一招「佛光普照」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+riyue-bian.c L65  $N力贯鞭梢，一招「金刚伏魔」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+riyue-bian.c L75  $N力贯鞭梢，一招「佛法无边」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+riyue-lun.c L5  $N使一招「破竹势」，抡起手中的$w向$n的$l砸去
+riyue-lun.c L15  $N使一招「隐山谷势」，双肩一沉，舞动手中$w向$n的$l横扫
+riyue-lun.c L25  $N使一招「隐微势」，就地一滚，手中自下而上撩向$n的$l
+riyue-lun.c L35  $N使一招「擒纵势」，身形起伏之际$w扫向$n的$l
+riyue-lun.c L45  $N使一招「圆满势」，$w如离弦之箭般直捣$n的$l
+riyue-lun.c L55  $N跃入半空，使一招「月重辉势」，高举$w敲向$n的$l
+riyue-lun.c L65  $N使一招「捉月势」，斜举手中$w击向$n的$l
+riyue-lun.c L75  $N提一口真气，使出「显吉祥」，$w扫向$n的头部
+rouyun-jian.c L6  $N面露微笑，手中$w一抖，一招「杏花春雨」，剑光顿时暴长，洒向$n的$l
+rouyun-jian.c L16  $N身形突闪，剑招陡变，手中$w从一个绝想不到的方位斜刺向$n的$l
+rouyun-jian.c L26  $N暴退数尺，低首抚剑，随后手中$w骤然穿上，正是一招「朝天一柱香」，刺向$n
+rouyun-jian.c L36  $N身形一晃，疾掠而上，一招「白云苍狗」，手中$w龙吟一声，对准$n的$l连递数剑
+rouyun-jian.c L46  $N神色微变，一招「满天花雨」，剑招顿时变得凌厉无比，手中$w如匹链般洒向$n的$l
+rouyun-jian.c L56  $N缓缓低首，接着一招「秋风袭人」，手中$w中宫直进，迅捷无比地往$n的$l刺去
+rouyun-jian.c L66  $N矮身侧步，一招「寒月当空照」，手中$w反手疾挑而出，“唰”的一声往$n的$l刺去
+rouyun-jian.c L76  $N蓦地疾退一步，又冲前三步，一招「辰星点缀」，手中$w化为一道弧光往$n的$l刺去
+rouyun-jian.c L86  $N纵身跃起，一招「云涌四方」，不见踪影，接着却又从半空中穿下，$w直逼$n的$l
+rouyun-jian.c L96  $N一招「银河横空」，手中$w遥指苍空，猛然划出一道剑芒，往$n的$l刺去
+rouyun-jian.c L106  $N一招「天外来云」，左手虚击，右手$w猛的自下方挑起，激起一股劲风反挑$n的$l
+ruanhong-zhusuo.c L9  $N端坐不动，一式「天蛛盘丝」，手腕力抬，$w滚动飞舞，宛如灵蛇乱颤扫向$n
+ruanhong-zhusuo.c L18  $N一式「蛛丝马迹」，$w抖得笔直，“呲呲”破空声中向$n疾刺而去
+ruanhong-zhusuo.c L27  $N内劲到处，将$w抖动转成两个圆圈，一式「灵蛛夺食」，从半空中往$n缠下
+ruanhong-zhusuo.c L36  $N劲走螺旋，一式「蛛网织天」，$w在$n眼前连变数种招式，忽然从$l处倒卷上来
+ruanhong-zhusuo.c L45  $N一声高喝，使出「龙蛛捉蟒」，$w急速转动，鞭影纵横，似真似幻，绞向$n
+ruanhong-zhusuo.c L54  $N含胸拔背，一式「金蛛银索」，力道灵动威猛，劲力从四面八方向$n挤压出去
+ruanhong-zhusuo.c L63  $N力贯鞭梢，一招「天虹密布」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+ruanhong-zhusuo.c L72  $N力贯鞭梢，一招「天地蚕食」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+rulai-zhang.c L5  $N一声大喝，左掌叠于右掌之上，劈向$n
+rulai-zhang.c L14  $N面色凝重，双掌轻抖，飘忽不定地拍向$n
+rulai-zhang.c L23  $N气沉丹田，双掌幻化一片掌影，将$n笼罩于内。
+rulai-zhang.c L32  $N跨前一步，右掌中攻直进，向$n的$l连击三掌
+rulai-zhang.c L41  $N沉身顿气，贯出双掌，顿时只见一片掌影攻向$n
+rulai-zhang.c L50  $N双掌平挥，猛击向$n的$l，毫无半点花巧可言
+rulai-zhang.c L59  $N体内真气迸发，双掌缤纷拍出，顿时一片掌影笼罩$n
+rulai-zhang.c L68  $N左掌虚晃，右掌携着千钧之力猛然向$n的头部击落
+rulai-zhang.c L77  $N身子蓦的横移，右手横扫$n的$l，左手攻向$n的胸口
+rulai-zhang.c L86  $N陡然一声暴喝，真气迸发，双掌同时击向$n的$l
+ruyi-dao.c L4  $N手中$w斜指，一招「阴晴不定」，反身一顿，一刀向$n的$l撩去
+ruyi-dao.c L11  $N一招「李白醉酒」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+ruyi-dao.c L19  $N展身虚步，提腰跃落，一招「推窗望月」，刀锋一卷，拦腰斩向$n
+ruyi-dao.c L27  $N一招「所向披靡」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+ruyi-dao.c L35  $N手中$w一沉，一招「临溪观鱼」，双手持刃拦腰反切，砍向$n的胸口
+ruyi-dao.c L43  $N挥舞$w，使出一招「张弓望的」，上劈下撩，左挡右开，齐齐罩向$n
+ruyi-dao.c L51  $N一招「扬帆远去」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+ruyi-dao.c L59  $N盘身驻地，一招「川流不息」，挥出一片流光般的刀影，向$n的全身涌去
+ruying-suixingtui.c L7  $N纵身向前，忽然伸出左腿，一式「仗义执言」，直踢$n的头部
+ruying-suixingtui.c L15  $N身形一闪，双足点地，一式「七星伴月」，在空中连踢七脚，直本$n的头、胸、臂
+ruying-suixingtui.c L23  $N身体前倾，左脚画圆，右腿使出一式「佛界无边」，扫向$n的腰部
+ruying-suixingtui.c L31  $N左足倏地弹出，连环六腿，分踢$n的头部，胸部和裆部，正是一式「转世轮回」
+ruying-suixingtui.c L39  $N左足独立，右腿随身形反转横扫，一招「西天极乐」，踢向$n的$l
+ruying-suixingtui.c L47  $N跃起在半空，双足带起无数劲风，一式「佛祖慈悲」迅捷无伦地卷向$n
+sanfen-jianshu.c L6  $N面露微笑，手中$w一抖，剑光暴长，洒向$n的$l
+sanfen-jianshu.c L15  $N身形突闪，剑招陡变，手中$w从一个绝想不到的方位斜刺向$n的$l
+sanfen-jianshu.c L24  $N暴退数尺，低首抚剑，随后手中$w骤然穿上，刺向$n的$l
+sanfen-jianshu.c L33  $N身形一晃，疾掠而上，一招「神驼骏足」，手中$w龙吟一声，对准$n的$l连递数剑
+sanfen-jianshu.c L42  $N神色微变，一招「风卷长草」，剑招顿时变得凌厉无比，手中$w如匹链般洒向$n的$l
+sanfen-jianshu.c L51  $N缓缓低首，接着一招「举火燎天」，手中$w中宫直进，迅捷无比地往$n的$l刺去
+sanfen-jianshu.c L60  $N矮身侧步，一招「大漠孤烟」，手中$w反手疾挑而出，“唰”的一声往$n的$l刺去
+sanfen-jianshu.c L69  $N蓦地疾退一步，又冲前三步，一招「平沙落雁」，手中$w化为一道弧光往$n的$l刺去
+sanfen-jianshu.c L78  $N纵身跃起，一招「雪中奇莲」，不见踪影，接着却又从半空中穿下，$w直逼$n的$l
+sanfen-jianshu.c L87  $N一招「千里流沙」，手中$w遥指苍空，猛然划出一个叉字，往$n的$l刺去
+sanfen-jianshu.c L96  $N一招「冰河倒泻」，左手虚击，右手$w猛的自下方挑起，激起一股劲风反挑$n的$l
+sanhua-zhang.c L6  $N合掌抱球，一式「春深芳草尽」，双掌变幻吞吐，缓缓推向$n的$l
+sanhua-zhang.c L15  $N五指绽开，一式「夏闲独兰馨」，左右掌穿插翻飞，疾向$n的$l拍去
+sanhua-zhang.c L24  $N使一式「秋酣菊霜清」，左掌虚托，右掌乍伸乍合，猛地插往$n的$l
+sanhua-zhang.c L33  $N双掌血红，一式「冬卧听梅吟」，幻成漫天梅花朵朵，雨点般向$n击去
+sanwu-shou.c L50  $N运气于腕，一招「风卷残云」，手中$w像一根铜棍般直击向$n
+sanwu-shou.c L60  $N单臂一挥，一招「欲擒故纵」，手中$w直击向$n腰肋
+sanwu-shou.c L70  $N高高跃起，一招「无影无踪」，手中$w笔直向$n当头罩下
+sanyin-shou.c L5  在呼呼风声中，$N使一招「阴风怒号」，双手如钩如戢，插向$n的$l
+sanyin-shou.c L15  $N身形一跃，费神扑上，使出一招「断筋折骨」，右手直直抓向$n的$l
+sanyin-shou.c L25  $N双手平伸，十指微微上下抖动，一招「伤肝破胆」打向$n的$l
+sanyin-shou.c L35  $N使出一招「噬神摄精」，悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+sanyin-shou.c L45  $N双手平提胸前，左手护住面门，一招「虐目贯耳」右手推向$n的$l
+sanyin-shou.c L55  $N使出「穿心透骨」，低喝一声，双手化掌为爪，一前一后抓向$n的$l
+sanyin-shou.c L65  $N右腿斜插$n二腿之间，一招「五马分尸」，上手取目，下手反勾$n的裆部
+sanyin-shou.c L75  $N使出「搜魂摄魄」，双爪如狂风骤雨般对准$n的$l连续抓出
+sanyin-wugongzhao.c L6  $N爪现青白，骨结隆起，自上而下撕扯$n的$l
+sanyin-wugongzhao.c L12  $N双手忽隐忽现，爪爪鬼魅般抓向$n的$l
+sanyin-wugongzhao.c L19  $N身形围$n一转，爪影纵横毫不留情对着$n的$l抓下
+sanyin-wugongzhao.c L26  $N一声怪叫，一爪横出直击$n的$l
+sanyin-wugongzhao.c L34  $N两眼邪光闪动，身子飘飘忽忽，抽身探出一爪猛然击向$n的$l
+shangjia-dao.c L4  $N脚踏八卦方位，手中$w横推，由上至下向$n砍去
+shangjia-dao.c L13  $N刀锋自下而上划了个半弧，$w一提一收，平刃挥向$n的颈部
+shangjia-dao.c L22  $N脚踏八卦方位，斜步上前，将$w舞得如白雾一般压向$n
+shangjia-dao.c L31  $N转“嵌”位至“易”位，$w缓缓的斜着向$n推去
+shangjia-dao.c L40  $N手拖$w，转身跃起，一道白光射向$n的胸口
+shangjia-dao.c L49  $N挥舞$w，上劈下撩，左挡右开，齐齐罩向$n
+shangjia-dao.c L58  $N左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+shangqing-jian.c L4  $N使一式「蜃楼铃声」，手中$w疾挥而下，幻出一道孤光刺向$n的$l
+shangqing-jian.c L14  $N错步上前，一招「紫气氤氲」，剑意若有若无，$w淡淡刺向$n的$l
+shangqing-jian.c L24  $N一式「域外来云」，纵身飘开数尺，又猛地错步上前，手中$w疾刺$n的$l
+shangqing-jian.c L34  $N纵身轻轻跃起，一式「清风拂冈」，剑光如雨点般的洒向$n
+shangqing-jian.c L44  $N手中$w剑芒吞吐，挥洒而出，一式「浊清一潭」，对准$n的$l直直刺出
+shangqing-jian.c L54  $N大喝一声，$w逼出丈许剑芒刺向$n，正是一式「朝拜金顶」，疾刺$n的$l
+shaolin-jiuyang.c L4  $N飞身一跃而起，身法陡然加快，朝着$n$l快速攻出数十拳
+shaolin-jiuyang.c L8  $N沉身运气，一拳击向$n，刹那间，$N全身竟浮现出一道金光
+shaolin-quan.c L4  只见$N飞身一纵，一招「撞钟势」凌空一拳打向$n的$l
+shaolin-quan.c L11  $N步履一沉，左拳拉开，右拳带风，一招「罗汉伏虎」势不可挡地击向$n$l
+shaolin-quan.c L18  只见$N拉开架式，一招「踏波行」使得虎虎有风。底下却飞起一脚踢向$n$l
+shaolin-quan.c L25  $N一个转身，左掌护胸，右掌使了个「闯少林」往$n当头一拳
+shaolin-quan.c L32  只见$N拉开架式，一招「折转东来」使得虎虎有风，数只手掌一齐击向$n的$l
+shaolin-quan.c L39  $N一个转身，左掌护胸，右掌使了个「偏花七星」往$n当头拂过
+shaolin-tantui.c L11  $N使出「采刁踢」，左手以采刁手由上向前勾落，同时，左腿以勾腿式向$n$l勾踢而出
+shaolin-tantui.c L18  $N将身体重心移至左脚，使右脚离地蓄劲，一招「套步踢」，右腿以勾腿式由上向前勾落
+shaolin-tantui.c L25  $N右手化掌，向前直采而出，使出「翻身拦打」，右脚原地跺步，使身体转向$n踢出
+shaolin-tantui.c L32  $N收左手，右手原地向前架采而出，右脚顺势向$n$l直踢，正是一式「进步架打」
+shaolin-tantui.c L39  $N将重心放至右脚，使左脚放虚，一招「回步冲捶」，向左原地转回，膝盖顺势抵向$n$l
+shaolin-tantui.c L46  $N左掌向前直撑，封住底盘，一式「托按侧蹬」，右腿转身以反蹬腿向$n蹬出
+shaolin-tantui.c L53  $N一招「采刁撑腿」，左掌护住右腕不动，右手原地向外翻手抓采，接著左脚前踢$n
+shaolin-tantui.c L60  $N左掌原地回圈，向前封出，一招「扭步挟肘」，右脚猛然拖进，向$n下盘猛踢三脚
+shaolin-tantui.c L67  $N双手化十字手，交叉於胸前，使出「并步迎抄」，双腿一跃，并踢$n$l
+shaolin-tantui.c L74  $N跟着又是一招「并步迎抄」，十字手顺势向上双抄後，双腿凌空再次踢向$n
+shedao-qigong.c L5  $N使一招「仙鹤梳翎」手中$w一提，插向$n的$l
+shedao-qigong.c L12  $N使出「灵蛇出洞」，身形微弓，手中$w倏的向$n的$l戳去
+shedao-qigong.c L21  $N身子微曲，左足反踢，乘势转身，使一招「贵妃回眸」，右手$w已戳向$n$l
+shedao-qigong.c L30  $N使一式「飞燕回翔」，背对着$n，右足一勾，顺势在$w上一点，$w陡然向自己咽喉疾射，接着$N身子往下一缩，$w掠过其咽喉，急奔$n急射而来
+shedao-qigong.c L38  $N忽的在地上一个筋斗，使一招「小怜横陈」，从$n胯下钻过，手中$w直击$n
+shedao-qigong.c L47  $N大吼一声，使一招「子胥举鼎」，反手擒拿$n极泉要穴，欲将$n摔倒在地
+shedao-qigong.c L56  $N双腿一缩，似欲跪拜，一招「鲁达拨柳」左手抓向$n右脚足踝，右手$w直击$n小腹
+shedao-qigong.c L65  $N突然一个倒翻筋斗，一招「狄青降龙」，双腿一分，跨在肩头，双掌直击$n
+shedu-qiqiao.c L5  $N左指挥出，一式「青蛇挺身」，削向$n的掌缘
+shedu-qiqiao.c L12  $N全身之力聚于一指，一式「银蛇吐信」，指向$n的胸前
+shedu-qiqiao.c L20  $N左掌贴于神道穴，右手一式「金蛇摆尾」，向$n的$l划过
+shedu-qiqiao.c L28  $N双目怒视，一式「蝮蛇捕食」，双指拂向$n的额、颈、肩、臂、胸、背
+shedu-qiqiao.c L36  $N一式「待机而行」，左掌掌心向外，右指蓄势点向$n的$l
+shedu-qiqiao.c L44  $N右手伸出，十指叉开，一式「猛蛇出洞」，小指拂向$n的太渊穴
+shedu-qiqiao.c L52  $N双迸出无数道劲气，一式「千蛇缠身」射向$n的全身
+shenfeng-bian.c L10  $N双手合什，内力灌注, 一式「未牧」，腰间$w似有灵性，笔直的刺向$n的$l
+shenfeng-bian.c L14  $N沉肩滑步，手中$w一抖，一式「初调」，迅捷无比地分打左右两侧，$n顿时左右支绌，慌了手脚
+shenfeng-bian.c L18  $N将内力注入$w，蓦地使出一式「受制」，$w矫夭飞舞，直如神龙破空一般抽向$n
+shenfeng-bian.c L22  $N一声清啸，手中$w一招「回首」，划出漫天鞭影铺天盖地地向$n卷来，势道猛烈之极
+shenfeng-bian.c L26  $N急速旋绕手中$w，一式「驯服」，挥出无数旋转气流向$n逼去
+shenfeng-bian.c L30  $N身体凌空飞起，右手大力挥出$w，一式「无碍」，一股排山倒海的鞭风直击向$n
+shenfeng-bian.c L34  $N面露微笑跨前一步，右手$w轻扬，使出一式「任运」，鞭势平和中正，不带丝毫霸气
+shenfeng-bian.c L38  $N向前急进，双手握住$w，缓缓使出一式「相望」，鞭势沉稳, 一股劲风破空而起
+shenfeng-bian.c L42  $N狂舞手中$w，一式「独照」，鞭若蛟龙, 盘旋飞舞
+shenfeng-bian.c L46  $N身体螺旋飞舞，手中$w突然挥出，使出一式「双泯」，鞭势犹如雨中闪电,气势惊人
+shenghuo-ling.c L36  $N忽地放手，手中那柄$w尾端向上弹起，直奔$n手腕。
+shenlong-baiwei.c L5  $N左掌护胸，右掌使一招「神龙摆尾」晃动着击向$n的$l
+shenlong-bashi.c L5  $N使一招「疏影横斜」，左手轻轻一抹，向$n的$l拍去
+shenlong-bashi.c L13  $N鼓气大喝，双掌使一招「五丁开山」，推向$n的$l
+shenlong-bashi.c L22  $N顺势使一招「风行草偃」，移肩转身，左掌护面，右掌直击$n
+shenlong-bashi.c L32  $N退后几步，突然反手一掌，一招「神龙摆尾」，无比怪异地击向$n
+shenlong-bashi.c L42  $N使一式「风卷残云」，全身飞速旋转，双掌一前一后，猛地拍向$n的胸口
+shenlong-bashi.c L52  $N忽的使出「乾坤倒旋」，以手支地，双腿翻飞踢向$n
+shenlong-bashi.c L62  $N大吼一声，使出「同归于尽」，不顾一切般扑向$n
+shenlong-bashi.c L72  $N深吸一口气，身体涨成球状，猛然流星赶月般直撞向$n
+shenmen-jian.c L5  $N身形斜飞，手中$w轻轻点向$n的腕部
+shenmen-jian.c L12  $N长跃而起，$w猛然下刺，直打$n腕部的神门穴
+shenmen-jian.c L19  $N手中$w自上而下反刺，模拟冰轮横空、清光铺地的光景
+shenmen-jian.c L27  $N手中$w颤动来回挥削，只晃得$n眼花缭乱，浑不知从何攻来
+shenmen-jian.c L35  $N手中$w由内自外一刺，左手虚击，身形一晃，$w已搭在$n腕部
+shenmen-jian.c L43  $N左掌横摆胸前，右手中$w轻轻挥拂，直取$n的神门要穴
+shenmen-jian.c L51  $N手中$w中宫直入，携着强大的劲道攻向$n的$l
+shennong-zhang.c L7  $N微一躬身，一招「混沌初开」，$w带着刺耳的吱吱声，擦地扫向$n的脚踝
+shennong-zhang.c L17  $N一招「后羿射日」，右手托住杖端，左掌居中一击，令其凭惯性倒向$n的肩头
+shennong-zhang.c L27  $N一招「夸父赶日」，飞身一跃而起，$w挥舞转动不停，逼得$n左闪右避，狼狈不堪
+shennong-zhang.c L37  $N一招「莫邪奠剑」，手中$w斜指苍天，呆呆地盯了一会，突然猛地一杖刺向$n的$l
+shennong-zhang.c L47  $N高举$w，猛然一声暴喝，杖端遥指$n，一招「大禹治水」，携着呼啸声贯向$n
+shennong-zhang.c L57  $N一招「伏羲披靡」，身形一展，持杖狂挥，$w全力一击拦腰向$n劈去
+shennong-zhang.c L67  $N面色庄严，一招「轩辕帝威」，端持$w，陡然间身形一晃，疾风般一杖凌空攻向$n而去
+shennong-zhang.c L77  $N一招「化蛇易龙」，单手持杖，力注于腕，待$n攻来， $w猛地弹射而起，击向$n
+shennong-zhang.c L87  $N一招「女娲补天」，猛然一个翻滚拔地而起，高举$w凌空打向$n的头部
+shennong-zhang.c L97  $N一招「蚩尤戮血」，身不动，脚不移，$w却晃动不定，不偏不倚地倒插向$n的要穴
+shennong-zhang.c L107  $N高举$w，一招「盘古开天」，身形如鬼魅般飘出，对准$n的天灵盖一杖打下
+shennong-zhang.c L117  $N一招「神农百草」，单腿独立，$w舞成千百根相似，根根砸向$n全身各处要害
+shenzhang-bada.c L6  $N一招「横云断峰」左掌佯攻，右掌蓄势击向$n的$l
+shenzhang-bada.c L16  $N飞身上前，双掌同时击出，一招「三羊开泰」，将$n笼罩于掌风之中
+shenzhang-bada.c L26  $N一招「跨虎登山」，左掌长驱直进，迅雷般拍向$n的$l
+shenzhang-bada.c L36  $N一招「龙跃深渊」，后退了一步，随后身形往后一个倒纵，右掌凌空拍向$n的$l
+shenzhang-bada.c L46  $N一招「雁落平沙」，身体半蹲，双掌一扫，两道劲风击向$n的下盘
+shenzhang-bada.c L56  $N一个转身，一招「玄鸟划抄」，右掌连拍，掌风分三路击向$n
+shenzhang-bada.c L66  $N纵身而上，一招「盘龙绕步」，左掌一圈，右掌随即直拍向$n的胸口
+shenzhang-bada.c L76  $N身体旋转起来，一招「威镇八方」，幻出无数掌影，同时击向$n
+shenzhaojing.c L15  $N倏然跃近，击出一拳，这一拳无声无影，去势快极，向$n的胸口打去
+shenzhaojing.c L23  $N丝毫不动声色，右掌平伸，左掌运起神照经神功的劲力，呼的一声拍向$n
+shenzhaojing.c L31  $N身形微微一展，已然游走至$n跟前，陡然间双掌齐施，向$n猛拍而去
+shenzhaojing.c L39  $N退后一步，双掌回收，凌空划出一个圆圈，顿时一股澎湃的气劲直涌$n而出
+shicheng-liulong.c L4  $N双掌立起，使出「时乘六龙」向$n连砍六下
+shigu-bifa.c L4  $N一招「指点江山」，手中$w疾点向$n的期门穴
+shigu-bifa.c L14  $N吐气开声一招「银钩铁划」，$w如灵蛇吞吐，向$n白海穴戳去
+shigu-bifa.c L24  $N向前跨上一步，混身充满战意，手中$w使出「银瓶乍破」，疾点$n的地仓穴
+shigu-bifa.c L34  $N手中的$w自左而右地一晃，使出「铁骑突出」带着呼呼风声横打$n的章门穴
+shigu-bifa.c L44  $N飞身跃起，一式「龙耀九霄」，卷起漫天笔影，$w向$n电射而去
+shigu-bifa.c L54  $N凝气守中，$w逼出尺许雪亮笔锋，挥出「灵台观景」，一笔快似一笔地攻向$n
+shigu-bifa.c L64  $N使出一招「遥拜玉虚」挺笔中宫直进，笔尖颤动，中途忽然转而向上变幻无方
+shigu-bifa.c L74  $N侧身斜刺一笔，一招「天音萧煞」卷带着呼呼笔风，将$n包围紧裹
+shilin-jian.c L5  $N手中$w发出“嗖嗖”两声，$w斜刺$n$l，正是一招「书声朗朗」
+shilin-jian.c L15  $N$w忽转，竟向$n的$l刺去，一式「岁岁青苍」已然使出
+shilin-jian.c L26  $N手中$w连续刺出三剑「剑出三生」，分向$n的面门，咽喉，和$l刺去
+shilin-jian.c L37  $N轻啸一声，一招「铺天盖地」，$w挽出一个剑花，剑光四射，洒向$n
+shilin-jian.c L48  $N凝神聚气，猛然一剑刺出，不偏不倚，一招「石廪书声」直指$n$l
+shiying-lianhuan.c L4  $N手中$w斜指，一招「回身诛杀势」，反身一顿，一刀向$n的$l撩去
+shiying-lianhuan.c L14  $N一招「临图现匕势」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+shiying-lianhuan.c L24  $N展身虚步，提腰跃落，一招「下步劈山势」，刀锋一卷，拦腰斩向$n
+shiying-lianhuan.c L34  $N一招「戮妖降魔势」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+shiying-lianhuan.c L44  $N手中$w一沉，一招「破玉穿梭势」，双手持刃拦腰反切，砍向$n的胸口
+shiying-lianhuan.c L54  $N挥舞$w，使出一招「抱月藏刀势」，上劈下撩，左挡右开，齐齐罩向$n
+shiying-lianhuan.c L64  $N一招「寒星凸起势」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+shiying-lianhuan.c L74  $N盘身驻地，一招「翻天弑穹势」，挥出一片流光般的刀影，向$n的全身涌去
+shiying-lianhuan.c L84  $N回首施出一招「十二转破神势」，$w顿时卷起无数闪耀的刀芒笼罩$n全身
+shou-yin.c L8  $N使出一招「莲花合掌印」，双掌做锥，直直刺向$n的前胸
+shou-yin.c L17  $N使出一招「合掌观音印」，飞身跃起，双手如勾，抓向$n的$l
+shou-yin.c L26  $N使出一招「准提佛母印」，运力于指，直取$n的$l
+shou-yin.c L35  $N使出一招「红阎婆罗印」，怒吼一声，一掌当头拍向$n的$l
+shou-yin.c L44  $N使出一招「药师佛根本印」，猛冲向前，掌刀如游龙般砍向$n
+shou-yin.c L53  $N使出一招「威德金刚印」，伏身疾进，双掌自下扫向$n的$l
+shuanglong-qushui.c L4  $N身形滑动，双掌使一招「双龙取水」一前一后按向$n的$l
+shunv-jian.c L9  $N娇喝一声，手中$w剑光暴涨，指向$n$l
+shunv-jian.c L18  $N手中$w反转斜刺，剑法柔中带刚，指向$n$l
+shunv-jian.c L27  $N一声娇斥，剑势陡快，手中$w斩向$n
+shunv-jian.c L36  $N腰姿一摆，剑光突现，手中$w一退反进，刺向$n$l
+siji-jianfa.c L4  $N使一式「春暖花开」，手中$w由左至右横扫向向$n的$l
+siji-jianfa.c L12  $N踏上一步，「夏日炎炎」，手中$w盘旋飞舞出一道剑光刺向$n的$l
+siji-jianfa.c L20  $N手中$w一抖，一招「秋风萧瑟」，斜斜一剑反腕撩出，攻向$n的$l
+siji-jianfa.c L28  $N手中$w连绕数个大圈，一式「冬掣寒星」，一道剑光飞向$n的$l
+sixiang-zhang.c L4  $N划身错步，一式「逆流捧沙」，双掌内拢外托，攻向$n的左肩
+sixiang-zhang.c L14  $N一式「雷洞霹雳」，双掌以迅雷不及掩耳之势，劈向$n的两额太阳穴
+sixiang-zhang.c L24  $N使一式「摘星换斗」，劲气弥漫，双掌如轮，一环环向$n的后背斫去
+sixiang-zhang.c L34  $N一式「梵心降魔」，双掌似让非让，似顶非顶，气浪如急流般使$n陷身其中
+songfeng-jian.c L6  $N纵身跃起手中$w轻挥，一招「苍松迎客」，斩向$n后颈
+songfeng-jian.c L16  $N手中$w连话三个弧形，一招「松针万丈」，向$n的右臂齐肩斩落
+songfeng-jian.c L26  $N轻吁一声，飞身一跃而起，一招「风卷残云」，连续向$n刺出数剑
+songfeng-jian.c L36  $N仰天一声清啸，斜行向前，一招「鸿飞冥冥」，$w横削直击，击向$n的$l
+songshan-jian.c L5  $N手中$w忽地斜刺，嗡嗡作响，直指$n$l
+songshan-jian.c L12  $N手中$w反转，踏步向前，一剑刺向$n$l
+songshan-jian.c L20  寒光闪过，$N怒喝一声，飞身跃起，$w嗡嗡两声，已到$n$l
+songshan-jian.c L28  $N手中$w化出一道弧线，紧接着剑势收回，却平平一剑刺向$n$l
+songshan-jian.c L36  $N不慌不忙，猛地手中$w连续刺出，快如闪电，直指$n$l
+songshan-quan.c L5  $N使一招「力破千军」，左手斜出，一拳向$n的$l打去
+songshan-quan.c L13  $N使一招「天下大乱」，右手挥出，劈向$n的$l
+songshan-quan.c L21  $N双手回撤，忽地反转，一式「风吹群山」，击向$n的$l
+songshan-quan.c L29  $N双手分开，左右齐出，一招「鹰击长空」，分击$n的面门和$l
+songshan-quan.c L37  $N单脚踏出，屈身向前，一式「不卑不亢」，击向$n$l
+songshan-quan.c L45  $N双手猛然回收，突然右拳直出，一式「天外飞仙」向$n的$l打去
+songshan-quan.c L53  $N快步向前，一招「猛龙过江」，左拳直击$n$l
+songshan-quan.c L61  $N拳风凌厉，拳速猛然变快，一式「天下无敌」双拳已到$n$l
+songshan-zhang.c L5  $N使一招「滚滚长江」，左手斜出，一掌向$n的$l打去
+songshan-zhang.c L13  $N使一招「大江东去」，右手挥出，劈向$n的$l
+songshan-zhang.c L21  $N双手回撤，忽地反转，一式「天日无华」，击向$n的$l
+songshan-zhang.c L29  $N双手分开，左右齐出，一招「水火不容」，分击$n的面门和$l
+songshan-zhang.c L37  $N单脚踏出，屈身向前，一式「连绵不绝」，击向$n$l
+songshan-zhang.c L45  $N双手猛然回收，突然右掌直出，一式「漫天花雨」向$n的$l打去
+songshan-zhang.c L53  $N快步向前，一招「阳光娇子」，左掌直击$n$l
+songshan-zhang.c L61  $N掌风凌厉，掌速猛然变快，一式「会心一击」双掌已到$n$l
+songyang-zhang.c L4  $N一式「攀阳手」，左手带风，右手拍向$n的$l
+songyang-zhang.c L14  $N右手微台，直出向前，一式「拂月掌」，疾向$n的$l击去
+songyang-zhang.c L24  $N使一式「逆风式」，左掌微拂，右掌顺势而进，猛地插往$n的$l
+songyang-zhang.c L34  $N双掌隐隐泛出青气，一式「风云手」，掌风激劲，雨点般向$n击去
+songyang-zhang.c L44  $N双掌不断反转，使出一式「折手式」，双掌并拢，笔直地向$n的$l袭去
+songyang-zhang.c L54  $N身形一变，使一式「齐掌式」，双掌带着萧刹的劲气，猛地击往$n的$l
+songyang-zhang.c L64  $N使一式「紫烟手」，双掌如梦似幻，同时向$n的$l击去
+songyang-zhang.c L74  $N一式「流水式」，身法忽变，似流云飘忽，不觉已击到$n的$l上
+songyang-zhang.c L84  $N突地一招「天雷手」，双掌挟着一阵风雷之势，猛地劈往$n的$l
+sougu-yingzhua.c L7  $N全身拔地而起，半空中一个筋斗，一式「鹰飞式」，迅猛地抓向$n的$l
+sougu-yingzhua.c L17  $N单腿直立，双臂平伸，一式「雄鹰式」，双爪一前一后拢向$n的$l
+sougu-yingzhua.c L27  $N一式「锁骨爪」，全身向斜里平飞，右腿一绷，双爪搭向$n的肩头
+sougu-yingzhua.c L37  $N双爪交错上举，使一式「夺魂勾」，一拔身，分别袭向$n左右腋空门
+sougu-yingzhua.c L47  $N全身滚动上前，一式「神鹰式」，右爪突出，鬼魅般抓向$n的胸口
+sougu-yingzhua.c L57  $N伏地滑行，一式「血鹰爪」，上手袭向膻中大穴，下手反抓$n的裆部
+sougu.c L6  $N双臂一拢，左爪直攻$n下盘，右爪却挟风雷之势推向$n腰间，一虚一实，正是一招「推爪式」
+sougu.c L14  $N身形陡起，如雄鹰击日般“倏”地从$n头顶越过，使一招「盖爪式」双爪疾向$n脑后击下
+sougu.c L22  $N就地一滚，突然到了$n身前，使一招「掏爪式」，右爪直奔$n小腹
+sougu.c L30  $N左爪护胸，右爪凝劲后发，一招「托爪式」，缓缓托向$n的$l
+sougu.c L38  $N身形诡异，疾速前扑，使一招「撩爪式」，直撩$n裆部
+sougu.c L46  $N身形飘忽，陡然转到$n身后，一招「锁爪式」，双爪直向$n咽喉插下
+sougu.c L54  $N一声厉啸，身形拔起，使出「千爪式」，由半空盘旋下击，$n顿觉漫天爪影，罩向全身死穴
+sun-finger.c L11  $N右手食指微点，出招「晓天初阳」，一股雄浑的一阳指力射向$n，出手沉稳，招数正大
+sun-finger.c L22  $N一指「日出霞光」，激出的一股罡气涌向$n，看似是温淳平和，但沛然浑厚，无可与抗
+sun-finger.c L33  忽听嗤嗤轻响，一股柔和的气流自$N手指涌出，正是一招「阳春暖融」，缓缓点向$n$l
+sun-finger.c L44  $N一步跨到$n身后，又如闪电般跃回，一式「鲁阳返日」，右手食指疾出，指向$n的$l
+sun-finger.c L55  $N左手轻扬，右手食指挟着雄浑内力疾点$n的$l，招式光明坦荡，正是一式「阳春白雪」
+sun-finger.c L66  $N身影飘起，一式「阳钩挥天」，身形自上而下闪出，右手猛然劲点向$n的$l
+sun-finger.c L77  $N踏前一步，伸指凌空轻轻一点，$n只觉气息一紧，已被「赤日焦阳」的刚阳气劲触到$l
+sun-finger.c L88  $N衣袖轻摆，罡阳柔气从袖底挥出，涌向$n的$l，正是玄功若神的一招「晓阳云暖」
+sun-finger.c L99  $N面带微笑，伸出右食指，缓缓点向$n胸口，这招「暮云映日」劲气弥漫，却无丝毫破空之声
+sun-finger.c L110  $N左掌斜削，突然间变掌为指，嗤的一声响，一式「丹凤朝阳」，使出一阳指力，疾点$n的$l
+sun-finger.c L121  只见$N食指微屈，一指「九天乾阳」点出，气象森严，雍容肃穆，于威猛之中不脱王者风度
+sun-finger.c L132  $N头顶白气氤氲，渐聚渐浓，便似蒸笼一般，食指伸出，一式「三阳开泰」按向$n$l
+sun-finger.c L147  $N嘴角轻笑，提$w平胸，看准时机一杖挥出，激起呼呼风声，迅猛无比地直插$n$l
+sun-finger.c L154  $N左手捏个杖诀，右腕传动，将一阳指神功化于$w之上，出杖凝重，平平正正地打向$n
+sun-finger.c L161  只见$N屏息凝神，脚步沉着，杖走刀势，一式横劈，砍向$n$l，招式威猛正大
+sun-finger.c L168  $N脚下步法微变，身随杖走，端凝自重，极飘逸的一杖向$n击出，轻灵中却也不失王者气象
+sun-finger.c L175  $N平推一杖，手中的$w看似渐渐沉重，使动时略比先前滞涩，但实是举轻若重，威猛之极
+sunze-youfu.c L4  $N使出「损则有孚」，双掌软绵绵地拍向$n的$l
+suohou-gong.c L4  $N一声暴喝，双手如钩如戢，插向$n的$l
+suohou-gong.c L13  $N身形一跃，直扑而上，右手直直抓向$n的$l
+suohou-gong.c L22  $N双手平伸，十指微微上下抖动，奋力抓向$n的$l
+suohou-gong.c L31  $N悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+suohou-gong.c L40  $N双手平提胸前，左手护住面门，右手陡然抓向$n的$l
+suohou-gong.c L49  $N低喝一声，双手化掌为爪，一前一后抓向$n的$l
+suohou-gong.c L58  $N右腿斜插$n二腿之间，上手取目，下手直勾$n的喉部
+suohou-gong.c L67  $N狂喝一声，双爪如狂风骤雨般对准$n的$l连续抓出
+suoming-zhang.c L4  $N微一躬身，使出「修罗索命」，$w携带着刺耳风声，擦地扫向$n的脚踝
+suoming-zhang.c L12  $N右手托住杖端，一招「招魂悼魄」居中一击，令其凭惯性倒向$n的肩头
+suoming-zhang.c L20  $N一声狂喝，施一招「判官翻簿」，举起$w地满地乱敲，铺天盖地袭向$n
+suoming-zhang.c L28  $N飞身跃起，一招「吊客临门」，身下$w往横里直打而出，挥向$n的裆部
+suoming-zhang.c L37  $N高举$w施展「无常抖索」，身形如鬼魅般飘出，对准$n的天灵盖一杖打下
+suoming-zhang.c L45  $N双眼发红，一招「百鬼恸哭」，将手中$w舞成千百根相似，击向$n全身各处要害
+suqin-beijian.c L6  $N纵身跃起手中$w轻挥，一招「礼贤下士」，斩向$n后颈
+suqin-beijian.c L16  $N手中$w连话三个弧形，一招「完壁归赵」，向$n的右臂齐肩斩落
+suqin-beijian.c L26  $N轻吁一声，飞身一跃而起，一招「卧薪尝胆」，连续向$n刺出数剑
+suqin-beijian.c L36  $N仰天长啸，斜行向前，一招「五岳为轻」，$w横削直击，击向$n的$l
+suxin-jian.c L5  $N一招「雁行斜击」，身形斜飞，手中$w轻轻点向$n的$l
+suxin-jian.c L13  $N长跃而起，「白虹经天」，$w猛然下刺
+suxin-jian.c L21  $N使出「浪迹天涯」，挥剑直劈，威不可当
+suxin-jian.c L30  $N使「花前月下」一招自上而下搏击，模拟冰轮横空、清光铺地的光景
+suxin-jian.c L39  $N手中$w颤动，如鲜花招展来回挥削，只晃得$n眼花缭乱，浑不知从何攻来
+suxin-jian.c L48  $N使出「清饮小酌」剑柄提起，剑尖下指，有如提壶斟酒，直挥$n的$l
+suxin-jian.c L57  $N手中$w由内自外一刺，左手如斟茶壶，使出「扫雪烹茶」来
+suxin-jian.c L66  $N左掌横摆胸前，右手中$w轻轻挥拂，却是一招「抚琴按箫」
+suxin-jian.c L75  $N一招「松下对弈」，$w自右向左挥一个大弧，刺向$n的$l
+suxin-jian.c L84  $N左手如拂五弦，竟以掌为剑攻向$n，却是一招「池边调鹤」
+suxin-jian.c L93  $N一招「柳絮风飘」，$w轻灵地划出几个圆弧，向$n的$l挥去
+suxin-jian.c L102  $N一招「小园艺菊」，手中$w迅疾向$n的下盘连点三点
+suxin-jian.c L111  $N使出「西窗夜话」，手中$w中宫直入，攻向$n的$l
+suxin-jian.c L120  $N脚下左高右低，一招「柳荫联句」，$w在空中化成一道光环，急攻$n
+suxin-jian.c L129  $N手中$w由下而上卷起，犹如打起竹帘一般，却是「竹帘临池」
+suxin-jian.c L138  $N做搭弓射箭状，一招「木兰射雁」，右手$w直刺$n的$l
+suxin-jian.c L147  $N左手剑诀一领，右手$w平平刺向$n的$l，是一招「双蝶迷回」
+suxin-jian.c L156  $N手中$w合身疾刺，一招「孤云出岫」，直指$n的$l
+suxin-jian.c L165  $N一招「幽兰空谷」，$w看似随意地一挥，从$n不可思议的角度攻入
+suxin-jian.c L174  $N使出「茶花满路」，一时间空中尽是$w的影子，令$n不知如何抵挡
+suxin-jian.c L183  $N一招「陌路采桑」，$w连点数点，疾刺$n的$l
+suxin-jian.c L192  $N突然盘蹲下来，一招「秋雨萧萧」，$w自下而上刺向$n
+suxin-jian.c L201  $N错开脚步，手中$w突然从自己的肋下刺出，却是一招「琴心剑胆」
+suxin-jian.c L210  $N犹如在水面滑行一般，一招「池塘秋夜」，平平地向$n的$l挥去
+suxin-jian.c L219  $N一招「皓腕玉镯」，手中$w刺点$n的手腕
+suxin-jian.c L228  $N一招「牡丹含泪」，$w绕出数个银圈，平平地向$n的$l卷去
+suxin-jian.c L237  $N左脚轻点地面，身形往前一扑，一招「芍药蕴珠」，$w向$n的$l刺去
+suxin-jian.c L246  $N一招「檐前飞燕」，身形跃起，手中$w扫向$n的$l
+suxin-jian.c L256  $N脸现黯然之色，随意一招「蒹葭苍苍」，$w刺向$n的$l
+taiji-dao.c L8  $N手中$w斜指，一招「停车问路」，反身一顿，一刀向$n的$l撩去
+taiji-dao.c L17  $N一招「童子挂画」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+taiji-dao.c L26  $N展身虚步，提腰跃落，一招「推窗望月」，刀锋一卷，拦腰斩向$n
+taiji-dao.c L35  $N一招「开门见山」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+taiji-dao.c L44  $N手中$w一沉，一招「临溪观鱼」，双手持刃拦腰反切，砍向$n的胸口
+taiji-dao.c L53  $N挥舞$w，使出一招「张弓望的」，上劈下撩，左挡右开，齐齐罩向$n
+taiji-dao.c L62  $N一招「风送轻舟」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+taiji-dao.c L71  $N盘身驻地，一招「川流不息」，挥出一片流光般的刀影，向$n的全身涌去
+taiji-jian.c L8  $N虚步提腰，一招「蜻蜓点水」，手中$w轻轻颤动，一剑剑点向$n的$l
+taiji-jian.c L15  $N向前跨上一步，左手剑诀，右手$w使出一式「指南针」直刺$n的$l
+taiji-jian.c L22  $N身形往右一挫，左手剑诀，右手$w使出一式「大魁星」刺向$n的$l
+taiji-jian.c L29  $N双膝下沉，右手$w使出一式「探海式」，由下而上疾刺$n的$l
+taiji-jian.c L36  $N一招「燕子掠波」，$w自上而下划出一个大弧，平平地向$n的$l挥去
+taiji-jian.c L43  $N上身往左侧一拧，一招「乌龙摆尾」，右手$w反手向$n的$l挥去
+taiji-jian.c L50  $N一招「右拦扫」，一招「左拦扫」，剑锋平指，一气呵成横扫$n的$l
+taiji-jian.c L57  $N左腿提膝，手中$w斜指，一招「宿鸟投林」刺向$n的$l
+taiji-jian.c L64  $N一招「青龙出水」，$w自下而上划出一个大弧，平平地挥向$n的$l
+taiji-jian.c L71  $N使出「三环套月」，$w划出三个圆圈，剑锋直出，绵绵不断划向$n的$l
+taiji-jian.c L78  $N一招「风卷荷叶」，$w轻灵地划出几个圆弧，迅速地向$n的$l挥去
+taiji-jian.c L85  $N一招「虎抱头」，$w划出一个左低右高的大弧，斜斜地斩向$n的$l
+taiji-jian.c L92  $N使出「狮子摇头」，$w由右向左划出一个大８字，将$n圈在其中
+taiji-jian.c L99  $N左脚踏实，右脚虚点，一招「仙人指路」，右手$w带着一团剑花，逼向$n的$l
+taiji-jian.c L106  $N轻轻跃起，一招「野马跳涧」，$w在半空中化为一圈银芒，落向$n的$l
+taiji-jian.c L114  $N两腿前箭后弓，一招「射雁式」，右手$w直刺$n的$l
+taiji-jian.c L122  $N一招「小魁星」，身形往左一挫，左手剑诀，右手$w平平地向$n的$l挥去
+taiji-jian.c L131  $N猱身扑上，一招「白猿献果」，手中$w斜斜地向$n的$l挥去
+taiji-jian.c L140  $N一招「迎风掸尘」，$w看似随意地一挥，$n却陡觉一股劲气迎面袭来。
+taiji-jian.c L149  $N一招「顺水推舟」，$w自上而下划出一个大弧，平平地向$n的$l挥去。
+taiji-jian.c L158  $N一招「流星赶月」，$w疾刺$n的$l
+taiji-jian.c L167  $N突然盘蹲下身来，一招「海底捞月」，$w自下而上地向$n的$l挥去
+taiji-jian.c L176  $N一招「挑帘式」，$w自下而上徐徐划出一个大弧，平平地向$n的$l挥去
+taiji-jian.c L185  $N一招「黄蜂入洞」，$w自上而下划出一个大弧，平平地向$n的$l挥去
+taiji-jian.c L194  $N一招「大鹏展翅」，身形跃起，右手$w刺向$n的$l
+taiji-jian.c L203  $N一招「车轮剑」，$w化作一片银盘，平平地向$n的$l卷去
+taiji-jian.c L212  $N左脚轻点地面，身形往前一扑，一招「天马行空」，$w向$n的$l挥去
+taiji-jian.c L221  $N一招「风扫梅花」，身体跃在半空，手中$w扫向$n的$l
+taiji-jian.c L230  $N一招「却步抽剑」，左脚跃步落地，$w回抽，反手勾向$n的$l
+taiji-jian.c L239  $N右腿半屈般蹲，一招「如封似闭」，剑尖虚指，转身撩向$n的$l
+taiji-jian.c L248  $N回身拧腰，右手虚抱，一招「拨云瞻日」，$w中宫直进，刺向$n的$l
+taiji-quan.c L8  $N使一招「揽雀尾」，双手划了个半圈，按向$n的$l
+taiji-quan.c L16  $N使一招「单鞭」，右手收置肋下，左手向外挥出，劈向$n的$l
+taiji-quan.c L24  $N左手回收，右手由钩变掌，由右向左，使一招「提手上式」，向$n的$l打去
+taiji-quan.c L32  $N双手划弧，右手向上，左手向下，使一招「白鹤亮翅」，分击$n的面门和$l
+taiji-quan.c L40  $N左手由胸前向下，身体微转，划了一个大圈，使一招「搂膝拗步」，击向$n的$l
+taiji-quan.c L48  $N左手由下上挑，右手内合，使一招「手挥琵琶」，向$n的$l打去
+taiji-quan.c L56  $N左手变掌横于胸前，右拳由肘下穿出，一招「肘底看锤」，锤向$n的$l
+taiji-quan.c L64  $N左脚前踏半步，右手使一招「海底针」，指由下向$n的$l戳去
+taiji-quan.c L72  $N招「闪通臂」，左脚一个弓箭步，右手上举向外撇出，向$n的$l挥去
+taiji-quan.c L80  $N两手由相对，转而向左上右下分别挥出，右手使一招「斜飞式」，挥向$n的$l
+taiji-quan.c L88  $N左手虚按，右手使一招「白蛇吐信」，向$n的$l插去
+taiji-quan.c L96  $N双手握拳，向前向后划弧，一招「双峰贯耳」打向$n的$l
+taiji-quan.c L104  $N左手虚划，右手一记「指裆锤」击向$n的裆部
+taiji-quan.c L112  $N施出「伏虎式」，右手击向$n的$l，左手攻向$n的裆部
+taiji-quan.c L120  $N由臂带手，在面前缓缓划过，使一招「云手」，挥向$n的$l
+taiji-quan.c L128  $N左腿收起，右手使一招「金鸡独立」，向$n的$l击去
+taiji-quan.c L136  $N右手由钩变掌，双手掌心向上，右掌向前推出一招「高探马」
+taiji-quan.c L144  $N右手使一式招「玉女穿梭」，扑身向$n的$l插去
+taiji-quan.c L152  $N右手经腹前经左肋向前撇出，使一招「反身撇锤」，向$n的$l锤去
+taiji-quan.c L160  $N左手虚按，右腿使一招「转身蹬腿」，向$n的$l踢去
+taiji-quan.c L168  $N左手向上划弧拦出，右手使一招「搬拦锤」，向$n的$l锤去
+taiji-quan.c L176  $N使一招「栽锤」，左手搂左膝，右手向下锤向$n的$l
+taiji-quan.c L184  $N双手先抱成球状，忽地分开右手上左手下，一招「野马分鬃」，向$n的$l和面门打去
+taiji-quan.c L192  $N左手由胸前向下，右臂微曲，使一招「抱虎归山」，向$n的$l推去
+taiji-quan.c L200  $N双手经下腹划弧交于胸前，成十字状，一式「十字手」，向$n的$l打去
+taiji-quan.c L208  $N左脚踏一个虚步，双手交叉成十字拳，一招「进步七星」，向$n的$l锤去
+taiji-quan.c L216  $N身体向后腾出，左手略直，右臂微曲，使一招「倒撵猴」，向$n的$l和面门打去
+taiji-quan.c L224  $N双手伸开，以腰为轴，整个上身划出一个大圆弧，一招「转身摆莲」，将$n浑身上下都笼罩在重重掌影之中
+taiji-quan.c L232  $N双手握拳，右手缓缓收至耳际，左手缓缓向前推出，拳意如箭，一招「弯弓射虎」，直奔$n心窝而去
+taiji-quan.c L240  $N双手在胸前翻掌，由腹部向前向上推出，一招「如封似闭」，一股劲风直逼$n
+taishan-sword.c L18  $N手中$w圈转，一招「峻岭横空」去势奇疾，无数剑光刺向$n的$l
+taixuan-gong.c L20  $N双手一举，一股劲气澎湃汹涌而来，逼得$n踉踉后退
+taixuan-gong.c L29  $N右手伸出，霎时一股气流激射而出袭向$n
+taixuan-gong.c L38  $N大喝一声，左掌一抖，顿时一股气流向$n脸上涌去
+taixuan-gong.c L47  $N猱身而上，全身真气暴发，双掌猛地拍向$n
+taixuan-gong.c L56  $N身法陡快，忽左忽又，突然间$N双掌连连拍出，数股太玄内劲已射向$n
+taixuan-gong.c L65  $N突然间左手一捺，封住$n退路，右手掌力汹涌而出
+taixuan-gong.c L77  $N攻势如虹，气势非凡，$w忽隐忽现，捉摸不定向$n慢慢攻去
+taixuan-gong.c L86  $N手中的$w龙吟不定，犹如长江滚滚而来，将$n笼罩
+taixuan-gong.c L95  $N卷起手中的$w，宛如翻江倒海直射向$n而去
+taixuan-gong.c L104  $N手中$w幻出一个个光环，顿时将$n团团包围
+taixuan-gong.c L113  $N飞身而起，手中$w犹如神龙般地卷向$n
+taixuan-gong.c L125  $N正欲施招，却又突然觉得好象忘记了招式，只好胡乱使出。
+tan-tui.c L4  $N左脚猛地飞起，一式「一步三环」，脚尖踢向$n的$l
+tan-tui.c L12  $N左脚顿地，右脚一式「三步九转」，猛地踹向$n的$l
+tan-tui.c L20  $N两臂舒张，右脚横踢，既猛且准，一式「十二连环」踢向$n
+tan-tui.c L28  $N突然跃起，双足连环圈转，一式「双打奇门」，攻向$n的全身
+tan-tui.c L36  $N双脚交叉踢起，一式「环变中盘」，脚脚不离$n的面门左右
+tan-tui.c L44  $N一个侧身，右脚自上而下「绳挂一条鞭」，照$n的面门直劈下来
+tan-tui.c L52  $N使一式「十字绕三尖」，双足忽前忽后，迅猛无及踹向$n的胸口
+tan-tui.c L60  $N开声吐气，大喝一声，一式「犀牛望月转回还」，双脚猛踢$n
+tanzhi-shentong.c L9  $N右指划了个半圈，一式「划天裂地」自上而下划向$n的全身
+tanzhi-shentong.c L18  $N左掌护胸，一招「我心悠悠」，右指欲举无力指向$n的额头
+tanzhi-shentong.c L27  $N双手齐出，一式「千夫所指」，顿时一道劲疾射$n的$l处
+tanzhi-shentong.c L36  $N仰天一叹，一招「弹指人生」，双手幻出重重指影，点向$n的$l
+tanzhi-shentong.c L45  $N一式「笑指天南」，左掌蓄式，右指弹出一缕指风点向$n的$l
+tanzhi-shentong.c L54  $N施展出一招「擎天一指」，蓄集全身力气，一指点向$n的$l
+taohua-zhangfa.c L13  $N突然纵身跃入半空，一式「落花无情」，双掌向下，疾扑$n的头顶
+taohua-zhangfa.c L20  $N伸出右手并拢食指中指，捻个剑决，一式「寻花探柳」，直指$n的中盘
+taohua-zhangfa.c L43  $N前后一揉，一式「寸草不生」，双掌推出一股阴柔之力袭向$n的$1
+taohua-zhangfa.c L59  $N使一式「天女散花」，双掌舞出无数圈劲气，一环环向$n的$l斫去
+tianchan-zhang.c L4  $N双手不住地忽伸忽缩，手臂关节喀喇声响，右掌一立，左掌啪的一下朝$n$l击去
+tianchan-zhang.c L13  $N身形挫动，风声虎虎，接着朝$n连发八掌，一掌快似一掌，一掌猛似一掌
+tianchan-zhang.c L22  $N攸地变爪为掌，身子不动，右臂陡长，潜运内力，一掌朝$n$l劈去
+tianchan-zhang.c L31  $N一声怪啸，形如飘风，左掌已如风行电挚般拍向$n，掌未到，风先至，迅猛已极
+tiangang-chenfa.c L5  $N向上跃起，一招「穹内繁星」，手中$w自下而上，击向$n的脸颊
+tiangang-chenfa.c L13  $N一招「星光夺目」，手中$w腾空一卷，直绕向$n的$l而去
+tiangang-chenfa.c L21  $N一招「摇光换位」，手中$w腾空一卷，一声脆响，猛地向$n劈头打下
+tiangang-chenfa.c L29  $N踏上一步，手中$w毫不停留，一招「七星聚月」，扫向$n的$l
+tiangang-chenfa.c L37  $N半空一招「北斗生采」，手中$w如游龙洗空，长凤戏羽，分点$n左右
+tiangang-chenfa.c L45  $N向前急进，手中$w圈转如虹，一招「朝拜天罡」，罩向$n前胸
+tiangang-zhi.c L36  $N一式「倒索攀山」，左手抽回，右手前探，戟指点向$n的$l
+tiangang-zhi.c L46  $N使一式「闪现雷鸣」，身影变幻不定地掠至$n身后，猛地拍向$n的$l
+tianjue-dao.c L5  $N手中$w忽地斜砍，嗡嗡作响，一式「天刀式」，袭向$n$l
+tianjue-dao.c L13  $N手中$w反转，踏步向前，一式「风刀式」，砍向$n$l
+tianjue-dao.c L22  $N怒喝一声，飞身跃起，一式「灭刀式」，$w嗡嗡两声，已到$n$l
+tianjue-dao.c L31  $N手中$w坐砍右劈，一式「平刀式」，平平挥向$n
+tianjue-dao.c L40  $N将$w横于胸前，猛地劈出，一式「绝刀式」，砍向$n$l
+tianlei-dao.c L4  $N手持$w一刀劈下，迅即无比，势不可当
+tianlei-dao.c L12  $N刀锋自下而上划了个半弧，$w忽深忽吐，刺向$n的颈部
+tianlei-dao.c L20  $N忽然将$w舞得天花乱坠，闪电般压向$n
+tianlei-dao.c L28  $N一横$w，刀锋像门板一样向$n推去，封住$n所有的退路
+tianlei-dao.c L36  $N转身跃起，手舞$w，身与刀进合做一道电光射向$n
+tianlei-dao.c L44  $N挥舞$w，乱砍乱杀，$w化作道道白光，上下翻飞罩向$n
+tianlei-dao.c L52  $N将$w使得毫无章法，不守半点规矩，偏生快得出奇，$w挟风声劈向$n的$l
+tianlei-dao.c L60  $N大喝一声，手中的$w就如长虹一般向$n直劈而下
+tianlong-jian.c L4  $N向前斜跨一步，一招「鲤跃龙门」，手中$w直刺$n的喉部
+tianlong-jian.c L13  $N错步上前，一招「神蛟初现」，剑意若有若无，$w淡淡地向$n的$l挥去
+tianlong-jian.c L22  $N一式「电破长空」，纵身飘开数尺，运发剑气，手中$w遥摇指向$n的$l
+tianlong-jian.c L31  $N纵身轻轻跃起，一式「天龙探爪」，剑光如水，一泻千里，洒向$n全身
+tianlong-jian.c L40  $N错步上前，一招「飞龙横空」，剑意若有若无，$w淡淡地向$n的$l挥去
+tianlong-jian.c L49  $N手中$w中宫直进，一式「龙翔凤舞」，无声无息地对准$n的$l刺出一剑
+tianlong-jian.c L58  $N手中$w一沉，一式「天外游龙」，剑势顿时无声无息地滑向$n$l而去
+tianlong-zhi.c L5  $N右手中指斜指而出，一招「天山指」已袭向$n$l
+tianlong-zhi.c L13  $N飞身而起，左手食指一伸，一式「六绝指」罩向$n要穴
+tianlong-zhi.c L23  $N化掌为指，右手无名指连连指出，一股气流袭向$n$l
+tianlong-zhi.c L33  $N纵身而起，双手成指一式「天龙式」猛地指向$n$l
+tianluo-diwang.c L6  $N左掌划一半圆，右掌划出另一半圆，呈合拢之势，疾拍$n的胸前大穴
+tianluo-diwang.c L15  $N左掌护胸，右拳凝劲后发，深吸一口气，缓缓推向$n的$l
+tianluo-diwang.c L24  $N纵身向前扑去，一下急冲疾缩，就在两臂将合未合之际，双手抱向$n的$l
+tianluo-diwang.c L33  $N两掌上下护胸，掌势突然一变，骤然化为满天掌雨，攻向$n
+tianluo-diwang.c L42  $N长袖挥处，两股袖风扑出，$n只觉得密不透风，周身都是掌印，怎么也闪躲不开
+tianshan-zhang.c L9  $N使出一招「冰河开冻」，手中$w大开大阖扫向$n的$l
+tianshan-zhang.c L16  $N手中$w阵阵风响，一招「山风凛冽」向$n的$l攻去
+tianshan-zhang.c L23  $N举起$w，居高临下使一招「天山雪崩」砸向$n的$l
+tianshan-zhang.c L30  $N一招「残阳照雪」，纵身飘开数尺，手中$w砸向$n的$l
+tianshan-zhang.c L37  $N使一招「回光幻电」，手中$w幻一条疾光点向$n的$l
+tianshan-zhang.c L44  $N使出的「风霜碎影」，$w连挥杖影霍霍劈向$n的$l
+tianshan-zhang.c L51  $N的$w凭空一指，一招「断石狼烟」点向$n的$l
+tianshan-zhang.c L58  $N纵身一跃，手中$w一招「长空雷隐」对准$n的$l扫去
+tianshan-zhang.c L65  $N手中$w中宫直进，一式「冰谷初虹」对准$n的$l点去
+tianshan-zhang.c L72  $N一招「峰回路转」，$w左右迂回向$n的$l点去
+tianyu-qijian.c L6  $N使一式「海天一线」，手中$w嗡嗡微振，幻成一条疾光刺向$n的$l
+tianyu-qijian.c L14  $N错步上前，使出「闪电惊虹」，手中$w划出一道剑光劈向$n的$l
+tianyu-qijian.c L22  $N手中$w一抖，一招「日在九天」，斜斜一剑反腕撩出，攻向$n的$l
+tianyu-qijian.c L30  $N手中剑锵啷啷长吟一声，一式「咫尺天涯」，一道剑光飞向$n的$l
+tianyu-qijian.c L38  $N一式「怒剑狂花」，手中$w舞出无数剑花，使$n难断虚实，无可躲避
+tianyu-qijian.c L46  $N手中$w斜指苍天，剑芒吞吐，一式「九弧震日」，对准$n的$l斜斜击出
+tianyu-qijian.c L54  $N一式「漫天风雪」，手腕急抖，挥洒出万点金光，刺向$n的$l
+tianyu-qijian.c L62  $N一式「天河倒泻」，$w飞斩盘旋，如疾电般射向$n的胸口
+tianyu-qijian.c L70  $N一式「天外飞仙」，$w突然从天而降，一片金光围掠$n全身
+tianzhu-fuzhi.c L6  $N侧身抬臂，右指划了个半圈，轻轻拂向$n$l，不着力道
+tianzhu-fuzhi.c L14  $N左掌虚托，右手中指穿腋疾出，轻拂$n胸前的诸多要穴
+tianzhu-fuzhi.c L22  $N俯身斜倚，左手半推，右手中指和食指向$n的$l轻轻拂过
+tianzhu-fuzhi.c L30  $N双目微睁，双手十指幻化出千百个指影，拂向$n的$l
+tianzhu-fuzhi.c L39  只见$N左掌护住丹田，右手斜指苍天，蓄势点向$n的$l
+tianzhu-jian.c L5  $N飞身跃起，挺剑刺向$n$l，正是一招「天山人间」
+tianzhu-jian.c L15  $N气运于剑，陡然直进，一招「一柱擎天」已然使出，$w直指$n$l
+tianzhu-jian.c L26  $N剑势突变，飘忽不定，一式「云里雾里」，向$n$l刺去
+tianzhu-jian.c L37  $N轻啸一声，$w一抖，一式「气冠长虹」，眨眼间$w已到$n$l
+tianzhu-jian.c L48  $N踏前半步，手中$w如影如幻，竟向$n$l刺去，正是一招「天柱云气」
+tie-zhang.c L5  $N右掌一拂而起，施出「推窗望月」自侧面连消带打，登时将$n力道带斜
+tie-zhang.c L15  $N施出「分水擒龙」，左掌陡然沿着伸长的右臂一削而出，斩向$n的$l
+tie-zhang.c L25  $N一招「白云幻舞」，双臂如旋风一般一阵狂舞，刮起一阵旋转的气浪
+tie-zhang.c L35  $N陡然一招「掌内乾坤」，侧过身来，右臂自左肋下翻出，直拍向$n而去
+tie-zhang.c L45  $N一招「落日赶月」，伸掌一拍一收，顿时一股阴柔无比的力道向$n迸去
+tie-zhang.c L55  $N身行暴起，一式「蛰雷为动」，双掌横横向$n切出，呜呜呼啸之声狂作
+tie-zhang.c L65  $N一招「天罗地网」，左掌大圈而出，右掌小圈而发，两股力道同时击向$n
+tie-zhang.c L75  $N施一招「五指幻山」，单掌有如推门，另一掌却是迅疾无比的一推即收
+tie-zhang.c L85  $N突然大吼一声，一招「铁掌神威」，身行疾飞而起，再猛向$n直扑而下
+tiexian-quan.c L4  只见$N身形一矮，施一招「赤胆忠心」对准$n的呼地砸了过去
+tiexian-quan.c L11  $N左拳拉开，右拳带风，一招「忠心耿耿」势不可挡地击向$n
+tiexian-quan.c L18  只见$N拉开架式，双拳带风，施一招「铁门闸」蓦地拍向$n而去
+tiexian-quan.c L25  $N一个转身，左掌护胸，右掌使出「直来直去」往$n当头一拳
+tiexue-dao.c L4  $N一招「黑龙现身」，$w有如黑龙在$n的周身旋游，勿快勿慢，变化若神
+tiexue-dao.c L14  $N一招「万水千山」，左右腿一前一后，$w乱披风势向$n的$l斩去
+tiexue-dao.c L24  $N纵身跃落，一招「横扫千里」，$w带着疾风呼的一声便向$n横扫过去
+tiexue-dao.c L34  $N一招「左右开弓」，$w大开大阖，左右并进，左右两刀向$n的两肩砍落
+tiexue-dao.c L44  $N手中$w自上而下，一招「百丈飞瀑」刀光流泻，如瀑布般砍向$n的头部
+tiexue-dao.c L54  $N使出一招「直摧万马」，上劈下撩，左挡右开，如千军万马般罩向$n
+tiexue-dao.c L64  $N带得刀风劲疾，一招「怪蟒翻身」，转身连刀带人往$n的$l的劈去
+tiexue-dao.c L74  $N一招「上步劈山」，$w直直的劈出，一片流光般的刀影向$n的全身罩去
+tongbi-zhang.c L4  $N使出一招「孤雁出群」，双掌合十，直直撞向$n的前胸
+tongbi-zhang.c L12  $N使出一招「 穿掌闪劈」，飞身跃起，双手猛拍，打向$n
+tongbi-zhang.c L20  只见$N使出一招「跨虎蹬山」，身形一展，运力于掌直取$n
+tongbi-zhang.c L28  $N使出一招「穿心透骨」，怒吼一声，一掌当头拍向$n的$l
+tongbi-zhang.c L36  $N使出一招「金阳破岭」，猛冲向前，掌如游龙般攻向$n
+tongbi-zhang.c L44  $N使出一招「六合劈」，伏身疾进，双掌自下扫向$n的$l
+tongbi-zhang.c L52  $N使出一招「齐天神威」，飞身横跃，双掌前后击出，拍向$n
+tongbi-zhang.c L60  $N施展「大轮回」劲气弥漫，天空中出现无数掌影打向$n的$l
+tongchui-zhang.c L4  $N一招「千锤百炼」，单掌平势缓推而出，陡然拍向$n的$l
+tongchui-zhang.c L14  $N使一招「旁敲侧击」，右手划了一个圈子，左手挥劈$n而去
+tongchui-zhang.c L24  $N右手由钩变掌，使一招「力拔千钧」，单掌登时横扫$n的$l
+tongchui-zhang.c L34  $N双手划弧，双掌轮番拍出，使一招「威震八方」砍向$n的面门
+tonggui-jian.c L6  $N纵步上前，手中$w斜斜刺出，竟似不要命一般，疾斩$n而去
+tonggui-jian.c L14  $N手中$w猛的反身递出，疾刺$n的$l，所施全为拼命的招数
+tonggui-jian.c L22  $N面不露色，身形陡然加快，手中$w一剑快过一剑，尽数向$n刺去
+tonggui-jian.c L30  $N手中$w光芒闪烁，在许许剑芒中递出杀着，完全出自$n意料之外
+tougu-zhen.c L4  $N将内劲贯住指尖，携带着丝丝阴风一击凌空射向$n的$l
+tougu-zhen.c L14  $N表情麻木，陡的跃身而起，右手食指带着极寒之气直射$n的$l
+tougu-zhen.c L24  $N怪叫一声，顿在半空翻个筋斗，将要落下之时，突然对准$n的$l处“飕”的一指射出
+tougu-zhen.c L45  $N向后疾退数尺，猛的又奔至$n跟前，左手食指快若疾电般点向$n的$l
+turu-qilai.c L4  $N使出「突如其来」，右掌从不可能的角度向$n的$l推出
+weituo-chu.c L4  $N跃在半空，一招「仙鹤展翅入灵山」，手中$w已化成无数棍影，令$n眼花缭乱，不知所措，连连倒退
+weituo-chu.c L15  $N挺$w将$n的$W架住，顺势一招「玉马衔环拜仙宫」，$w上下左右飞快搅动，身随棍走，向$n压了下来
+weituo-chu.c L24  $N一招「鸣鹿踏蹄觅仙草」，屈膝俯身，手中$w连点$n下盘，却未等招数用老，猛的一提，向$n的胸腹间戳去
+weituo-chu.c L33  $N突然滚到在地，$n错愕间，一招「金鲤跃水潜天池」，竟从$n的裆下窜过，更不回头，$w反手扫向$n的$l
+weituo-chu.c L42  $N一招「灵猿献果赴蓬莱」，身形如电，绕着$n飞快奔跑，手中$w一招快似一招，刹那间向$n连打出十六棍
+weituo-chu.c L51  $N大踏步上前，劲贯双臂，手中$w大开大阖，呼呼风声中一招「飞鹰盘旋扫乾坤」扫向$n的腰间
+weituo-chu.c L60  $N大喝一声，一招「天龙出水腾宇宙」，$w脱手飞出，夹着劲风射向$n的前心，随即抢到$n的身后，伸手又把$w抄在手中
+weituo-chu.c L69  $N双目圆睁，口中默诵真言，一招「白象卷云憾天柱」，$w似有千斤，缓缓举起，又缓缓向$n的当头砸落
+weituo-gun.c L7  $N一招「黄石纳履」，手中$w如蜻蜓点水般，招招向$n的下盘要害点去
+weituo-gun.c L17  $N把$w平提胸口，一拧身，一招「勒马停锋」，$w猛地撩向$n的颈部
+weituo-gun.c L27  $N一招「平地龙飞」，全身滴溜溜地在地上打个大转，举棍向$n的胸腹间戳去
+weituo-gun.c L37  $N伏地一个滚翻，一招「伏虎听风」，$w挟呼呼风声迅猛扫向$n的足胫
+weituo-gun.c L47  $N一招「流星赶月」，身棍合一，棍端逼成一条直线，流星般向顶向$n的$l
+weituo-gun.c L57  $N双手持棍划了个天地大圈，一招「红霞贯日」，一棍从圆心正中击出，撞向$n的胸口
+weituo-gun.c L67  $N一招「投鞭断流」，$w高举，以雷霆万钧之势对准$n的天灵当头劈下
+weituo-gun.c L77  $N潜运真力，一招「苍龙归海」，$w顿时长了数丈，矫龙般直射$n的胸口
+woshi-zhang.c L4  $N马步一立，身子微曲，暗喝一声，一招「望月拜天」，一掌直劈$n的$l
+woshi-zhang.c L14  $N“哈哈”一笑，左掌由下至上，右掌平平击出，一招「跨日向天」，交替打向$n
+woshi-zhang.c L24  $N对$n一声大喝，使一招「长虹经天」，左掌击出，随即右掌跟上，两重力道打向$n的$l
+woshi-zhang.c L34  $N闷喝一声，双掌向上分开，一记「举火烧天」，掌划弧线，左右同时击向$n的$l
+woshi-zhang.c L44  $N施出「一臂擎天」，一声大吼，一掌凌空劈出，掌风直逼$n的$l
+woshi-zhang.c L54  $N一声长啸，双掌交错击出，一招「石破天惊」，掌风密布$n的前后左右
+woshi-zhang.c L64  $N怒吼一声，凌空飞起，一式「天崩地裂」，双掌居高临下，齐齐拍向$n
+woshi-zhang.c L74  $N仰天大笑，势若疯狂，衣袍飞舞，一招「无法无天」，掌风凌厉，如雨点般向$n
+wuchang-zhang.c L7  $N微一躬身，一招「庸人自扰」，$w带着刺耳的吱吱声，擦地扫向$n的脚踝
+wuchang-zhang.c L17  $N一招「想入非非」，右手托住杖端，左掌居中一击，令其凭惯性倒向$n的肩头
+wuchang-zhang.c L27  $N一招「六神不安」，举起$w乒乒乓乓地满地乱敲，让$n左闪右避，狼狈不堪
+wuchang-zhang.c L37  $N一招「面无人色」，举起$w，呆呆地盯了一会，突然猛地一杖打向$n的$l
+wuchang-zhang.c L47  $N将$w顶住自己的胸膛，一端指向$n，一招「心惊肉跳」，大声叫喊着冲向$n
+wuchang-zhang.c L57  $N一招「行尸走肉」，全身僵直，蹦跳着持杖前行，冷不防举杖拦腰向$n劈去
+wuchang-zhang.c L67  $N面带戚色，一招「饮恨吞声」，趁$n说话间，一杖向$n张大的嘴巴捅了过去
+wuchang-zhang.c L77  $N一招「力不从心」，假意将$w摔落地上，待$n行来，一脚勾起，击向$n的$l
+wuchang-zhang.c L87  $N伏地装死，一招「穷途没路」，一个翻滚，身下$w往横里打出，挥向$n的裆部
+wuchang-zhang.c L97  $N一招「呆若木鸡」，身不动，脚不移，$w却直飞半空，不偏不倚地砸向$n的$l
+wuchang-zhang.c L107  $N高举$w，一招「人鬼殊途」，身形如鬼魅般飘出，对准$n的天灵盖一杖打下
+wuchang-zhang.c L117  $N一招「我入地狱」，单腿独立，$w舞成千百根相似，根根砸向$n全身各处要害
+wudang-jian.c L31  $N碎步急进，提剑沿剑身方向疾速上崩，一招「白蛇吐信」直取$n的$l
+wudang-jiuyang.c L4  $N急运武当九阳神功，猛的一拳在呼啸声中陡然挥击而出
+wudang-jiuyang.c L8  $N一声暴喝，十指暮的张开，一股雄厚的内劲澎湃而出
+wudang-zhang.c L4  $N一招「苍松迎客」，单掌平推，拍向$n的$l
+wudang-zhang.c L12  $N使一招「峰回路转」，右手划了一个圈子，左手挥出，劈向$n的$l
+wudang-zhang.c L20  $N右手由钩变掌，使一招「奇峰突现」，横扫$n的$l
+wudang-zhang.c L28  $N双手划弧，右手向上，左手向下，使一招「白鹤亮翅」，分击$n的面门和$l
+wudang-zhang.c L36  $N左手划了一个大圈，使一招「五行柳变」，击向$n的$l
+wudang-zhang.c L44  $N双手合掌，使一招「灵猴采桃」，双掌分别向$n的$l打去
+wudang-zhang.c L52  $N左手横于胸前，右掌直击$n的$l，正是一招「仙人指路」
+wudang-zhang.c L60  $N左脚前踏半步，双掌猛然齐出,一招「釜底抽薪」，向$n的$l拍去
+wudang-zhang.c L68  $N双手翻飞，化作无数掌影，一招「漫天花舞」，直逼$n
+wudoumi-shengong.c L18  $N提运五斗米神功，呼的扑向$n，待至跟前，陡然一拳击向$n面门
+wudoumi-shengong.c L27  $N丝毫不动声色，右掌平伸，左掌运起五斗米神功的劲力，呼的一声拍向$n
+wudoumi-shengong.c L36  $N身形微微一展，一双手掌便似渗出血一般，双掌齐施，猛拍$n前胸
+wudoumi-shengong.c L45  $N一声呼啸，双掌回收，凌空划出一个圆圈，顿时一股热浪直涌$n而出
+wudu-shenzhang.c L6  $N一招「斜阳照路」，左掌叠于右掌之上，劈向$n
+wudu-shenzhang.c L16  $N一招「千山鸟飞绝」，面色凝重，双掌轻飘飘地拍向$n
+wudu-shenzhang.c L26  $N一招「长空明净」，双掌幻化一片掌影，将$n笼罩于内。
+wudu-shenzhang.c L37  $N一招「万水千山」，向$n的$l连击数掌
+wudu-shenzhang.c L47  $N一招「万径人踪灭」，只见一片掌影攻向$n
+wudu-shenzhang.c L58  $N双掌平挥，一招「过关斩将」击向$n
+wudu-shenzhang.c L68  $N一招「彩云遮月」，只见一片掌影攻向$n
+wudu-shenzhang.c L79  $N施出「高山流水」，右手横扫$n的$l，左手攻向$n的胸口
+wudu-shenzhang.c L89  $N左掌虚晃，右掌一记「夕阳西下」击向$n的头部
+wudu-shenzhang.c L99  $N施出「万毒噬体」，双掌同时击向$n的$l
+wuhu-duanmendao.c L6  $N手中$w斜指，一招「直来直去」，反身一顿，一刀向$n的$l撩去
+wuhu-duanmendao.c L15  $N一招「壁上挂画」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+wuhu-duanmendao.c L24  $N展身虚步，提腰跃落，一招「推窗望月」，刀锋一卷，拦腰斩向$n
+wuhu-duanmendao.c L33  $N一招「力劈华山」，$w大开大阖，自上而下划出一个闪电，直劈向$n
+wuhu-duanmendao.c L42  $N手中$w一沉，一招「临溪观鱼」，双手持刃拦腰反切，砍向$n的胸口
+wuhu-duanmendao.c L51  $N挥舞$w，使出一招「张弓望的」，上劈下撩，左挡右开，齐齐罩向$n
+wuhu-duanmendao.c L60  $N一招「风送轻舟」，左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+wuhu-duanmendao.c L70  $N盘身驻地，一招「川流不息」，挥出一片流光般的刀影，向$n的全身涌去
+wuhu-duanmendao.c L80  $N右手后撤，手腕一翻，一招「壮士断腕」，顿时一道白光直斩向$n的手臂
+wuhu-duanmendao.c L90  $N高高跃起，一招「人头落地」，手中$w直劈向$n的颈部
+wuhu-duanmendao.c L100  $N贴地滑行，一招「断子绝孙」，手中$w直撩去$n的裆部
+wuliang-jian.c L6  $N面露微笑，手中$w一抖，一招「德无量」，剑光暴长，洒向$n的$l
+wuliang-jian.c L16  $N身形突闪，剑招陡变，一招「心无量」，手中$w从左位反刺$n的$l
+wuliang-jian.c L26  $N一招「缘无量」，暴退数尺，低首抚剑，随后手中$w骤然穿上，刺向$n的$l
+wuliang-jian.c L36  $N身形一晃疾掠而上，手中$w龙吟一声，一招「大海无量」，对准$n$l连递数剑
+wuliang-jian.c L46  $N一招「天地无量」扑向$n，如影相随，手中$w“铮”然有声，往$n的$l刺去
+wuliang-jian.c L56  $N一个侧身，一招「日月无量」，手中$w疾往斜上挑起，直指$n的$l
+wuliang-jian.c L66  $N微微一个转身，手中$w却已自肋下穿出，一招「乾坤无量」，罩向$n的$l
+wuluo-zhang.c L4  $N一掌轻出，一招「清风斜雨」直袭$n的$l，了无半点痕迹
+wuluo-zhang.c L11  $N转过身来，正是一招「垂钓江畔」，左脚轻点，右掌挥向$n的脸部
+wuluo-zhang.c L19  $N虚步侧身，一招「落叶雅意」，手腕一转，劈向$n
+wuluo-zhang.c L27  $N一招「归路未晓」，双掌化作无数掌影，轻飘飘的拍向$n
+wuluo-zhang.c L35  $N一招「春风拂柳」，左掌手指微微张开，拂向$n的手腕
+wuluo-zhang.c L43  $N转身侧头，轻轻一笑，使出一招「逍遥世间」，一掌拍出，仿佛不食半点人间烟火
+wuluo-zhang.c L51  $N身形飘忽，一招「我心犹怜」，双掌软绵绵的拍向$n
+wusheng-zhao.c L5  $N左爪前伸，带着丝丝蓝阴鬼气，一式「元神出窍」，猛得向$n的顶门插下
+wusheng-zhao.c L13  $N双掌连拍，筑起一道气墙推向$n，忽然一爪「鬼魅穿心」冲破气墙直插$n的$l
+wusheng-zhao.c L21  $N使出「血鬼锁」双爪游向$n扣住$l，气劲激发往左右两下一拉，便要将$n割成碎片
+wusheng-zhao.c L29  $N双爪拢住$n，使一式「炼狱鬼嚎」，阴毒内功随爪尖透入$n体内，直袭各大关节
+wusheng-zhao.c L36  $N力透指尖，向$n虚虚实实连抓十五爪，「妖风袭体」带动无数阴气缠住$n
+wusheng-zhao.c L44  $N一式「索命妖手」，左爪上下翻动形成无数爪影，右臂一伸，鬼魅般抓向$n的$l
+wusheng-zhao.c L52  $N探手上前，顺着$n的手臂攀缘直上，变手为爪，一招「孤魂驭魔」抓向$n的$l
+wuxiang-zhi.c L6  $N随手前踏上一步，右指中宫直进，一式「无声无息」击向$n的$l
+wuxiang-zhi.c L16  $N一招「无欲无望」，轻唱一声佛号，左右看似随意一弹，一缕劲风已射向$n
+wuxiang-zhi.c L26  $N身形飘忽不定，一式「无法无天」，右指击向$n的$l
+wuxiang-zhi.c L36  $N脚踏七星步，突然一招「佛光普照」，左指从意想不到的角度攻向$n的各大要穴
+wuxiang-zhi.c L46  $N一招「佛恩济世」，背朝$n，转身一指，令$n防不胜防
+wuxiang-zhi.c L56  $N盘膝端坐，一招「佛法无边」，右手拇指弹出一道劲风，击向$n
+wuxiang-zhi.c L66  $N双目紧闭，一招「无色无相」，聚集全身内力于一指射出一道无色劲气直逼$n
+wuyue-blade.c L7  $N手中$w轻挥，一招「冬去春来」，身形一转，一刀向$n的$l撩去
+wuyue-blade.c L14  $N一招「月上西楼」，左脚虚点，$w一收一推，平刃挥向$n的脸部
+wuyue-blade.c L22  $N虚步侧身，一招「推窗望月」，刀锋一卷，拦腰斩向$n
+wuyue-blade.c L30  $N一招「梦断巫山」，$w自上而下划出一个大弧，笔直劈向$n
+wuyue-blade.c L38  $N侧步拧身，一招「似是而非」，拦腰反切，$w砍向$n的胸口
+wuyue-blade.c L46  $N挥舞$w，使出一招「月挂中天」，幻起片片刀影，齐齐罩向$n
+wuyue-blade.c L54  $N一招「日月交辉」，只见漫天刀光闪烁，重重刀影向$n的全身涌去
+wuyun-jianfa.c L5  $N左小指轻弹，一招「宫韵」悄然划向$n的后心
+wuyun-jianfa.c L12  $N右手无名指若有若无的一划，将琴弦并做一处，[商韵]已将$n笼罩
+wuyun-jianfa.c L19  $N五指疾挥，一式[角韵]无形的刺向$n的左肋
+wuyun-jianfa.c L26  $N将手中剑横扫，同时左右手如琵琶似的疾弹，正是一招[支韵]
+wuyun-jianfa.c L33  $N使出「羽韵」，将剑提至唇边，如同清音出箫，剑掌齐出，划向$n的$l
+wuzhan-mei.c L6  $N一招“五展梅”「冬梅初吐蕊」，手中$w犹如点点淡黄色的梅蕊刺向$n的$l
+xianglong-zhang.c L5  $N双掌平平提到胸前，神色沉重的缓缓施出「亢龙有悔」推向$n
+xianglong-zhang.c L14  $N突然身形飞起，双掌居高临下一招「飞龙在天」拍向$n的$l
+xianglong-zhang.c L23  $N右掌一招「见龙在田」，迅捷无比地劈向$n的$l
+xianglong-zhang.c L32  $N双掌施出一招「鸿渐于陆」，隐隐带着风声拍向$n的$l
+xianglong-zhang.c L41  $N左掌聚成拳状，右掌一招「潜龙勿用」缓缓推向$n的$l
+xianglong-zhang.c L50  $N施出一招「利涉大川」，右掌插腰，左掌劈向$n的$l
+xianglong-zhang.c L59  $N使出「突如其来」，右掌从不可能的角度向$n的$l推出
+xianglong-zhang.c L68  $N大吼一声，双掌使出「震惊百里」，不顾一切般击向$n
+xianglong-zhang.c L77  $N使出降龙十八掌之「或跃在渊」，向$n的$l连续拍出数掌
+xianglong-zhang.c L86  $N身形滑动，双掌使一招「双龙取水」一前一后按向$n的$l
+xianglong-zhang.c L95  $N使出「鱼跃于渊」，身形飞起，双掌并在一起向$n的$l劈下
+xianglong-zhang.c L104  $N双掌立起，使出降龙十八掌中的「时乘六龙」向$n连砍六下
+xianglong-zhang.c L113  $N使出「密云不雨」，左掌封住$n的退路，右掌斜斜地劈向$l
+xianglong-zhang.c L122  $N使出降龙十八掌一势「损则有孚」，双掌软绵绵地拍向$n的$l
+xianglong-zhang.c L131  $N脚下一转，突然欺到$n身前，一招「龙战于野」拍向$n的$l
+xianglong-zhang.c L140  却见$N门户大开，蓦地施出一招「履霜冰至」向$n的$l劈去
+xianglong-zhang.c L149  $N嗔目大喝，使出「羝羊触蕃」，双掌由下往上击向$n的$l
+xianglong-zhang.c L158  $N左掌护胸，右掌使一招「神龙摆尾」上下晃动着击向$n的$l
+xiangmo-chu.c L4  $N高举起手中$w，使出一招「金刚在世」，直直劈向$n的$l处
+xiangmo-chu.c L13  $N使出「金刚伏魔」，单手舞动$w，一伏身，$w横扫$n的下盘
+xiangmo-chu.c L23  $N反身仰面，使出一式「金刚宣法」，双手握$w，直刺$n的$l
+xiangmo-chu.c L33  $N使出一招「引趣众生」，双手高高举起$w，猛撩向$n的裆部
+xiangmo-chu.c L43  $N舞动手中$w，使一式「歌舞阎罗」，锤影顿时罩住$n的全身
+xiangmo-chu.c L53  $N使出一招「浮游血海」，全身贴地而飞，手中$w直捣$n的$l
+xiangmo-chu.c L63  $N使出一式「驱鬼御魔」，以手中$w支地，双足飞揣$n的$l处
+xiangmo-chu.c L73  $N运力于掌，使出「荡魔除妖」飞身疾进，手中$w横扫$n的$l
+xiantian-gong.c L20  $N单掌一抖，运聚先天功功力，呼啸着向$n的$l处拍去
+xiantian-gong.c L29  $N右掌平伸，左掌运起先天功的劲力，猛地拍向$n的$l
+xiantian-gong.c L38  $N身形一展，右掌护住心脉，左掌中攻直进，贯向$n$l
+xiantian-gong.c L47  $N运转先天真气，双掌回圈，顿时一波澎湃的气劲直袭$n
+xiao-qinna.c L4  在呼呼风声中，$N飞身一跃，双手如钩如戢，插向$n的$l
+xiao-qinna.c L11  $N身形一跃，飞身扑上，右手直直抓向$n的$l
+xiao-qinna.c L18  $N双手平伸，十指微微上下抖动，双手齐抓向$n的$l
+xiao-qinna.c L25  $N悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+xiaoyao-jian.c L6  $N一招「落叶飘飘」，$w似幻作无数道银索，四面八方的罩向$n
+xiaoyao-jian.c L16  $N一招「水中浮萍」，剑锋乱指，攻向$n，$n根本不能分辩$w的来路
+xiaoyao-jian.c L26  $N使出「飘然直去」，$w幻一条飞练，带着一股寒气划向$n的$l
+xiaoyao-jian.c L36  $N身子向上弹起，左手下指，一招「千里不留行」，右手$w带着一团剑花，逼向$n的$l
+xiaoyao-jian.c L46  $N一招「拂衣抹剑」，左脚跃步落地，右手$w幻成一条雪白的瀑布，扫向$n的$l
+xiaoyao-jian.c L56  $N右腿半屈般蹲，$w平指，一招「仙人何去」，剑尖无声无色的慢慢的刺向$n的$l
+xiaoyao-jian.c L66  $N一招「梦里看剑」，剑锋乱指，攻向$n，$n根本不能分辩$w的来路
+xiaoyao-jian.c L76  $N使出「深山空谷」，$w幻一条飞练，带着一股寒气划向$n的$l
+xiaoyao-jian.c L86  $N身子向上弹起，左手下指，一招「群仙聚会」，右手$w带着一团剑花，逼向$n的$l
+xiaoyao-jian.c L96  $N一招「飘飘不定」，左脚跃步落地，右手$w幻成一条雪白的瀑布，扫向$n的$l
+xiaoyao-jian.c L106  $N右腿半屈般蹲，$w平指，一招「千山万水」，剑尖无声无色的慢慢的刺向$n的$l
+xiaoyao-jian.c L116  $N一招「去留人间」，$w在$n的周身飞舞，令$n眼花缭乱，剑身在半空中突然停住刺向$n的$l
+xiaoyaoyou.c L12  $N一掌轻出，一招「清风斜雨」直袭$n的$l，了无半点痕迹
+xiaoyaoyou.c L20  $N转过身来，一招「垂钓江畔」，左脚轻点，右掌挥向$n的脸部
+xiaoyaoyou.c L28  $N虚步侧身，一招「落叶雅意」，手腕一转，劈向$n
+xiaoyaoyou.c L36  $N一招「归路未晓」，双掌化作无数掌影，轻飘飘的拍向$n
+xiaoyaoyou.c L44  $N一招「春风拂柳」，左掌手指微微张开，拂向n的手腕
+xiaoyaoyou.c L52  $N使出一招「逍遥世间」，一掌拍出，仿佛不食半点人间烟火
+xiaoyaoyou.c L60  $N身形飘忽，一招「我心犹怜」，双掌软绵绵的拍向$n
+xiewei-bian.c L6  $N单手一扬，一招「天蝎爪」，手中$w抖得笔直，直点$n的双眼
+xiewei-bian.c L14  $N力贯鞭梢，一招「蝎尾钩」，手中$w舞出满天鞭影，横扫$n腰间
+xiewei-bian.c L22  $N运气于腕，一招「毒蝎蚀月」，手中$w向一根铜棍般直击$n胸部
+xiewei-bian.c L30  $N单臂一挥，一招「蛇游蝎行」，手中$w直击向$n腰肋
+xiewei-bian.c L38  $N高高跃起，一招「天蝎藏针」，手中$w笔直向$n当头刺下
+xiuluo-dao.c L18  $N左掌虚托右肘，一招「投身饿虎」，手中$w笔直划向$n的$l
+xiuluo-dao.c L28  $N一招「斫头谢天」，$w绕颈而过，刷地一声自上而下向$n猛劈
+xiuluo-dao.c L38  $N右手反执刀柄，一招「折骨出髓」，猛一挫身，$w直向$n的颈中斩去
+xiuluo-dao.c L48  $N一招「挑身千灯」，无数刀尖化作点点繁星，向$n的$l挑去
+xiuluo-dao.c L58  $N双手合执$w，一招「挖眼布施」，拧身急转，刀尖直刺向$n的双眼
+xiuluo-dao.c L68  $N一招「剥皮书经」，手中$w划出一个大平十字，向$n纵横劈去
+xiuluo-dao.c L78  $N反转刀尖对准自己，一招「剜心决志」，全身一个翻滚，$w向$n拦腰斩去
+xiuluo-dao.c L88  $N一招「烧身供佛」，$w的刀光仿佛化成一簇簇烈焰，将$n团团围绕
+xiuluo-dao.c L98  $N刀尖平指，一招「刺血满地」，一片片切骨刀气如飓风般裹向$n的全身
+xiuluo-zhi.c L5  $N左手一个虚晃，右指跟进，一招「割肉饲鹰」，右指击向$n的$l
+xiuluo-zhi.c L16  $N揉身而上，随后身形一矮，一式「投身饿虎」,试图拿住$n的周身大穴
+xiuluo-zhi.c L27  $N面露凶光，一式「斫头谢天」,手指直击向$n的百会大穴
+xiuluo-zhi.c L38  $N摒指如刀，一招「折骨出髓」,双指划出一条刀路砍向$n的腰部
+xiuluo-zhi.c L49  $N忽然左腾右纵，双指连点，一招「挑身千灯」，一时间无数道劲气同时击向$n
+xiuluo-zhi.c L60  $N提起身形，一招「挖眼布施」,居高临下，以迅雷不及掩耳的速度攻向$n
+xiuluo-zhi.c L71  $N双指分左右两路，一招「剥皮书经」，分别点向$n两处大穴，令$n措不及防
+xiuluo-zhi.c L82  $N一招「剜心决志」，一指对准自己，随后就地一个翻滚，右手食指戳向$n的$l
+xiuluo-zhi.c L93  $N一招「刺血满地」，双手十指连弹，一时间无数道劲气如潮水般涌向$n，令$n无从躲闪
+xiyang-jian.c L6  $N双目怒睁，手中$w猛然刺出，疾若闪电
+xiyang-jian.c L15  $N手中的$w不住的晃动，压向$n，忽然又横挑向$n的$l
+xiyang-jian.c L24  $N手中的$w连续变换几个方向，最后突然直刺$n的$l
+xiyang-jian.c L33  $N手中的$w猛然缩回，随即刺向$n，去势异常凶猛
+xiyang-jian.c L42  $N手中$w一沉，斜斜的挑向$n的$l
+xiyang-jian.c L51  $N大喝一声，手中的$w如闪电般刺出，化作满天剑影刺向$n
+xiyang-jian.c L60  $N跨前几步，$w奋力前刺，义无反顾的攻向$n
+xiyang-jian.c L69  $N猛然弯腰，手中$w忽然一亮，人剑合一飞刺向$n
+xuanfeng-leg.c L42  $N两手护胸，双脚交叉踢起，一式「风扫残云」，脚脚不离$n的面门左右
+xuanfeng-tui.c L10  $N双手虚晃，左脚猛地飞起，一式「风起云涌」，脚尖踢向$n的$l
+xuanfeng-tui.c L20  $N别转身来抽身欲走，刹那间回身，右脚一式「空谷足音」猛踹$n
+xuanfeng-tui.c L30  $N右脚同时踹出，既猛且准，一式「碧渊腾蛟」，踢中的$n的胸口
+xuanfeng-tui.c L40  $N突然跃起，双足连环圈转，一式「秋风落叶」，足带风尘，攻向$n
+xuanfeng-tui.c L50  $N两手护胸，双脚交叉踢起，一式「风扫残云」，脚脚不离$n周围
+xuanfeng-tui.c L60  $N突然侧身，右脚自上而下一式「流星坠地」，照$n的面门直劈下来
+xuanfeng-tui.c L70  $N使一式「朔风吹雪」，全身突然飞速旋转，双足迅猛无及的踹向$n
+xuanfeng-tui.c L80  $N抽身跃起，开声吐气，陡然一式「雷动九天」，双脚如旋风般踢向$n
+xuangong-quan.c L6  $N使一招「划手」，双手划了个半圈，按向$n的$l
+xuangong-quan.c L16  $N使一招「单鞭」，右手收置肋下，左手向外挥出，劈向$n的$l
+xuangong-quan.c L26  $N左手回收，右手由钩变掌，由右向左，使一招「印掌」，向$n的$l打去
+xuangong-quan.c L36  $N双手划弧，右手向上，左手向下，使一招「拗鞭」，分击$n的面门和$l
+xuangong-quan.c L46  $N左手由胸前向下，身体微转，划了一个大圈，使一招「摔碑手」，击向$n的$l
+xuangong-quan.c L56  $N左手由下上挑，右手内合，使一招「拨云见日」，向$n的$l打去
+xuangong-quan.c L66  $N左手变掌横于胸前，右拳由肘下穿出，一招「七星拳」，锤向$n的$l
+xuangong-quan.c L76  $N左脚前踏半步，右手使一招「海底针」，指由下向$n的$l戳去
+xuangong-quan.c L86  $N招「倒骑龙」，左脚一个弓箭步，右手上举向外撇出，向$n的$l挥去
+xuanming-zhang.c L7  $N使出一招「雪海茫茫」，双掌陡然攻出，带着丝丝阴风击向$n的$l
+xuanming-zhang.c L17  $N使出一招「幽冥寒山」，左掌护胸，右掌掌心带着极寒之气拍向$n的$l
+xuanming-zhang.c L27  $N怪叫一声，一招「阴风怒号」，双掌铺天盖地般拍向$n的$l
+xuanming-zhang.c L37  $N一照「凄雨冷风」，双掌拍出满天阴风，忽然右掌悄无声息的拍向$n的$l
+xuanming-zhang.c L47  $N身形一跃，一招「亡命冰原」，左掌快若疾电般击向$n的$l
+xuanming-zhang.c L57  $N阴笑一声，一招「孤山绝寒」，双掌一错，右掌忽然暴长数尺击向$n的$l
+xuanming-zhang.c L67  $N一招「雪原孤月」，身形急晃，一跃而至$n跟前，右掌带着冲天寒气击向$n的$l
+xuanming-zhang.c L77  $N仰天长啸，一招「魂葬玄冥」，双掌掌风似千古不化的寒冰般扑向$n的$l
+xuanming-zhang.c L87  $N身法陡然一变，使出一式「幽玄冥冥」，掌影千变万幻，令$n无法躲闪
+xuanming-zhang.c L97  $N仰天一声狂啸，一式「冰坚地狱」，双掌携带着万古冰坚直直贯向$n
+xuantian-zhi.c L7  $N左指挥出，一式「冰冻三尺」，指尖携着阴寒之劲削向$n的掌缘
+xuantian-zhi.c L16  $N全身之力聚于指，顿时指尖笼罩着一层寒霜，一式「千里冰封」指向$n的胸前
+xuantian-zhi.c L25  $N左掌贴于神道穴，右手一式「万里雪飘」，指尖携着阴寒之劲向$n的$l划过
+xuantian-zhi.c L34  $N双目怒视，一式「落日寒冰」，双指携着阴寒之劲拂向$n各处要穴
+xuantian-zhi.c L44  $N右手伸出，十指叉开，一式「冰河洞开」，分射出数股阴寒之劲，贯向$n
+xuantian-zhi.c L54  $N双指迸出无数道阴寒之极的劲气，一式「漫天雪舞」射向$n的全身
+xuantian-zhi.c L64  $N双掌翻飞，一式「九阴寒箭」，指端迸出无数道阴寒劲气，射向$n的全身
+xuantian-zhi.c L74  $N一式「极地冰原」，并指如刃，一束束锐利无俦的寒气，凌虚向$n的$l砍去
+xuantian-zhi.c L84  $N一式「天寒地冻」，双手食指交叉，指端射出一缕寒气，穿过$n的$l
+xuantian-zhi.c L94  $N左掌竖立胸前，一式「万古坚冰」，右手食指扣住拇指，轻轻对着$n一弹
+xuantie-jian.c L7  $N手中的$w荡出，就如大江东去，威力势不可挡
+xuantie-jian.c L16  $N踏上一步，手中$w舞出一道剑光劈向$n的$l
+xuantie-jian.c L25  $N手中$w一抖，一剑刺出，攻向$n的$l，没有半点花巧
+xuantie-jian.c L34  $N手中$w微微颤动，忽然刺出，一道剑光射向$n的$l
+xuantie-jian.c L43  $N横过$w，蓦然横扫$n，气势如虹，荡气回肠
+xuantie-jian.c L52  $N手中的$w连削带刺，夹带着一阵旋风掠过$n全身
+xue-dao.c L7  $N高举手中$w,使出一招「磨牙吮血」，一刀斜劈$n的$l
+xue-dao.c L17  $N就地一滚，使一招「刺血满地」，手中$w卷向$n的大腿
+xue-dao.c L27  $N足尖一点，使出「血海茫茫」，刀锋自上而下直插$n的$l
+xue-dao.c L37  $N使出一招「呕心沥血」，将$w舞得如白雾一般压向$n
+xue-dao.c L47  $N低吼一声，使出「血口喷人」，举$w直劈$n的$l
+xue-dao.c L57  $N使出「血迹斑斑」，飞身斜刺，忽然反手一刀横斩$n的腰部
+xue-dao.c L67  $N使一式「以血还血」，挥刀直指$n的胸口
+xue-dao.c L77  $N刀锋虚点，使出一招「血流满面」，转身举$w横劈$n的面门
+xuedao-dafa.c L19  $N高举手中$w，使出一招「磨牙吮血」，一刀斜劈$n的$l
+xuedao-dafa.c L28  $N就地一滚，使一招「刺血满地」，手中$w卷向$n的大腿
+xuedao-dafa.c L37  $N足尖一点，使出「血海茫茫」，刀锋自上而下直插$n的$l
+xuedao-dafa.c L46  $N使出一招「呕心沥血」，将$w舞得如白雾一般压向$n
+xuedao-dafa.c L55  $N低吼一声，使出「血口喷人」，举$w直劈$n的$l
+xuedao-dafa.c L64  $N使出「血迹斑斑」，飞身斜刺，忽然反手一刀横斩$n的腰部
+xuedao-dafa.c L73  $N使一式「以血还血」，挥刀直指$n的胸口
+xuedao-dafa.c L82  $N刀锋虚点，使出一招「血流满面」，转身举$w横劈$n的面门
+xueshan-dao.c L4  $N手中$w斜指，一招「风回雪舞」，反身一顿，一刀向$n的$l撩去
+xueshan-dao.c L13  $N一招「大雪纷飞」，左右腿虚点，$w一提一收，平刃挥向$n的颈部
+xueshan-dao.c L22  $N展身虚步，提腰跃落，一招「飞雪飘零」，刀锋一卷，拦腰斩向$n
+xueshan-dao.c L31  $N一招「梅雪争春」，$w大开大阖，自上而下划出一个大弧，笔直劈向$n
+xueshan-dao.c L40  $N手中$w一沉，一招「阴风怒号」，双手持刃拦腰反切，砍向$n的胸口
+xueshan-dao.c L49  $N挥舞$w，使出一招「雪海茫茫」，上劈下撩，左挡右开，齐齐罩向$n
+xueshan-jian.c L4  $N左手$w轻送，施出雪山剑法起手「朝天势」向前刺出，罩向$n的$l
+xueshan-jian.c L14  $N剑尖倏地翻上，手中$w斜刺$n$l，正是雪山派剑法中「老枝横斜」一招
+xueshan-jian.c L24  $N一招「雪泥鸿爪」，剑尖一抖，$w中宫直进，剑到中途却变转剑锋，斜削$n
+xueshan-jian.c L34  $N手中$w微微颤动，一招「朔风忽起」，忽然刺出，顿时一道剑光射向$n的$l
+xueshan-jian.c L44  $N左手紧握剑指，右手$w上隐隐透出青气，一式「岭上双梅」，剑指剑锋同时刺向$n
+xueshan-jian.c L54  $N一式「明驼西来」，$w划了一个半月弧形，洒出点点银光，直飞$n$l而去
+xueshan-jian.c L64  $N身形一转，一招「梅雪争春」，手中$w对着$n猛攻数剑，招式精奇，荡气回肠
+xueshan-jian.c L74  $N手中的$w连削带刺，一招「暗香疏影」，夹带着一阵旋风掠过$n全身
+xueshan-jian.c L84  $N一招「月色黄昏」，使得若有若无，朦朦胧胧，$w斜斜划出，直取$n$l
+xueshan-jian.c L94  $N长啸一声，一招「鹤飞九天」，手中$w豪光绽放，剑尖顿时迸出数道剑气射向$n
+xumishan-zhang.c L6  $N前腿踢出，后腿脚尖点地，一式「五丁开山」，双掌直击$n的面门
+xumishan-zhang.c L15  $N左掌划一半圆，一式「壁立千仞」，右掌斜穿而出，疾拍$n的胸前大穴
+xumishan-zhang.c L25  $N使一式「云断秦岭」，右掌上引，左掌由后而上一个甩劈，斩向$n的$l
+xumishan-zhang.c L35  $N左掌护胸，右掌凝劲后发，一式「日坠苍山」，缓缓推向$n的$l
+xumishan-zhang.c L45  $N使一式「山高云淡」，身形一纵，双掌一前一后，猛地击向$n的头顶百会大穴
+xumishan-zhang.c L55  $N双掌合十，深吸一口气，一式「蒙蒙群山」，双掌骤然化出一片掌影，击向$n的前胸
+xumishan-zhang.c L65  $N向上高高跃起，一式「高山流水」，居高临下，掌力笼罩$n的全身
+xumishan-zhang.c L75  $N使一式「峰回路转」，劲气弥漫，双掌如轮，一掌强过一掌的向$n劈去
+xumishan-zhang.c L85  $N两掌上下护胸，一式「山穷水尽」，骤然化为满天掌雨，攻向$n
+xumishan-zhang.c L95  $N一式「排山倒海」，双掌一圈，全身内力如巨浪般汹涌而出，$n顿觉避无可避
+xunlei-jian.c L4  $N剑尖向右，绕身一周，一式「仙人指路」，$w突然向$n的$l刺去，
+xunlei-jian.c L14  $N使出一式「鹞子翻身」，身体凌空侧翻，一剑从身下刺出
+xunlei-jian.c L24  $N左手剑指血指，右手$w使出一招「海底寻针」，由上至下猛向$n的$l劈刺
+xunlei-jian.c L34  $N撤步缩身，$w按藏于臂下，一招「灵猿探洞」，快如闪电般刺向$n的$l
+xunlei-jian.c L44  $N踏步向前，一式「拨草寻蛇」，手中长剑摆动，剑尖刺向$n的$l
+xunlei-jian.c L54  $N一招「斜插神枝」，身体背转，手中$w由右肩上方反手向下刺出
+xunlei-jian.c L64  $N一式「电闪雷动」，剑走中锋，气势威严，将$n笼罩于重重剑气之中
+xunlei-jian.c L74  $N向前弯身，一招「夫子揖手」，$w忽然从身下刺出，快如流星闪电
+xunlei-jian.c L84  $N横握$w，左右晃动，一招「玉带缠腰」，剑气直逼$n的腰部要害
+xunlei-jian.c L94  $N双手持剑，将$w当做刀使，一招「举火烧天」，由身后向$n的前上方劈去
+xunlei-jian.c L104  $N侧身向$n，使出一招「败马斩蹄」，挥动手中$w，直劈$n的下三路
+xunlei-jian.c L114  $N手中$w由右自左，一招「玉女穿针」，$w突然反手刺向$n的$l
+xunlei-jian.c L124  $N跳步向前，剑尖上指，一招「灵猿登枝」，$w挑向$n的头部要害
+xunlei-jian.c L134  $N一招「苏武挥鞭」，$w随身走，犹如一条白龙，将$n全身上下笼罩
+xunlei-jian.c L144  $N剑尖向下，一招「挑灯看剑」，$w忽然急转直上，剑气将$n的上身要害团团围住
+yanqing-quan.c L4  只见$N飞身一纵，一招「燕子渡水」凌空一拳打向$n的$l
+yanqing-quan.c L11  $N步履一沉，左拳拉开，右拳带风，一招「燕尾手」势不可挡地击向$n$l
+yanqing-quan.c L18  只见$N拉开架式，一招「掠水掌」使得虎虎有风。底下却飞起一脚踢向$n$l
+yanqing-quan.c L25  $N一个转身，左掌护胸，右掌使了个「百花齐放」往$n当头一拳
+yanqing-quan.c L32  只见$N拉开架式，一招「平推掌」使得虎虎有风，数只手掌一齐击向$n的$l
+yanqing-quan.c L39  $N一个转身，左掌护胸，右掌使了个「燕青逸翔」往$n当头拂过
+yanxing-dao.c L6  $N使出「让字诀」，上身侧过，手中$w斜斜砍出，一道白光劈向$n
+yanxing-dao.c L15  $N使出「打字诀」，左手护顶，右手$w化作一道白芒直向$n的$l砍落
+yanxing-dao.c L24  $N使出「顶字诀」，$w斜上招架，顺势下剁，刀光不停指向$n的$l
+yanxing-dao.c L32  $N使出「引字诀」，侧身而上，身形突闪，$w猛地弹出，把$n绞在刀光中
+yanxing-dao.c L41  $N使出「套字诀」，左手急速缠住$n左手，手中$w一阵乱披风，刀光罩住$n
+yanxing-dao.c L50  $N使出「陈字诀」，身法变得轻灵飘忽，捉摸不透，手中$w光反卷向$n的$l
+yanxing-dao.c L59  $N使出「探字诀」，轻盈地一个急转身，右手$w尽力向前，直抵$n的$l
+yanxing-dao.c L68  $N凝神使出「逼字诀」，身随意转，手随心动，雪亮的刀光绕着$n疾速转动
+yanxing-dao.c L77  $N凝神使出「藏字诀」，侧身藏刀，刀光陡现，势如千军万马，向$n奔腾而出
+yanxing-dao.c L86  $N凝神使出「错字诀」，双手交叉，只见$w刀光批攉，$n顿觉一阵寒气直逼过来
+yecha-gun.c L5  $N棍势连绵，着着俱是进攻招式，手中$w一连几棍，劈头盖脸地朝着$n砸下
+yecha-gun.c L14  $N点、扎、缠、扫、棍风呼呼，攻势极为凌厉，舞起一团棍影齐齐罩向$n
+yecha-gun.c L23  $N哈哈大笑，单手提棍，手中$w闪电般的直袭而出，砸向$n$l
+yecha-gun.c L32  $N大喝一声，手中$w高高举起，挂着风声劈头盖脸的砸向$n的$l
+yecha-gun.c L41  $N扑身上前，手中$w骤然加紧，刹那间幻起十几条棍影，漫天飞舞，左右缭绕攻到$n的$l
+yecha-gun.c L50  $N纵身跃起，手中$w转得如车轮一般，一棒化数棒直击$n顶门
+yinfeng-dao.c L4  $N身形急晃，一跃而至$n跟前，右掌带着切骨寒气砍向$n的$l
+yinfeng-dao.c L14  $N飞身跃起，双掌至上而下斜砍而出，顿时万千道阴风寒劲从四面八方席卷$n
+yinfeng-dao.c L24  $N平掌为刀，斜斜砍出，掌劲幻出一片片切骨寒气如飓风般裹向$n的全身
+yinfeng-dao.c L34  $N反转右掌对准自己护住全身，突然一个筋斗翻至$n面前，左掌横向$n拦腰砍去
+yinfeng-dao.c L44  $N右掌后撤，手腕一翻，猛地挥掌砍出，幻出一道寒芒直斩向$n的$l
+yingzhao-shou.c L4  在呼呼风声中，$N使一招「苍鹰袭兔」，双手如钩如戢，插向$n的$l
+yingzhao-shou.c L11  $N身形一跃，费神扑上，使出一招「雄鹰展翅」，右手直直抓向$n的$l
+yingzhao-shou.c L18  $N双手平伸，十指微微上下抖动，一招「拔翅横飞」打向$n的$l
+yingzhao-shou.c L25  $N使出一招「迎风振翼」，悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+yingzhao-shou.c L32  $N双手平提胸前，左手护住面门，一招「拨云瞻日」右手推向$n的$l
+yingzhao-shou.c L39  $N使出「搏击长空」，低喝一声，双手化掌为爪，一前一后抓向$n的$l
+yingzhao-shou.c L46  $N使出「鹰扬万里」，双爪如狂风骤雨般对准$n的$l连续抓出
+yingzhua-gong.c L7  $N全身拔地而起，半空中一个筋斗，一式「苍鹰袭兔」，迅猛地抓向$n的$l
+yingzhua-gong.c L17  $N单腿直立，双臂平伸，一式「雄鹰展翅」，双爪一前一后拢向$n的$l
+yingzhua-gong.c L27  $N一式「拔翅横飞」，全身向斜里平飞，右腿一绷，双爪搭向$n的肩头
+yingzhua-gong.c L37  $N双爪交错上举，使一式「迎风振翼」，一拔身，分别袭向$n左右腋空门
+yingzhua-gong.c L47  $N全身滚动上前，一式「飞龙献爪」，右爪突出，鬼魅般抓向$n的胸口
+yingzhua-gong.c L57  $N伏地滑行，一式「拨云瞻日」，上手袭向膻中大穴，下手反抓$n的裆部
+yingzhua-gong.c L67  $N左右手掌爪互逆，一式「搏击长空」，无数道劲气破空而出，迅疾无比地击向$n
+yingzhua-gong.c L77  $N腾空高飞三丈，一式「鹰扬万里」，天空中顿时显出一个巨灵爪影，缓缓罩向$n
+yinhu-zhang.c L4  $N右手托住杖端，一招「天上地下」，左掌居中一击，令其凭惯性倒向$n的肩头
+yinhu-zhang.c L13  $N双眼发红，将手中$w舞成千百根相似，根根砸向$n全身各处要害
+yinhu-zhang.c L22  $N快步跨出，左手平托$w，右掌猛推杖端，顶向$n的胸口
+yinhu-zhang.c L31  $N大喝一声，手中$w如飞龙般自掌中跃出，直向$n的胸口穿入
+yinhu-zhang.c L40  $N横持$w，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+yinhu-zhang.c L49  横持$w，一招「海中求月」，杖端化出无数个圆圈，凝滞沉重，把$n缠在其中
+yinhu-zhang.c L58  $N全身滚倒，$w盘地横飞，突出一招「巨浪滔天」，杖影把$n裹了起来
+yinhu-zhang.c L67  $N单腿独立，$w舞成千百根相似，根根砸向$n全身各处要害
+yinlong-bian.c L9  $N端坐不动，一式「神蛟初现」，手腕力抬，$w滚动飞舞，宛如灵蛇乱颤扫向$n
+yinlong-bian.c L19  $N一式「神蛟再现」，$w抖得笔直，“呲呲”破空声中向$n疾刺而去
+yinlong-bian.c L29  $N内劲到处，将$w抖动转成两个圆圈，一式「神蛟又现」，从半空中往$n缠下
+yinlong-bian.c L39  $N劲走螺旋，一式「吞天裂地势」，$w在$n眼前连变数种招式，忽然从$l处倒卷上来
+yinlong-bian.c L49  $N一声高喝，使出「真天罗势」，$w急速转动，鞭影纵横，似真似幻，绞向$n
+yinlong-bian.c L59  $N含胸拔背，一式「六道轮回势」，力道灵动威猛，劲力从四面八方向$n挤压出去
+yinlong-bian.c L69  $N力贯鞭梢，一招「大吉祥势」，手中$w舞出满天鞭影，排山倒海般扫向$n
+yinlong-bian.c L79  $N力贯鞭梢，一招「龙飞十二重天势」，手中$w舞出满天鞭影，排山倒海般扫向$n
+yinsuo-jinling.c L6  $N端坐不动，一招「对台梳妆」，手中$w抖得笔直，对准$n$l直刺而去
+yinsuo-jinling.c L16  $N身形一转，一招「云龙白鹤」，手中$w如矫龙般腾空一卷，猛地向$n劈头打下
+yinsuo-jinling.c L26  $N力贯鞭梢，一招「明月千里」，手中$w舞出满天鞭影，铺天盖地袭向$n全身
+yinsuo-jinling.c L36  $N一声娇喝，一招「映月无声」，手中$w变换莫测，从意想不到的方位扫向$n
+yinsuo-jinling.c L46  $N飞身一跃而起，凌空一招「影玉徵辉」，$w宛如蛟龙通天，携着飕飕破空之声袭向$n
+yinsuo-jinling.c L56  $N身形飘逸无定，一招「金光泻地」，手中$w幻出无数鞭影，笼罩$n全身
+yinsuo-jinling.c L66  $N身形飘逸无定，一招「蜃楼银沙」，手中$w幻出无数鞭影，笼罩$n全身
+yintuoluo-zhua.c L4  $N全身拔地而起，半空中一个筋斗，一式「鹰飞式」，迅猛地抓向$n的$l
+yintuoluo-zhua.c L14  $N单腿直立，双臂平伸，一式「雄鹰式」，双爪一前一后拢向$n的$l
+yintuoluo-zhua.c L24  $N一式「锁骨爪」，全身向斜里平飞，右腿一绷，双爪搭向$n的肩头
+yintuoluo-zhua.c L34  $N双爪交错上举，使一式「夺魂勾」，一拔身，分别袭向$n左右腋空门
+yintuoluo-zhua.c L44  $N全身滚动上前，一式「神鹰式」，右爪突出，鬼魅般抓向$n的胸口
+yintuoluo-zhua.c L54  $N伏地滑行，一式「血鹰爪」，上手袭向膻中大穴，下手反抓$n的裆部
+yinyang-ren.c L5  $N使一式「虚式分金」，手中$w由左至右横扫向向$n的$l
+yinyang-ren.c L14  $N踏上一步，「荆轲刺秦」，手中$w盘旋飞舞出一道金光劈向$n的$l
+yinyang-ren.c L23  $N手中$w一抖，一招「九品莲台」，斜斜反腕撩出，攻向$n的$l
+yinyang-ren.c L32  $N手中$w连绕数个大圈，一式「刚柔并济」，一道光飞向$n的$l
+yinyang-ren.c L41  $N手中$w斜指苍天，一式「日月无华」，对准$n的$l斜斜击出
+yinyang-ren.c L50  $N一式「天罡汇聚」，$w飞斩盘旋，如疾电般射向$n的胸口
+yinyang-ren.c L59  $N手中$w一沉，一式「行影相随」，无声无息地滑向$n的$l
+yinyang-ren.c L68  $N手中$w斜指苍天，剑芒吞吐，一式「岁月无声」，对准$n的$l斜斜击出
+yinyang-ren.c L77  $N左指凌空虚点，右手$w逼出丈许雪亮光芒，一式「流水无情」刺向$n的咽喉
+yinyang-ren.c L86  $N合掌跌坐，一式「刀光剑影」，$w自怀中跃出，如疾电般射向$n的胸口
+yinyang-zhang.c L5  $N使出一招「山阴手」，运掌如飞，招招直打$n的$l
+yinyang-zhang.c L15  $N使出一招「千层刃」，双掌急运内力，带着凛冽的掌风直拍$n的$l
+yinyang-zhang.c L25  $N惨然一声长啸，一招「消魂刀」，双掌猛然击下，直扑$n的要脉
+yinyang-zhang.c L35  $N骨骼暴响，双臂忽然暴长数尺，一招「离魂掌」直直攻向$n的$l
+yinyang-zhang.c L45  $N施展出一招「夺魂手」，双掌缤纷拍出，陡然间双掌已至$n跟前
+yipai-liangsan.c L8  $N一掌拍向$n，没有什么章法
+yipai-liangsan.c L17  $N深深吸了一口气，双掌划了一个圈子，缓缓拍向$n，掌力有如排山倒海一般
+yitian-jian.c L4  $N剑尖剑芒暴长，一招「倚天寒芒」，手中$w大开大阖，剑芒直刺$n的$l
+yitian-jian.c L14  $N剑芒吞吐，单手$w一招「翻江倒海」，剑势曼妙，剑光直逼向$n的$l
+yitian-jian.c L24  $N一式「神剑佛威」，屈腕云剑，剑光如彩碟纷飞，幻出点点星光飘向$n
+yitian-jian.c L34  $N挥剑分击，剑势自胸前跃出，$w一式「群邪辟易」，毫无留恋之势，刺向$n
+yitian-jian.c L44  $N左手剑指划转，腰部一扭，右手$w一记「荡妖除魔」自下而上刺向$n的$l
+yiyang-zhi.c L11  $N右手食指微点，出招「晓天初阳」，一股雄浑的一阳指力射向$n，出手沉稳，招数正大
+yiyang-zhi.c L22  $N一指「日出霞光」，激出的一股罡气涌向$n，看似是温淳平和，但沛然浑厚，无可与抗
+yiyang-zhi.c L33  忽听嗤嗤轻响，一股柔和的气流自$N手指涌出，正是一招「阳春暖融」，缓缓点向$n$l
+yiyang-zhi.c L44  $N一步跨到$n身后，又如闪电般跃回，一式「鲁阳返日」，右手食指疾出，指向$n的$l
+yiyang-zhi.c L55  $N左手轻扬，右手食指挟着雄浑内力疾点$n的$l，招式光明坦荡，正是一式「阳春白雪」
+yiyang-zhi.c L66  $N身影飘起，一式「阳钩挥天」，身形自上而下闪出，右手猛然劲点向$n的$l
+yiyang-zhi.c L77  $N踏前一步，伸指凌空轻轻一点，$n只觉气息一紧，已被「赤日焦阳」的刚阳气劲触到$l
+yiyang-zhi.c L88  $N衣袖轻摆，罡阳柔气从袖底挥出，涌向$n的$l，正是玄功若神的一招「晓阳云暖」
+yiyang-zhi.c L99  $N面带微笑，伸出食指点向$n胸口，这招「暮云映日」劲气弥漫，却无丝毫破空之声
+yiyang-zhi.c L110  $N左掌斜削，突然间变掌为指，嗤的一式「丹凤朝阳」，使出一阳指力，疾点$n的$l
+yiyang-zhi.c L121  $N食指微屈，一指「九天乾阳」点出，气象森严，雍容肃穆，威猛之中不脱王者风度
+yiyang-zhi.c L132  $N头顶白气氤氲，渐聚渐浓，便似蒸笼一般，食指伸出，一式「三阳开泰」按向$n$l
+yiyang-zhi.c L158  $N嘴角轻笑，提$w平胸，看准时机一杖挥出，激起呼呼风声，迅猛无比地直插$n$l
+yiyang-zhi.c L165  $N左手捏个杖诀，右腕传动，将一阳指神功化于$w之上，出杖凝重，平平正正地打向$n
+yiyang-zhi.c L172  只见$N屏息凝神，脚步沉着，杖走刀势，一式横劈，砍向$n$l，招式威猛正大
+yiyang-zhi.c L179  $N脚下步法微变，身随杖走，端凝自重的一杖向$n击出，轻灵中却也不失王者气象
+yiyang-zhi.c L186  $N平推一杖，手中的$w看似渐渐沉重，使动时略比先前滞涩，但实是举轻若重，威猛之极
+yizhi-chan.c L6  $N双指并拢，一式「佛恩济世」，和身而上，左右手一前一后戳向$n的胸腹间
+youming-zhi.c L7  $N左手轻轻拨动，五指徐徐弹出拨，一式「元神出窍」，拂向$n全身经脉
+youming-zhi.c L16  $N俯身掠向$n，一式「鬼魅穿心」，化掌成指，汹涌袭向$n，正是其要脉所在
+youming-zhi.c L27  $N双手扭曲如灵蛇，一式「血鬼锁心」施出，左右并用，陡然插向$n的双目
+youming-zhi.c L38  $N一式「炼狱鬼嚎」，左手抽回，右手前探，戟指点向$n的脑后脊髓
+youming-zhi.c L49  $N使一式「孤魂驭魔」，身影变幻不定地掠至$n身后，猛地拍向$n左前胸
+youming-zhi.c L60  $N两臂大开大阖，一式「妖风袭体」，劲力透彻，顿时激出数道劲气逼向$n
+youshen-zhang.c L12  $N身形游走不定，在$n身旁围绕数圈，陡然间“呼”的一掌向$n$l劈落
+youshen-zhang.c L21  $N身形一展，已然拔地而起，双掌缤纷拍出数掌，尽数攻向$n的$l
+youshen-zhang.c L30  $N抽身跃起，退后数步，陡然间却又疾身而上，朝着$n的$l处猛拍一掌
+yuanshi-jian.c L6  $N纵步上前，手中$w斜斜刺出，也不知其刺向何方，$n完全无法招架
+yuanshi-jian.c L15  $N退后三尺，手中$w猛的反身递出，制敌机先，疾刺$n的$l
+yuanshi-jian.c L24  $N手中的$w向$n直直刺去, 这看似很平凡的一招竟然含着巨大的杀着
+yuanshi-jian.c L33  $N一声大喝，手中$w随意挥洒，幻出许许剑芒，逼得$n连连后退
+yuanshi-jian.c L42  $N手中$w光芒闪烁，在许许剑芒中递出杀着，完全出自$n意料之外
+yuanshi-jian.c L51  $N手中$w斜斜刺出，虚虚实实，笼罩$n四周，完全封所了$n的退路
+yuanshi-jian.c L60  $N足尖在地上一点而起，半空中点出千万寒星，分刺$n各处要害
+yuanshi-jian.c L69  $N飞身跃起，手中$w舞出无数个闪烁的剑花，满天闪落而下，制$n于其中
+yuanshi-jian.c L78  $N身行晃动不定，手中$w挥洒而出，划出万点迅捷无比的寒星洒向$n
+yuanshi-jian.c L87  $N随意挥洒手中$w，顿时幻出万般剑芒, 数股剑气从剑芒中递出，直知贯向$n
+yuanshi-jian.c L96  $N手中$w遥指苍天，剑芒吞吐不定，陡然间剑芒暴涨，对准$n的$l直贯而去
+yuanshi-jian.c L105  $N一声巨喝，体内真气迸发，只见$w从天而降，一股强大的剑气席卷$n全身
+yuenv-jian.c L8  $N手中$w轻轻点向$n的$l，迅疾无比
+yuenv-jian.c L17  $N长跃而起，手中的$w挽了一个剑花，猛然刺向$n
+yuenv-jian.c L26  $N使出回身侧步，手中的$w斜刺$n的$l
+yuenv-jian.c L35  $N却身提步，手中的$w似挡飞挡，似进非进，忽的直刺$n
+yuenv-jian.c L44  $N手中$w颤动的极快，只幌得$n眼花撩乱，浑不知从何攻来
+yuenv-jian.c L53  $N剑柄提起，剑尖下指，有如提壶斟酒，直挥$n的$l
+yuenv-jian.c L62  $N手中$w由内自外一刺，没有任何花巧，然而来是快得不可思议
+yuenv-jian.c L71  $N轻叹一声，手中的$w化作一到长弧点向$n
+yuenv-jian.c L80  $N一抖手中的$w，挽出数个剑花，笼罩了$n
+yuenv-jian.c L89  $N一声轻笑，手中$w幻化作满天星点，不知刺向$n的何处
+yuezhao-gong.c L5  在呼呼风声中，$N使一招「越爪手」，双手如钩如戢，插向$n的$l
+yuezhao-gong.c L15  $N身形一跃，费神扑上，使出一招「追云手」，右手直直抓向$n的$l
+yuezhao-gong.c L25  $N双手平伸，十指微微上下抖动，一招「蟠龙手」打向$n的$l
+yuezhao-gong.c L35  $N使出一招「追风逐电」，悄无声息的游走至$n身前，猛的一爪奋力抓向$n的$l
+yuezhao-gong.c L45  $N双手平提胸前，左手护住面门，一招「单刀赴会」右手推向$n的$l
+yuezhao-gong.c L55  $N使出「双龙开破」，低喝一声，双手化掌为爪，一前一后抓向$n的$l
+yuezhao-gong.c L65  $N右腿斜插$n二腿之间，一招「三顾茅庐」，上手取目，下手反勾$n的裆部
+yuezhao-gong.c L75  $N使出「卧薪尝胆」，双爪如狂风骤雨般对准$n的$l连续抓出
+yujiamu-quan.c L9  $N并举双拳，使出一招「灌顶」，当头砸向$n的$l
+yujiamu-quan.c L16  $N使出一招「解苦」，身形一低，左手护顶，右手一拳击向$n的裆部
+yujiamu-quan.c L23  $N使出一招「颦眉」，左拳虚击$n的前胸，一错身，右拳横扫$n的太阳穴
+yujiamu-quan.c L30  $N神形怪异，使一招「嗔恚」，双拳上下击向$n的$l
+yujiamu-quan.c L37  $N使出一招「静寂」，双拳交错，缓缓击出，劲气直指$n的$l
+yujiamu-quan.c L44  $N微微一笑，使出一式「妙音」，双拳前后击出，直取$n的左胸
+yujiamu-quan.c L51  $N使出一招「明心」，全身疾转，双拳横扫$n的$l
+yujiamu-quan.c L58  $N飞身一跃，使出一招「制胜」，一拳猛击$n咽喉
+yujian-shu.c L6  $N剑势忽缓而不疏，剑意有余而不尽，化数剑为一剑，向$n慢慢推去
+yujian-shu.c L15  $N剑意突焕气象森严，便似千军万马奔驰而来，剑势击向$n
+yujian-shu.c L24  $N满场游走，东刺一剑，西刺一剑，令$n莫明其妙，分不出$N剑法的虚实
+yujian-shu.c L33  $N抱剑旋身，转到$n身后，杂乱无章地向$n刺出一剑，不知使的是什么剑法
+yujian-shu.c L42  $N突然一剑点向$n的$l，虽一剑却暗藏无数后着，$n手足无措，不知如何是好
+yujian-shu.c L51  $N剑挟刀势，大开大阖地乱砍一通，但招招皆击在$n攻势的破绽，迫得$n不得不守
+yujian-shu.c L60  $N反手横剑刺向$n的$l，这似有招似无招的一剑，威力竟然奇大，$n难以看清剑招来势
+yujian-shu.c L69  $N举剑狂挥，迅速无比地点向$n的$l，却令人看不出其所用是什么招式
+yujian-shu.c L78  $N随手一剑指向$n，落点正是$n的破绽所在，端的是神妙无伦，不可思议
+yunhe-jian.c L4  $N剑尖向右，绕身一周，一式「百鹤鸣晓」，$w突然向$n的$l刺去，
+yunhe-jian.c L14  $N使出一式「仙鹤西来」，身体凌空侧翻，一剑从身下刺出
+yunhe-jian.c L24  $N左手剑指血指，右手$w使出一招「乘鹤东归」，由上至下猛向$n的$l劈刺
+yunhe-jian.c L34  $N撤步缩身，$w按藏于臂下，一招「一鹤冲宵」，快如闪电般刺向$n的$l
+yunhe-jian.c L44  $N踏步向前，一式「鹤贝相争」，手中长剑摆动，剑尖刺向$n的$l
+yunhe-jian.c L54  $N一招「云鹤三舞」，身体背转，手中$w由右肩上方反手向下刺出
+yunhe-jian.c L64  $N一式「云鹤七舞」，剑走中锋，气势威严，将$n笼罩于重重剑气之中
+yunhe-jian.c L74  $N向前弯身，一招「云鹤九舞」，$w忽然从身下刺出，快如流星闪电
+yunhe-jian.c L84  $N横握$w，左右晃动，一招「鹤舞十二天」，剑气直逼$n的腰部要害
+yunlong-bian.c L6  $N单手一扬，一招「开天辟地」，手中$w抖得笔直，对准$n当头罩下
+yunlong-bian.c L16  $N身形一转，一招「龙腾四海」，手中$w如矫龙般腾空一卷，猛地击向$n
+yunlong-bian.c L26  $N唰的一抖长鞭，一招「矫龙出水」，手中$w抖得笔直，刺向$n双眼
+yunlong-bian.c L36  $N力贯鞭梢，一招「破云见日」，手中$w舞出满天鞭影，排山倒海般扫向$n全身
+yunlong-bian.c L46  $N运气于腕，一招「开山裂石」，手中$w向一根铜棍般直击向$n
+yunlong-bian.c L56  $N单臂一挥，一招「玉带围腰」，手中$w直击向$n腰肋
+yunlong-bian.c L66  $N高高跃起，一招「大漠孤烟」，手中$w笔直向$n当头罩下
+yunlong-jian.c L6  $N使一式「悠悠顺自然」，手中$w嗡嗡微振，幻成一条白光刺向$n的$l
+yunlong-jian.c L14  $N错步上前，使出「来去若梦行」，剑意若有若无，$w淡淡地向$n的$l挥去
+yunlong-jian.c L22  $N一式「志当存高远」，纵身飘开数尺，运发剑气，手中$w遥摇指向$n的$l
+yunlong-jian.c L30  $N纵身轻轻跃起，一式「表里俱澄澈」，剑光如水，一泻千里，洒向$n全身
+yunlong-jian.c L38  $N手中$w中宫直进，一式「随风潜入夜」，无声无息地对准$n的$l刺出一剑
+yunlong-jian.c L46  $N手中$w一沉，一式「润物细无声」，无声无息地滑向$n的$l
+yunlong-jian.c L54  $N手中$w斜指苍天，剑芒吞吐，一式「云龙听梵音」，对准$n的$l斜斜击出
+yunlong-jian.c L62  $N左指凌空虚点，右手$w逼出丈许雪亮剑芒，一式「万里一点红」刺向$n的咽喉
+yunlong-jian.c L70  $N合掌跌坐，一式「我心化云龙」，$w自怀中跃出，如疾电般射向$n的胸口
+yunlong-jian.c L78  $N呼的一声拔地而起，一式「日月与同辉」，$w幻出万道光影，将$n团团围住
+yunlong-jian.c L86  $N随风轻轻飘落，一式「清风知我意」，手中$w平指，缓缓拍向$n脸颊
+yunlong-jian.c L94  $N剑尖微颤作龙吟，一招「高处不胜寒」，切骨剑气如飓风般裹向$n全身
+yunlong-jian.c L102  $N募的使一招「红叶舞秋山」，顿时剑光中几朵血花洒向$n全身
+yunlong-shou.c L6  $N一式「草木皆兵」，十指伸缩，虚虚实实地袭向$n的全身要穴
+yunlong-shou.c L14  在呼呼风声中，$N使一招「捕风捉影」，双手如钩如戢，插向$n的$l
+yunlong-shou.c L22  $N双拳挥舞，一式「浮云去来」，两手环扣，拢成圈状，猛击$n的下颌
+yunlong-shou.c L30  $N双手平伸，十指微微上下抖动，一招「十指乾坤」打向$n的$l
+yunlong-shou.c L38  $N左手护胸，腋下含空，右手五指如钩，一招「抱残守缺」插向$n的顶门
+yunlong-shou.c L46  $N右腿斜插$n二腿之间，一招「掏虚抢珠」，上手取目，下手反勾$n的裆部
+yunlong-shou.c L54  $N一手虚指$n的剑诀，一招「空手入刃」，劈空抓向$n手中的兵刃
+yunlong-shou.c L62  $N左手指向$n胸前的五道大穴，右手斜指太阳穴，一招「降龙伏虎」使$n进退两难
+yunlong-shou.c L70  $N一手顶天成爪，一手指地，一招「拨云见日」,劲气笼罩$n的全身
+yunlong-shou.c L78  $N一式「如烟往事」，拳招若隐若现，若有若无，缓缓地拍向$n的丹田
+yunlong-shou.c L86  $N随意挥洒，使一式「我心依旧」，掌心微红,徐徐拍向$n的$l
+yunlong-zhua.c L6  $N全身拔地而起，半空中一个筋斗，一式「凶鹰袭兔」，迅猛地抓向$n的$l
+yunlong-zhua.c L15  $N单腿直立，双臂平伸，一式「雄鹰展翅」，双爪一前一后拢向$n的$l
+yunlong-zhua.c L24  $N一式「拔翅鹰飞」，全身向斜里平飞，右腿一绷，双爪搭向$n的肩头
+yunlong-zhua.c L33  $N双爪交错上举，使一式「迎风振翼」，一拔身，分别袭向$n左右腋空门
+yunlong-zhua.c L42  $N全身滚动上前，一式「飞龙献爪」，右爪突出，鬼魅般抓向$n的胸口
+yunlong-zhua.c L51  $N伏地滑行，一式「顶天立地」，上手袭向膻中大穴，下手反抓$n的裆部
+yunlong-zhua.c L60  $N左右手掌爪互逆，一式「搏击长空」，无数道劲气破空而出，迅疾无比地击向$n
+yunlong-zhua.c L69  $N腾空高飞三丈，一式「鹰扬万里」，天空中顿时显出一个巨灵爪影，缓缓罩向$n
+yunlong-zhua.c L78  $N忽的拨地而起，使一式「苍龙出水」，身形化作一道闪电射向$n
+yunlong-zhua.c L87  $N微微一笑，使一式「万佛朝宗」，双手幻出万道金光,直射向$n的$l
+yunu-sword.c L10  $N使一招「穿针引线」，脚踏中宫，手中$w直指$n$l
+yunu-sword.c L15  $N剑随身转，一招「天衣无缝」，撒出一片剑影，罩向$n的$l
+yunu-sword.c L20  $N舞动$w，使出一招「夜绣鸳鸯」剑光忽左忽右，闪烁不定，直刺$n的$l
+yunu-sword.c L26  $N一声娇喝，祭出「织女穿梭」，手中$w化为一道弧光，射向$n的$l
+yunu-sword.c L32  $N忽然蹂身直上，一招「小鸟依人」，手中$w自下往上刺向$n的$l
+yunv-jian.c L4  $N一招「落叶飘飞」，身形斜飞，手中$w轻轻点向$n的$l
+yunv-jian.c L11  $N长跃而起，「流云经天」，$w猛然下刺
+yunv-jian.c L18  $N使出「浪迹天涯」，挥剑直劈，威不可当
+yunv-jian.c L25  $N使「手揽星空」一招自上而下搏击，模拟冰轮横空、清光铺地的光景
+yunv-jian.c L32  $N手中$w颤动，如鲜花招展来回挥削，只晃得$n眼花缭乱，浑不知从何攻来
+yunv-jian.c L39  $N使出「浪迹天涯」剑柄提起，剑尖下指，有如提壶斟酒，直挥$n的$l
+yunv-jian.c L46  $N手中$w由内自外一刺，左手如斟茶壶，使出「抚琴按箫」来
+yunzhou-fufa.c L6  $N右手微抬，一招「长空万里」，手中$w笔直刺向$n
+yunzhou-fufa.c L14  $N身形一转，手中$w如矫龙般腾空一卷，猛地向$n劈头打下
+yunzhou-fufa.c L22  $N一声长啸，手中$w挥舞得呼呼作响，如长龙般地袭向$n全身
+yunzhou-fufa.c L30  $N身法忽变，忽左忽右，手中$w龙吟不定只向$n$l
+yunzhou-fufa.c L38  $N飞身一跃而起，$w宛如游龙，破空而下，攻向$n
+yuyue-yuyuan.c L4  $N使出「鱼跃于渊」，身形飞起，双掌并在一起向$n的$l劈下
+zhemei-shou.c L5  $N一招「吹梅笛怨」，双手横挥，抓向$n
+zhemei-shou.c L15  $N一招「黄昏独自愁」，身子跃然而起，抓向$n的头部
+zhemei-shou.c L25  $N一招「寒山一带伤心碧」，双手纷飞，$n只觉眼花缭乱
+zhemei-shou.c L35  $N一招「梅花雪落覆白苹」，双手合击，$n只觉无处可避
+zhemei-shou.c L45  $N一招「砌下落梅如雪乱」，双手飘然抓向$n
+zhemei-shou.c L56  $N双手平举，一招「云破月来花弄影」击向$n
+zhemei-shou.c L66  $N一招「花开堪折直须折」，拿向$n，似乎$n的全身都被笼罩
+zhemei-shou.c L77  $N左手虚晃，右手一记「红颜未老恩先绝」击向$n的头部
+zhemei-shou.c L87  $N施出「虚妄笑红」，右手横扫$n的$l，左手攻向$n的胸口
+zhemei-shou.c L97  $N施出「玉石俱焚」，不顾一切扑向$n
+zhengliangyi-jian.c L4  $N一式「顺水推舟」，$N手中$w指向自己左胸口，剑柄斜斜向右外，缓缓划向$n的$l
+zhengliangyi-jian.c L14  $N身形微侧，左手后摆，右手$w一招「横扫千军」，直向$n的腰间挥去
+zhengliangyi-jian.c L24  $N纵身近前，$w斗然弯弯弹出，剑光爆长，一招「峭壁断云」，猛地刺向$n的胸口
+zhengliangyi-jian.c L34  $N左手捏个剑决，平推而出，决指上仰，右手剑朝天不动，一招「仙人指路」，刺向$n
+zhengliangyi-jian.c L44  $N剑招忽变，使出一招「雨打飞花」，全走斜势，但七八招斜势中偶尔又挟着一招正势，教人极难捉摸
+zhengliangyi-jian.c L54  $N手中$w剑刃竖起，锋口向下，一招「大漠平沙」，剑走刀势，劈向$n的$l
+zhengliangyi-jian.c L64  $N一招「木叶萧萧」，$N横提$w，剑尖斜指向天，由上而下，劈向$n的$l
+zhengliangyi-jian.c L74  $N抢前一步，$w微微抖动，剑光点点，一招「江河不竭」，终而复始，绵绵不绝刺向$n
+zhengliangyi-jian.c L84  $N左手剑鞘一举，快逾电光石光，一招「高塔挂云」，用剑鞘套住$n手中兵器，$w直指$n的咽喉
+zhengliangyi-jian.c L94  $N翻身回剑，剑诀斜引，一招「百丈飞瀑」，剑锋从半空中直泻下来，罩住$n上方
+zhengliangyi-jian.c L104  $N一式「雪拥蓝桥」，$N手中剑花团团，一条白练疾风般向卷向$n
+zhengliangyi-jian.c L114  $N腾空而起，突然使出一招「悄然无声」，悄无声息地疾向$n的背部刺去
+zhenjing-baili.c L4  $N大吼一声，双掌使出「震惊百里」，不顾一切般击向$n
+zhenshan-zhang.c L4  $N使出一招「力拔山河」，左掌虚晃一下，右手带起阵阵掌风拍向$n的$l
+zhenshan-zhang.c L13  $N纵身跃起，一式「开碑断石」，双掌自上而下拍向$n的$l
+zhenshan-zhang.c L22  $N双掌呼地拍出，一招「风雨欲来」，带起阵阵飞沙走石，直击向$n的$l
+zhenshan-zhang.c L31  $N双掌齐出，幻做掌影重重，一招「地老天荒」拍向$n$l
+zhentian-quan.c L4  $N马步一立，身子微曲，暗喝一声，一招「望月拜天」，一拳直捅$n的$l
+zhentian-quan.c L14  $N哈哈一笑，左拳由下至上，右拳平平击出，一招「跨日向天」，交替打向$n
+zhentian-quan.c L24  $N对$n一声大喝，使一招「长虹经天」，左拳击出，随即右拳跟上，两重力道打向$n的$l
+zhentian-quan.c L34  $N闷喝一声，双拳向上分开，一记「举火烧天」，拳划弧线，左右同时击向$n的$l
+zhentian-quan.c L44  $N施出「一臂擎天」，一声大吼，一拳凌空打出，拳风直逼$n的$l
+zhentian-quan.c L54  $N一声长啸，双拳交错击出，一招「石破天惊」，拳风密布$n的前后左右
+zhentian-quan.c L64  $N怒吼一声，凌空飞起，一式「天崩地裂」，双拳居高临下，齐齐捶向$n
+zhentian-quan.c L74  $N仰天大笑，势若疯狂，衣袍飞舞，一招「无法无天」，拳风凌厉，如雨点般向$n打去
+zhenyu-quan.c L4  $N站立如松，一式「刀山戮骨」，两股拳风破气而发，击向$n的$l
+zhenyu-quan.c L14  $N一式「火海焚心」，左拳下击，右拳随后直冲，势如地裂
+zhenyu-quan.c L24  $N腾空飞起，一式「归天」，拳式变腿招踢出，$n急忙躲闪
+zhenyu-quan.c L34  $N双拳划开，疾风突起，一式「镇魂」，向$n发出
+zhenyu-quan.c L44  $N两臂后展，拳招变掌，一式「炼狱」，插向$n的掖下死穴
+zhenyu-quan.c L54  $N跨前一步，施一式「修罗索命」，拳变指，点向$n的胸前死穴
+zhenyu-quan.c L64  $N出其不意，从上而下，一式「魂飞魄散」，四周空气先凝集后突爆开
+zhenyu-quan.c L74  $N眼眉一皱，双拳破气齐发，一式「孤山鬼嚎」，击向$n的头额
+zhonghua-aojue.c L19  $N跨出一步，一指缓缓戳向$n的$l，笼罩了方圆数寸的范围
+zhonghua-aojue.c L27  $N一声震喝，随即一掌劈出，中途却忽然一指刺向$n的$l
+zhonghua-aojue.c L35  $N疾走数步，左掌掌劈向$n的肩头，右手食却点向$n的$l，
+zhonghua-aojue.c L43  $N深吸一口气，步步进逼，双掌连环劈向$n的$l
+zhonghua-aojue.c L51  $N身体原地不动，双掌平推，一股掌力凌空奔$n而去
+zhonghua-aojue.c L59  $N足下暗和八卦，步法变幻莫测，左右掌连翻出击，攻向$n
+zhonghua-aojue.c L70  $N跨出一步，手中$w缓缓刺向$n，笼罩了方圆数寸的范围
+zhonghua-aojue.c L78  $N一声震喝，手中的$w随即横扫$n，中途却忽然刺向$n的$l
+zhonghua-aojue.c L86  $N疾走数步，左掌掌劈向$n的肩头，右手的$w却点向$n的$l，
+zhonghua-aojue.c L94  $N深吸一口气，步步进逼，手中的$w连环刺向$n的$l
+zhonghua-aojue.c L102  $N身体原地不动，手中的$w一划，一股内力凌空奔$n而去
+zhonghua-aojue.c L110  $N足下暗合八卦，步法变幻莫测，手中的$w化作数道光芒，攻向$n
+zhongnan-zhi.c L4  $N一招「剑指南山」，右手拇指直刺$n的$l
+zhongnan-zhi.c L12  $N使一招「天荒地老」，左手轻轻一挥，右手刺向$n的膻中大穴
+zhongnan-zhi.c L20  $N双掌翻飞，一招「海枯石烂」，暗藏玄机，中指戳向$n的$l
+zhongnan-zhi.c L28  $N一声大喝，一式「大江东去」，双指齐出，攻向$n的胸口和$l
+zhongnan-zhi.c L36  $N连上数步，一招「乌雀南飞」，左掌劈向$n，右手却暗袭$n的$l
+zhongnan-zhi.c L44  $N双手不住晃动，缓缓逼近$n，一招「冰冻千里」，笼罩了$n的$l
+zhongnan-zhi.c L52  $N一招「寿比南山」，手指不住晃动，不离$n的$l方寸之间
+zhongping-qiang.c L4  $N双手一别，尽力前伸，使出一招「中平无敌」，手中$w平平刺向$n
+zhongping-qiang.c L14  $N手中$w盘旋回转，屈身下蹲，反手一招「夜叉探海」自下向$n刺去
+zhongping-qiang.c L24  $N高高举起$w，迎空抖出数朵枪花，一招「灵蛇出洞」向$n分心扎去
+zhongping-qiang.c L34  $N施出「游龙逆转」，手中$w斜刺消去$n的后招，接着闪电般刺向$n
+zhougong-jian.c L9  $N纵步上前，手中$w斜斜刺出，不知其来路如何，也不知其刺向何方，$n完全无法招架
+zhougong-jian.c L18  $N手中$w猛的反身递出，制敌机先，疾刺$n的$l
+zhougong-jian.c L27  $N面不露色，手中的$w向$n直直刺去, 这看似很平凡的一招竟然含着巨大的杀着
+zhougong-jian.c L36  $N手中$w随意挥洒，幻出许许剑芒, 逼得$n连连后退
+zhougong-jian.c L45  $N手中$w光芒闪烁，在许许剑芒中递出杀着，完全出自$n意料之外
+zhougong-jian.c L54  $N手中$w斜斜刺出，虚虚实实，笼罩$n四周，完全封所了$n的退路
+zhougong-jian.c L63  $N足尖在地上一点而起，半空中点出千万寒星，分刺$n各处要害
+zhougong-jian.c L72  $N飞身跃起，手中$w舞出无数个闪烁的剑花，满天闪落而下，制$n于其中
+zhougong-jian.c L81  $N身行晃动不定，手中$w挥洒而出，划出万点迅捷无比的寒星洒向$n
+zhougong-jian.c L90  $N随意挥洒手中$w，顿时幻出万般剑芒, 数股剑气从剑芒中递出，直知贯向$n
+zhougong-jian.c L99  $N手中$w遥指苍天，剑芒吞吐不定，一式「玉带围腰」，对准$n的$l直贯而去
+zhougong-jian.c L108  $N一式「天如穹庐」，只见$w突然从天而降，一股强大的剑气席卷$n全身
+zhuihun-jian.c L6  $N一招「无常抖索」，$w似幻作无数道银索，四面八方的罩向$n
+zhuihun-jian.c L16  $N一招「煞神当道」，剑锋乱指，攻向$n，$n根本不能分辩$w的来路
+zhuihun-jian.c L26  $N使出「庸医下药」，$w幻一条飞练，带着一股寒气划向$n的$l
+zhuihun-jian.c L36  $N身子向上弹起，左手下指，一招「判官翻簿」，右手$w带着一团剑花，逼向$n的$l
+zhuihun-jian.c L46  $N一招「吊客临门」，左脚跃步落地，右手$w幻成一条雪白的瀑布，扫向$n的$l
+zhuihun-jian.c L56  $N右腿半屈般蹲，$w平指，一招「五鬼投叉」，剑尖无声无色的慢慢的刺向$n的$l
+zhuihun-jian.c L66  $N一招「马面挑心」，剑锋乱指，攻向$n，$n根本不能分辩$w的来路
+zhuihun-jian.c L76  $N使出「阎王掷笔」，$w幻一条飞练，带着一股寒气划向$n的$l
+zhuihun-jian.c L86  $N身子向上弹起，左手下指，一招「孟婆灌汤」，右手$w带着一团剑花，逼向$n的$l
+zhuihun-jian.c L96  $N一招「牛头戮首」，左脚跃步落地，右手$w幻成一条雪白的瀑布，扫向$n的$l
+zhuihun-jian.c L106  $N右腿半屈般蹲，$w平指，一招「怨魂缠足」，剑尖无声无色的慢慢的刺向$n的$l
+zhuihun-jian.c L116  $N一招「人鬼不留」，$w在$n的周身飞舞，令$n眼花缭乱，剑身在半空中突然停住刺向$n的$l
+zhurong-jian.c L5  $N身法迅捷，连出两剑，分袭$n面门和$w，正是一招「横空出世」
+zhurong-jian.c L15  $N以剑画弧，前脚跨出，一式「风扫落叶」，横剑砍向$n$l，
+zhurong-jian.c L26  $N手中$w斜出，径直指向$n$l，正是一招「气冲云霄」
+zhurong-jian.c L37  $N手中$w忽地转动，一式「引火上身」，已顺势刺向$n$l
+zhurong-jian.c L48  $N长啸一声，单脚点地，忽地跃起，挺剑刺向$n$l，正是一招「雁回祝融」
+zigai-jian.c L5  $N左晃右蹿，手中$w突然刺向$n$l，正是一招「峰回路转」
+zigai-jian.c L27  $N以攻为守，以进为退，手中$w刷的一剑「蜻蜓点水」，向$n$l刺去
+zijinbagua-dao.c L8  $N脚踏八卦方位，手中$w横推，由上至下向$n砍去
+zijinbagua-dao.c L17  $N刀锋自下而上划了个半弧，$w一提一收，平刃挥向$n的颈部
+zijinbagua-dao.c L26  $N脚踏八卦方位，斜步上前，将$w舞得如白雾一般压向$n
+zijinbagua-dao.c L35  $N转“嵌”位至“易”位，$w缓缓的斜着向$n推去
+zijinbagua-dao.c L44  $N手拖$w，转身跃起，一道白光射向$n的胸口
+zijinbagua-dao.c L53  $N挥舞$w，上劈下撩，左挡右开，齐齐罩向$n
+zijinbagua-dao.c L62  $N左脚跃步落地，$w顺势往前，挟风声劈向$n的$l
+zijinbagua-dao.c L71  $N蓦的使一招「八卦八阵」，顿时剑光中无数朵刀花从四面八方涌向$n全身
+zilei-jian.c L5  $N手中$w一转，回身一剑，刺向$n$l，正是一招「万紫千红」
+zilei-jian.c L15  只见$N身法陡然加快，施展出「风雨交加」，剑风荡漾，$w瞬间已至$n$l
+zilei-jian.c L25  $N纵身跃起，使出一招「晴空万里」，陡见$w从半空直指$N$l
+zilei-jian.c L35  $N腾空而起，一招「狂风暴雨」来势又准又快，手中$w已到$n$l
+zilei-jian.c L45  $N剑峰忽转，一剑笔直地向$n$l刺来，内劲十足，正是一招「雨过天晴」
+zilei-jian.c L55  $N手中$w猛然回撤，紧接着一剑，气势磅礴，剑气纵横，正是「电闪雷鸣」
+ziwu-daxuefa.c L4  $N一招「子弦相连」，手中$w一颤，疾点向$n的期门穴
+ziwu-daxuefa.c L14  $N吐气开声一招「百丑当道」，$w如灵蛇吞吐，向$n白海穴戳去
+ziwu-daxuefa.c L24  $N向前跨上一步，混身充满战意，手中$w使出「寅时挑灯」，疾点$n的地仓穴
+ziwu-daxuefa.c L34  $N手中的$w自左而右地一晃，使出「神卯环心」带着呼呼风声横打$n的章门穴
+ziwu-daxuefa.c L44  $N飞身跃起，一式「午不过子」，卷起漫天幻影，$w向$n劳宫穴电射而去
+ziwu-daxuefa.c L54  $N凝气守中，$w逼出尺许雪亮笔锋，挥出「己元钧天」，一招快似一招地攻向$n
+ziwu-daxuefa.c L64  $N使出一招「七耀计都」中宫直进，$w颤动不已，中途忽然转而向上打向$n
+ziwu-daxuefa.c L74  $N侧身斜刺一招，正是一式「破煞冲关」卷带着呼呼风声，将$n包围紧裹
+zui-gun.c L7  「蓝采和，提篮劝酒醉朦胧」，$N手中$w半提，缓缓划向$n的$l
+zui-gun.c L17  「何仙姑，拦腰敬酒醉仙步」，$N左掌护胸，右臂挟棍猛地扫向$n的腰间
+zui-gun.c L27  「曹国舅，千杯不醉倒金盅」，$N倒竖$w，指天打地，向$n的$l劈去
+zui-gun.c L37  「韩湘子，铁棍提胸醉拔萧」，$N横提$w，棍端划了个半圈，击向$n的$l
+zui-gun.c L47  「汉钟离，跌步翻身醉盘龙」，$N手中棍花团团，疾风般向卷向$n
+zui-gun.c L57  「铁拐李，踢倒金山醉玉池」，$N单腿支地，一腿一棍齐齐击向$n的$l
+zui-gun.c L67  「张果老，醉酒抛杯倒骑驴」，$N扭身反背，$w从胯底钻出，戳向$n的胸口
+zui-gun.c L77  「吕洞宾，酒醉提壶力千钧」，$N腾空而起，如山棍影，疾疾压向$n
+zuiquan-sanda.c L4  $N连续上步，脚下蹒跚，双拳缓缓划向$n的$l
+zuiquan-sanda.c L12  $N左脚虚踏，全身右转，摆姿扭腰，右臂顺势猛地扫向$n的$l
+zuiquan-sanda.c L20  $N身子往前一晃，伸出双掌，指天打地，猛的向$n的$l劈去
+zuiquan-sanda.c L28  $N脚下一个不稳，身子顿时向前一倾，双掌顺势拍出，如闪电一般切向$n
+zuiquan-sanda.c L36  $N摇摇晃晃，偏偏倒倒，可双拳却拳出如风，笼罩着$n头，胸，腹三处要害
+zuiquan-sanda.c L44  $N醉眼朦胧，但却举重若轻，一声大喝，喷出一口酒气，单掌挟千钧之力拍向$n
