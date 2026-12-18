@@ -1,4 +1,4 @@
-# 单人基础运动试验场
+# 单人基础运动
 
 从仓库根目录运行 `.\scripts\fight.cmd solo` 打开 [SoloMotionScene](SoloMotionScene.tscn)。[场景控制器](SoloMotionScene.cs) 将[三维姿态](../../../core/Solo/README.md)正交投影成红色剪影。底部时间轴显示当前单程，可点击定位。
 
@@ -16,15 +16,15 @@
 
 运行 `.\scripts\fight.cmd solo-media` 会在 `scratch/solo-motion/<时间戳>/` 导出逐帧 PNG、六姿态图 `grid.png` 和 1280×720、60 FPS 的无声 `solo.mp4`。路线 A 和 B 各往返一次，去程看纯色轮廓，返程看关节点与重心。
 
-## 反向启动原片复现
+## 反向启动
 
-从仓库根目录运行 `.\scripts\fight.cmd reversal`，在固定镜头下查看《武器大师》原版 F530～543 的收步、站高、头肩换向、蹬离和反向落脚。空格暂停，方向键逐帧，S 切换半速，B 查看关节、估计重心和支撑脚，点击时间轴可定位。
+从仓库根目录运行 `.\scripts\fight.cmd reversal`，在固定镜头下查看收步、站高、头肩换向、蹬离和反向落脚。空格暂停，方向键逐帧，S 切换半速，B 查看关节、估计重心和支撑脚，点击时间轴可定位。
 
 `.\scripts\fight.cmd reversal-media` 导出无声 `reversal.mp4` 和六姿态图到 `scratch/solo-motion/reversal/<时间戳>/`。视频先原速再半速，两遍之间切回起始位置。
 
 ## 单人原片对照
 
-运行 `.\scripts\fight.cmd sparky` 打开 [SparkyStudyScene](SparkyStudyScene.tscn)。请保留本地 `reference/mov/*BV1Ny4y147J2.mp4` 原文件。按文件实际 48 FPS 取 F1236～1285，左侧是原片裁框，右侧是同镜头下的实时重建。地面短刻度跟随摄影机，青色横线标出支撑脚。首尾回放处会切回起始姿态。
+运行 `.\scripts\fight.cmd sparky` 打开 [SparkyStudyScene](SparkyStudyScene.tscn)。请保留本地 `reference/mov/*BV1Ny4y147J2.mp4` 原文件。左侧是原片裁框，右侧是同镜头下的实时重建。地面短刻度跟随摄影机，青色横线标出支撑脚。首尾回放处会切回起始姿态。
 
 | 操作 | 作用 |
 |---|---|

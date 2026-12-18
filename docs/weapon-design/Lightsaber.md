@@ -1,6 +1,5 @@
 # Lightsaber · 光剑武器设计定稿
 
-> **视觉与动作参考基准**：[`reference/01_BV1WV411R7Rk_光剑决斗.mp4`](../../reference/01_BV1WV411R7Rk_光剑决斗.mp4)（原片第 130、146、151 帧投影基准）。
 > **定位**：本文档是 `FlashManFight` 首期核心武器（单手/双手通用直柄光剑）的外观尺寸、握持几何、碰撞有效区、残影反馈与 `Step 2` 动作资产设计的唯一事实源。
 
 ![Lightsaber：常态与快挥外观](Lightsaber.png)
@@ -9,7 +8,7 @@
 
 ## 1. 外观与固定比例（以角色头径 `D` 为基准）
 
-以 [RedStickman](../role-design/RedStickman.md) 的可见头径 `D`（基准 `57.2 px`）为统一度量单位。原片实测投影：头径约 `58 px`、剑柄约 `53 px`、亮刃约 `104–106 px`、白芯约 `4–5 px`。
+以 [RedStickman](../role-design/RedStickman.md) 的可见头径 `D`（基准 `57.2 px`）为统一度量单位。
 
 | 部位 | 固定比例（`D`） | 基准像素（`D = 57.2`） | 外观与结构 |
 | --- | ---: | ---: | --- |
@@ -26,8 +25,8 @@
 | 配色主题 | 白芯 | 光晕主色 | 适用角色 |
 | --- | --- | --- | --- |
 | 猩红（默认定稿） | `#FFFFFF` | `#FF1B05` | RedStickman |
-| 冰青（参考原片蓝方） | `#FFFFFF` | `#18C8FF` | CyanStickman |
-| 翠绿（参考原片绿方） | `#FFFFFF` | `#38E048` | GreenStickman |
+| 冰青 | `#FFFFFF` | `#18C8FF` | CyanStickman |
+| 翠绿 | `#FFFFFF` | `#38E048` | GreenStickman |
 
 红光/彩光按多阶胶囊由外向内分层衰减，不整体拉亮背景画面。外观绘制由 [ReferenceSaberDrawing](../../src/desktop/drawing/ReferenceSaberDrawing.cs) 集中定义。
 

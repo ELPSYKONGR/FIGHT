@@ -3,3 +3,4 @@
 *.cmd text eol=crlf
 /reference/**/*.mp4 filter=lfs diff=lfs merge=lfs -text
 /reference/**/*.fbx filter=lfs diff=lfs merge=lfs -text
+/scratch/光剑对决测试/reference/**/*.mp4 filter=lfs diff=lfs merge=lfs -text

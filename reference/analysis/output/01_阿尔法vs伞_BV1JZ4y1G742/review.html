@@ -19,6 +19,22 @@ article div{border-top:1px solid #476575;padding:2px 0 10px}p{margin:2px 0}#spec
 <input id="slider" type="range" min="0" max="251" value="0" aria-label="帧号">
 <div class="bar"><button id="prev">←</button><button id="play">播放</button><button id="next">→</button><select id="speed" aria-label="播放速度"><option value="1">原速</option><option value=".5">½ 倍速</option><option value=".25">¼ 倍速</option></select>
 <button id="mute">静音</button><button id="loop">循环本段</button><select id="seg" aria-label="时间分段"></select><output id="time"></output></div>
+<section aria-label="剧本与交互复看" style="margin-top:16px">
+<div class="bar"><label for="story">剧本与交互</label>
+<select id="story">
+<option value="">选择回合循环复看</option>
+<option value="1" data-start="0" data-end="36" data-question="拿掉第一次闪光，靠哪两个动作还能看出交手将至？">1　开场与试探 · F0–36</option>
+<option value="2" data-start="37" data-end="60" data-question="先看黑方。哪一帧开始，原本后撤的人反而在缩短距离？">2　低姿转反扑 · F37–60</option>
+<option value="3" data-start="61" data-end="92" data-question="两人贴得最近时，手和脚还在做什么？分开前谁先改变高度？">3　相持与分离 · F61–92</option>
+<option value="4" data-start="93" data-end="142" data-question="为什么连续横闪之后，画面焦点会转到右边那把伞？">4　远近转换 · F93–142</option>
+<option value="5" data-start="143" data-end="172" data-question="在伞面遮住画面前记住双方的位置。重新出现时先认出了谁？">5　遮挡换边 · F143–172</option>
+<option value="6" data-start="173" data-end="183" data-question="右边已经压低时，左边的腿收到身体下面了吗？">6　错开恢复 · F173–183</option>
+<option value="7" data-start="184" data-end="205" data-question="两人仍隔得很远，什么东西先穿过中间的空白？">7　远距离再接触 · F184–205</option>
+<option value="8" data-start="206" data-end="251" data-question="切黑前最后能确认的变化是什么？哪些结果仍然没有给出？">8　未决收尾 · F206–251</option>
+</select>
+<a href="剧本与交互拆解.md">回合拆解与原创改写</a></div>
+<p id="question" aria-live="polite" style="color:#bde977;margin-top:6px"></p>
+</section>
 <article><div><h2 id="name"></h2><p id="desc"></p><small id="data"></small></div><div><h2>关系与结果</h2><p id="event"></p><small id="limit"></small></div><div><h2>最近画面重音与声音候选</h2><p id="aud"></p><small>正数为声音较晚。超过 ±1 帧不作同步配对。</small></div></article>
 <details open><summary>26 个关系事件 · 点击跳转到代表帧</summary><section id="rel"></section></details>
 <details><summary>频谱与声音变化 · 点击定位</summary><div id="spectrum"><img src="spectrum.png" alt="频谱及频谱变化曲线"><i id="cursor"></i></div><small>绿色竖线标记画面，橙色标记频谱变化候选。音频比视频长约 42 ms。</small></details>
@@ -45,7 +61,22 @@ function show(n){
 }
 function go(n){v.pause();show(n);v.currentTime=(f+.25)/24
  if(loop&&(f<loop.start||f>loop.end))toggleLoop()}
-function toggleLoop(){loop=loop?null:segments.find(s=>f<=s.end);$('loop').classList.toggle('on',!!loop)}
+function setLoop(range,story=null){
+ loop=range
+ $('loop').classList.toggle('on',!!loop)
+ $('loop').textContent=story?'退出回合循环':loop?'退出本段循环':'循环本段'
+ $('story').value=story?.value??''
+ $('question').textContent=story?.dataset.question??''
+}
+function toggleLoop(){setLoop(loop?null:segments.find(s=>f<=s.end))}
+function selectStory(){
+ const option=$('story').selectedOptions[0]
+ if(!option?.value){setLoop(null);return}
+ const range={start:Number(option.dataset.start),end:Number(option.dataset.end)}
+ setLoop(range,option)
+ go(range.start)
+}
+$('story').onchange=selectStory
 for(const s of segments)$('seg').add(new Option(s.id+'　'+s.title,s.start))
 for(const r of relations){let b=document.createElement('button');b.dataset.id=r.id;b.innerHTML='<small>'+r.id+'　F'+r.start+'–'+r.end+'</small><br>'+r.type;b.onclick=()=>go(r.key);$('rel').append(b)}
 $('prev').onclick=()=>go(f-1);$('next').onclick=()=>go(f+1)
@@ -64,5 +95,14 @@ document.onkeydown=e=>{if(e.target.tagName==='SELECT')return
 if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();go(f+(e.key==='ArrowLeft'?-1:1))}}
 $('spectrum').onclick=e=>{const r=$('spectrum').getBoundingClientRect();go(Math.floor(((e.clientX-r.left)/r.width-.04)/.9375*10.541202*24))}
 show(0)
-v.onloadedmetadata=()=>{if(f===0)go(87)}
+v.onended=()=>{if(loop){v.currentTime=loop.start/24;v.play()}}
+function startReview(){
+ if(f!==0)return
+ const chapter=new URLSearchParams(location.hash.slice(1)).get('story')
+ $('story').value=chapter??''
+ if($('story').value)selectStory()
+ else{$('story').value='';go(87)}
+}
+if(v.readyState>=1)startReview()
+else v.onloadedmetadata=startReview
 </script></html>

@@ -6,7 +6,7 @@
 
 [单人原片对照测试](SparkyStudyTests.cs) 使用两套尺寸按四分之一帧采样，核对四肢骨长、支撑顺序、脚底锁定、穿地与关节位移。像素对比由 `sparky-media` 在有原片时独立执行。
 
-[反向启动复现测试](ReversalMotionTests.cs) 按四分之一帧检查脚底与脚尖锁定、四肢骨长，以及站高、头肩先行和反向落脚的顺序。
+[反向启动测试](ReversalMotionTests.cs) 按四分之一帧检查脚底与脚尖锁定、四肢骨长，以及站高、头肩先行和反向落脚的顺序。
 
 [测试项目](FlashManFight.Core.Smoke.csproj) 只引用核心项目。[ECSWorld.test.cs](ECSWorld.test.cs) 检查实体、排序和快照隔离，并调用[双人编排测试](DuelChoreographerTests.cs)与[骨骼重定向测试](Motion3DTests.cs)。
 

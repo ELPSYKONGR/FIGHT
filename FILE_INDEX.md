@@ -1,10 +1,24 @@
 # FlashManFight 文件索引
 
-更新日期：2026-12-17。运行入口见 [README](README.md)，工程约束见 [AGENTS.md](AGENTS.md)。
+更新日期 2026-12-18。运行入口见 [README](README.md)，工程约束见 [AGENTS.md](AGENTS.md)。
+
+## 文件管理大纲
+
+| 内容 | 归属 | 维护边界 |
+|---|---|---|
+| 启动、导航、协作、历史 | 根目录 | README 讲启动，本文指路，AGENTS 规定协作和检查，CHANGELOG 记录工程变更与验证结果 |
+| 产品范围与规则 | `立项/` | 记录需求、规则、验收和审定状态。单次观察不能直接改变规则 |
+| 架构与设计 | `docs/` | 架构说明分层和调用，设计定稿保存可复用参数，研究报告注明建议与证据边界 |
+| 实现与验证 | `src/`、`tests/`、`scripts/`、`config/`、`tools/` | 模块 README 只写职责、接口、依赖与操作方式 |
+| 共享素材与正式分析 | `reference/` | 视频、FBX 用 Git LFS。分析方法放 `analysis/`，成果按视频归档到 `analysis/output/`，索引使用仓库相对路径 |
+| 工作资料与归档 | `scratch/<主题>/` | 默认由 Git 忽略。指定的归档原片、历史记录和分析脚本随仓库保存。缓存、日志和临时导出保留在本机 |
+| 便携运行环境 | `.runtime/` | 工具、依赖与缓存由工程脚本维护 |
+
+仓库内的文档链接应指向随仓库分发的文件。经核验后需要长期采用的结论写入对应模块，其他入口用链接指向它。
 
 ## 按职责定位
 
-[核心问题](docs/核心问题.md)集中记录现阶段待验证的问题。[全部试作](src/desktop/experiments/README.md)包含可运行场景、Flow 校样和退役试作。
+[核心问题](docs/核心问题.md)列出现阶段待验证的问题。[场景目录](src/desktop/experiments/README.md)提供运行入口。
 
 | 要查的问题 | 目录说明 |
 |---|---|
@@ -12,11 +26,11 @@
 | 核心状态、编排与投影 | [核心层](src/core/README.md) · [ECS](src/core/ECS/README.md) · [双人编排](src/core/Duel/README.md) · [3D 重定向](src/core/Motion3D/README.md) |
 | 数据与画面 | [数据层](src/data/README.md) · [桌面宿主](src/desktop/README.md) · [公共绘制](src/desktop/drawing/README.md) · [独立场景](src/desktop/experiments/README.md) |
 | 启动、检查与协作 | [便携工具链](scripts/README.md) · [核心测试](tests/core/README.md) · [提交说明模板](.github/pull_request_template.md) |
+| 参考视频分析 | [规则、流程与成果目录](reference/analysis/README.md) · [动作描述与跨片学习](reference/analysis/learn.md) · [剧本与交互](reference/analysis/剧本与交互.md) · [视频分析索引](reference/analysis/output/视频分析索引.xlsx) |
+| 编排与编辑工作流 | [动作编排与导演工作台研究报告](docs/FlashManFight-动作编排与导演工作台研究报告.md) |
 | 产品设计与证据 | [立项资料](立项/README.md) · [主题规则](立项/rules/README.md) · [可执行规则包](立项/AIrules/README.md) |
-| 参考视频分析 | [规则与流程](reference/analysis/README.md) · [视频分析索引](reference/analysis/output/视频分析索引.xlsx) · [阿尔法 vs 伞全片解析](reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/analysis_summary.md) · [逐帧查看](reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/index.html) · [重建与声音对照](reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/review.html) |
-| 确定下一段样片如何验证 | [动作编排与导演工作台研究报告](docs/FlashManFight-动作编排与导演工作台研究报告.md)，含参考片取样、代码差距及验收方案 |
 
-## 一级业务子目录分说明（总-分 MD 两跳入口）
+## 目录说明
 
 | 子目录 | 分说明文档 | 职责概要 |
 |---|---|---|
@@ -26,29 +40,24 @@
 | `config/` | [config/README.md](config/README.md) | 便携工具锁与仓库级通用配置 |
 | `docs/` | [docs/README.md](docs/README.md) | 框架总览、ADR、类与函数调用链、角色/武器定稿 |
 | `立项/` | [立项/README.md](立项/README.md) | 立项书、需求汇编、AIrules 与主题规则草案 |
+| `reference/` | [视频分析](reference/analysis/README.md) | 共享视频、FBX、分析方法与成果 |
+| `tools/` | [动作工作台](tools/motion3d-workbench/README.md) | 独立工具及其使用说明 |
 
 ## 工程入口与职责
 
-[动作状态机](src/core/Solo/ActionFlow.cs) → [六分支预览](src/core/Solo/ActionPreview.cs) → [同屏绘制](src/desktop/experiments/solo-motion/SoloMotionScene.Branches.cs)。`solo` 后按 3 查看，`branch-media` 导出，[分支契约](tests/core/ActionFlowTests.cs) 随 `test` 执行。
-
-[单人运动核心](src/core/Solo/README.md) · [场景](src/desktop/experiments/solo-motion/README.md) · [测试](tests/core/SoloMotionTests.cs) 由 `solo`、`solo-media` 和 `test` 分别启动。
-
-`reversal` 与 `reversal-media` 复用单人场景，播放和导出[反向启动复现](src/core/Solo/ReversalMotion.cs)。[契约测试](tests/core/ReversalMotionTests.cs) 检查支撑脚锁定、骨长和换向顺序。
-
-单人原片对照由 [sparky.ps1](scripts/sparky.ps1) 启动 [SparkyStudyScene](src/desktop/experiments/solo-motion/SparkyStudyScene.tscn)。[标注轨道](src/core/Solo/SparkyTrack.cs) → [求解](src/core/Solo/SparkyStudy.cs) → [绘制与轮廓统计](src/desktop/experiments/solo-motion/SparkyStudyScene.cs)。[契约测试](tests/core/SparkyStudyTests.cs) 无需视频。
-
 | 路径 | 职责与入口 |
 |---|---|
+| [单人运动](src/core/Solo/README.md) · [场景](src/desktop/experiments/solo-motion/README.md) · [契约](tests/core/README.md) | 动作状态、姿态求解、投影和回放 |
 | [EntityID](src/core/ECS/EntityID.cs) · [StagePositionComponent](src/core/ECS/StagePositionComponent.cs) | 实体身份与不可变位置 |
 | [ECSWorld](src/core/ECS/ECSWorld.cs) · [StageSnapshotSystem](src/core/ECS/StageSnapshotSystem.cs) | `addEntity`、`setPosition` 写入；`capture` 返回排序且隔离的只读快照 |
-| [双人动作与编排核心](src/core/Duel/) | `StickPose`、`StickRig`、`MonotoneCurve`、`SaberDuelLibrary`（对标样片中段的 6 块高张力交手积木 + 4 块步法桥接）、`DuelChoreographer`、`DuelVerifier` |
+| [双人动作与编排核心](src/core/Duel/) | 姿态插值、动作块编排和接触检查 |
 | [3D 转 2D 重定向与武器分析核心](src/core/Motion3D/) | `Motion3DClip`、`Motion3DRetarget`、`Motion3DWeaponAnalyzer`（3D 骨骼运动学 + 资产线索自动识别武器类型与特效策略） |
 | [ProbeScene](src/desktop/ProbeScene.cs) · [StageView](src/desktop/StageView.cs) · [主场景](src/desktop/ProbeScene.tscn) · [Godot 工程](src/desktop/project.godot) | 三标记夹具及只读绘制 |
-| [公共武器绘制](src/desktop/drawing/) | [ReferenceSaberDrawing](src/desktop/drawing/ReferenceSaberDrawing.cs)（光剑与大扇面残影）· [GreatswordDrawing](src/desktop/drawing/GreatswordDrawing.cs)（无特效冷兵器重剑） |
-| [双人音乐编排场景](src/desktop/experiments/duel-choreo/) | `DuelChoreoScene`、`DuelAudioSynth`：实时切换原片还原（Song A）与新音乐重编排（Song B）并导出同源带声视频 |
+| [公共武器绘制](src/desktop/drawing/) | 按武器定稿绘制外形与轨迹 |
+| [双人音乐编排场景](src/desktop/experiments/duel-choreo/) | 播放编排结果、采帧并生成音轨 |
 | [原 FBX 3D 转 2D 同屏对比场景](src/desktop/experiments/motion3d-demo/) | `Motion3DFbx`、`Motion3DDemoScene`：原生加载 FBX 模型与动作，自动识别武器类型并左右同屏实时对比 3D 原模型与 2D 火柴人 |
 | 本地动作素材与工作台 | `reference/fbx-library/` 存放 FBX 副本、总索引和片段表；根目录 `启动动作工作台.cmd` 启动 `tools/motion3d-workbench/`，其中 `fbx_viewer.gd` 负责读文件、选片、骨架与 3D 预览 |
-| [SaberFlow](src/desktop/experiments/saber-flow/) · [SaberFlowV2](src/desktop/experiments/saber-flow-v2/) | 各含场景、控制器、Keys、Rig、Check；独立动作串接与几何检查 |
+| [关键帧场景](src/desktop/experiments/README.md) | 姿态采样、几何求解与绘制 |
 | [核心项目](src/core/FlashManFight.Core.csproj) · [数据项目](src/data/FlashManFight.Data.csproj) · [桌面项目](src/desktop/FlashManFight.Desktop.csproj) · [解决方案](src/desktop/FlashManFight.Desktop.sln) | 核心与数据层无 Godot 依赖；数据层为空占位 |
 | [ECS 契约](tests/core/ECSWorld.test.cs) · [双人编排契约](tests/core/DuelChoreographerTests.cs) · [测试项目](tests/core/FlashManFight.Core.Smoke.csproj) | 仅引用核心，验证 ECS、双人物理守恒、接触精度与跨歌曲重排复用 |
 | [统一入口](scripts/fight.cmd) · [命令分派](scripts/dev.ps1) | setup、doctor、build、test、run、editor、media |
@@ -56,29 +65,7 @@
 | [工具锁](config/toolchain-lock.json) · [SDK 锁](global.json) · [NuGet 源](NuGet.Config) · [环境说明](.env.example) | 固定工具与本地依赖来源 |
 | [格式](.editorconfig) · [编译约束](Directory.Build.props) · [换行](.gitattributes) · [忽略规则](.gitignore) · [Skill 清单](SKILLS_USED.md) | 编译与仓库卫生 |
 
-## 模块依赖
-
-```mermaid
-flowchart TD
-    Desktop[src/desktop] --> Core[src/core · ECS、Duel、Motion3D、Solo]
-    Desktop --> Data[src/data · 空占位]
-    Data --> Core
-    Tests[tests/core] --> Core
-    Scripts[scripts · 便携入口] --> Desktop
-    Scripts --> Tests
-    Scripts --> Config[config · 工具锁]
-    Scripts --> Rules[立项 · 文档与规则校验]
-    Samples[桌面动作试作] --> Drawing[drawing · 光剑与重剑绘制]
-    Core -. 只读快照 .-> Desktop
-```
-
-实线表示编译或命令依赖，虚线表示数据流。两套试作位于桌面程序集，不写入 ECS；公共绘制仅依赖 Godot 与标准库。
-
-| 模块 | 改动后验证 |
-|---|---|
-| 核心、数据、桌面、测试 | `fight.cmd test`：契约、两项立项校验、编译、格式、桌面探针 |
-| 公共绘制与两套试作 | `fight.cmd test`，另运行现有场景 `check` |
-| 脚本、工具锁 | 对应命令与 `fight.cmd test`；不得放宽哈希或格式门禁 |
+依赖方向见[架构总览](docs/ARCHITECTURE.md)，各目录的验证要求见[工程规范](AGENTS.md)。
 
 ## 设计与规则资产
 
@@ -92,5 +79,3 @@ flowchart TD
 | [规则包](立项/AIrules/README.md) · [主题规则](立项/rules/) | 注册表、模板、工程标准与设计 |
 | [决策流水线](立项/AIrules/10_决策流水线.md) · [状态机](立项/AIrules/11_状态机.md) · [纸面用例](立项/AIrules/12_首轮纸面用例.md) | 后续规则实现边界 |
 | [游戏概念验证](立项/游戏概念验证方案.md) · [验收矩阵](立项/AIrules/30_验收矩阵.md) | E 阶段储备及离线输出目标 |
-
-光剑试作参考片位于 `reference/01_BV1WV411R7Rk_光剑决斗.mp4`，视频和 FBX 使用 Git LFS。`scratch/` 保存临时脚本、清理核对清单与日志。`.runtime/` 保存工具和缓存。历史改动见 [CHANGELOG](CHANGELOG.md)，退役文件名用于追溯。

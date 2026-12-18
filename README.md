@@ -1,10 +1,6 @@
 # FlashManFight V0.1
 
-FlashManFight 是火柴人动作短片的本地开发工程。主工程包含 ECS 舞台探针、两套单人光剑试作、音乐驱动的双人编排，以及原始 FBX 与 2D 火柴人同屏对照。通用战斗裁决、自动导演和成片时间轴仍在立项范围内。
-
-当前角色形象以首次 Flow 双人 GIF 的光滑剪影为准。[形象基准和共用提示词](src/desktop/experiments/flow/提示词.md) · [核心问题](docs/核心问题.md)
-
-本地 `reference/01_BV1WV411R7Rk_光剑决斗.mp4` 与 [RedStickman](docs/role-design/RedStickman.md)、[Lightsaber](docs/weapon-design/Lightsaber.md) 保留作光剑试作参考。
+FlashManFight 是火柴人动作短片的本地开发工程，包含动作编排、姿态求解、武器绘制和 3D 动作重定向。通用战斗裁决、自动导演和成片时间轴仍在立项范围内。
 
 ## 本地启动（Windows x64）
 
@@ -21,28 +17,14 @@ FlashManFight 是火柴人动作短片的本地开发工程。主工程包含 EC
 | `setup` | 下载、核对 SHA-256 并解包；再次运行复核已有归档 |
 | `doctor` | 显示工具路径、版本、缓存与临时目录 |
 | `build` | 构建桌面宿主、核心与空数据层 |
-| `test` | ECS 契约、两项立项校验、C# 格式和桌面探针；标志为 `CORE_SMOKE_OK`、`DESKTOP_SMOKE_OK` |
+| `test` | 核心契约、立项校验、构建、C# 格式、桌面探针和场景检查 |
 | `run` | 打开 M01、M02、M03 三标记探针 |
-| `solo` | 打开[单人基础运动试验场](src/desktop/experiments/solo-motion/README.md)，按 1、2 切换动作顺序 |
-| `solo-media` | 导出两条路线的 60 FPS 视频与六姿态图到 scratch |
-| `reversal` | 打开[反向启动原片复现](src/desktop/experiments/solo-motion/README.md#反向启动原片复现) |
-| `reversal-media` | 导出反向启动复现的原速、半速视频和六姿态图 |
-| `sparky` | 打开[单人动作对照](src/desktop/experiments/solo-motion/README.md)，需要本地 `reference/mov/*BV1Ny4y147J2.mp4` |
-| `sparky-media` | 导出原片与两套角色比例的同屏视频、逐帧轮廓对比 CSV |
-| `editor` | 使用便携环境打开工程，可选择独立试作场景运行 |
+| `editor` | 使用便携环境打开工程 |
 | `media` | 三标记 GPU 录制、完整解码与像素检查，标志为 `MEDIA_SMOKE_OK` |
 
-仅通过统一入口构建、测试与启动，不使用系统全局 SDK。归档、工具、缓存和私有用户目录在 `.runtime/`；临时脚本、日志和媒体输出在 `scratch/`；构建产物在项目的 `bin/`、`obj/` 或 `.godot/`，均不提交。不得跳过[工具锁定校验](config/toolchain-lock.json)。
+仅通过统一入口构建、测试与启动，不使用系统全局 SDK。不得跳过[工具锁定校验](config/toolchain-lock.json)。工具及缓存保存在 `.runtime/`，构建产物放在项目的 `bin/`、`obj/` 或 `.godot/`，均不提交。`scratch/` 默认由 Git 忽略，仅指定的归档原片、历史记录和分析脚本随仓库保存。
 
-## 独立动作试作
-
-- [SaberFlow](src/desktop/experiments/saber-flow/SaberFlow.tscn)：起剑、步法、直刺、斜劈与防守串接。
-- [SaberFlowV2](src/desktop/experiments/saber-flow-v2/SaberFlowV2.tscn)：脊柱微弯、连招与锁剑反击试作。
-
-两者共用公共光剑绘制，保持现有命名空间兼容调用，均未接入 ECS 或战斗裁决。场景参数 `check` 运行现有几何断言；`capture <已存在目录>` 导出逐帧 PNG。
-
-- [双人音乐编排](src/desktop/experiments/duel-choreo/README.md)可切换两份音乐提示表，观察同一动作库如何重新组合。
-- [FBX 同屏对照](src/desktop/experiments/motion3d-demo/README.md)显示同一时刻的 3D 模型、2D 骨架与武器。
+独立场景及操作说明见[场景目录](src/desktop/experiments/README.md)，命令参数见[脚本说明](scripts/README.md)。
 
 ## 本地动作工作台与搬迁
 
