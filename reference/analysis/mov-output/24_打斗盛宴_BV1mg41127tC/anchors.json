@@ -1,0 +1,127 @@
+{
+ "interpretation": "115–121 秒重撞过后有短促碎响，数个裹着扫声的重拍，随后伴奏露出来。可以用强响接极端伸长，回收时少一层声音。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 456,
+   "time": 19,
+   "peakSec": 18.805,
+   "rmsDb": -3.9,
+   "lowDb": -4.3,
+   "diffDb": -29.3,
+   "nearestSec": 19.125,
+   "offsetMs": 125
+  },
+  {
+   "event": "E2",
+   "frame": 958,
+   "time": 39.916688,
+   "peakSec": 40.115,
+   "rmsDb": -2.2,
+   "lowDb": -2.3,
+   "diffDb": -31.8,
+   "nearestSec": 40.015,
+   "offsetMs": 98.312
+  },
+  {
+   "event": "E3",
+   "frame": 1460,
+   "time": 60.833313,
+   "peakSec": 60.805,
+   "rmsDb": -2.1,
+   "lowDb": -2.8,
+   "diffDb": -23.3,
+   "nearestSec": 60.755,
+   "offsetMs": -78.313
+  },
+  {
+   "event": "E4",
+   "frame": 1752,
+   "time": 73,
+   "peakSec": 72.925,
+   "rmsDb": -8.8,
+   "lowDb": -9.9,
+   "diffDb": -43.5,
+   "nearestSec": 73.055,
+   "offsetMs": 55
+  },
+  {
+   "event": "E5",
+   "frame": 1818,
+   "time": 75.75,
+   "peakSec": 75.955,
+   "rmsDb": -4.2,
+   "lowDb": -5.3,
+   "diffDb": -19,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E6",
+   "frame": 1950,
+   "time": 81.25,
+   "peakSec": 81.055,
+   "rmsDb": -8.8,
+   "lowDb": -9.2,
+   "diffDb": -39.9,
+   "nearestSec": 81.265,
+   "offsetMs": 15
+  },
+  {
+   "event": "E7",
+   "frame": 2060,
+   "time": 85.833313,
+   "peakSec": 85.755,
+   "rmsDb": -0.6,
+   "lowDb": -1.2,
+   "diffDb": -40.5,
+   "nearestSec": 85.755,
+   "offsetMs": -78.313
+  },
+  {
+   "event": "E8",
+   "frame": 2760,
+   "time": 115,
+   "peakSec": 114.905,
+   "rmsDb": -2.1,
+   "lowDb": -3.3,
+   "diffDb": -26.3,
+   "nearestSec": 115.065,
+   "offsetMs": 65
+  },
+  {
+   "event": "E9",
+   "frame": 2840,
+   "time": 118.333313,
+   "peakSec": 118.335,
+   "rmsDb": -3.3,
+   "lowDb": -4.8,
+   "diffDb": -22.5,
+   "nearestSec": 118.335,
+   "offsetMs": 1.687
+  },
+  {
+   "event": "E10",
+   "frame": 3216,
+   "time": 134,
+   "peakSec": 134.135,
+   "rmsDb": -0.3,
+   "lowDb": -0.3,
+   "diffDb": -43.4,
+   "nearestSec": 133.945,
+   "offsetMs": -55
+  },
+  {
+   "event": "E11",
+   "frame": 3376,
+   "time": 140.666688,
+   "peakSec": 140.555,
+   "rmsDb": -5.4,
+   "lowDb": -15.9,
+   "diffDb": -20.9,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

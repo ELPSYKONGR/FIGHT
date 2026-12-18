@@ -1,0 +1,24 @@
+{
+ "id": "VID-0010",
+ "title": "任意门5",
+ "bv": "BV1CK411T73d",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/10_【82分钟火柴人电影】任意门5 _ Doors 5 【Hyun's Dojo】_BV1CK411T73d.mp4"
+ ],
+ "sha256": "ab93b2d9fee2ab8eb27c080bc83417fbbfb0912b6ec0528ea3de54a6fd0e42a2",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 4959.879,
+  "minDeltaUs": 41000,
+  "maxDeltaUs": 42000,
+  "medianDeltaUs": 42000,
+  "decoded": 119038,
+  "sameProxyAsPrevious": 5420,
+  "positiveDelta": true
+ }
+}

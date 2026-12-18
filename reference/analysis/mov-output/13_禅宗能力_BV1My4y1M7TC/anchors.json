@@ -1,0 +1,116 @@
+{
+ "interpretation": "193.5–199.5 秒持续的低沉人声质感与音乐上有急促拉高的扫声，随后爆响压住其余声音。字幕和亮光可分别定位，不凭听感补对白。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 690,
+   "time": 27.6,
+   "peakSec": 27.685,
+   "rmsDb": -5.6,
+   "lowDb": -11.6,
+   "diffDb": -20.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E2",
+   "frame": 1150,
+   "time": 46,
+   "peakSec": 45.935,
+   "rmsDb": -3.4,
+   "lowDb": -4,
+   "diffDb": -29.4,
+   "nearestSec": 45.935,
+   "offsetMs": -65
+  },
+  {
+   "event": "E3",
+   "frame": 1945,
+   "time": 77.8,
+   "peakSec": 77.615,
+   "rmsDb": -4.6,
+   "lowDb": -5.7,
+   "diffDb": -22.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E4",
+   "frame": 2588,
+   "time": 103.52,
+   "peakSec": 103.665,
+   "rmsDb": -3.5,
+   "lowDb": -6.2,
+   "diffDb": -26.8,
+   "nearestSec": 103.665,
+   "offsetMs": 145
+  },
+  {
+   "event": "E5",
+   "frame": 2830,
+   "time": 113.2,
+   "peakSec": 113.015,
+   "rmsDb": -3.2,
+   "lowDb": -4.1,
+   "diffDb": -25.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E6",
+   "frame": 2875,
+   "time": 115,
+   "peakSec": 115.135,
+   "rmsDb": -6.1,
+   "lowDb": -16.2,
+   "diffDb": -17.6,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E7",
+   "frame": 3700,
+   "time": 148,
+   "peakSec": 147.985,
+   "rmsDb": -4.9,
+   "lowDb": -8.6,
+   "diffDb": -19.1,
+   "nearestSec": 148.125,
+   "offsetMs": 125
+  },
+  {
+   "event": "E8",
+   "frame": 3853,
+   "time": 154.12,
+   "peakSec": 153.935,
+   "rmsDb": -5.3,
+   "lowDb": -7.8,
+   "diffDb": -23.4,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E9",
+   "frame": 4910,
+   "time": 196.4,
+   "peakSec": 196.265,
+   "rmsDb": -6.1,
+   "lowDb": -12.3,
+   "diffDb": -19.1,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 5190,
+   "time": 207.6,
+   "peakSec": 207.415,
+   "rmsDb": -5.1,
+   "lowDb": -6,
+   "diffDb": -20.5,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

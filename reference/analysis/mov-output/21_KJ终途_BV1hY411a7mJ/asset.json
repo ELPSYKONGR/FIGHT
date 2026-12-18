@@ -1,0 +1,24 @@
+{
+ "id": "VID-0021",
+ "title": "KJ终途",
+ "bv": "BV1hY411a7mJ",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/12_【火柴人】超燃打击神作！结局大反转！_ KJ's Final Ride (by Stealth & King)_BV1hY411a7mJ.mp4"
+ ],
+ "sha256": "9aa251d367bf962b421c531461cfb11babbcceaa08e336f2ad4de98eaa11f4fa",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 437.167,
+  "minDeltaUs": 41000,
+  "maxDeltaUs": 42000,
+  "medianDeltaUs": 42000,
+  "decoded": 10493,
+  "sameProxyAsPrevious": 910,
+  "positiveDelta": true
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "VID-0015",
+ "title": "Sparky补帧",
+ "bv": "BV1Ny4y147J2",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/60帧 超流畅火柴人战斗动画 Sparky - Duelist Demo _ 自制软件 AI补帧 机器学习_BV1Ny4y147J2.mp4"
+ ],
+ "sha256": "70cca2d293b60510c296b967b4e964d8910f78927a9e93cc1999d114112bca6a",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 38.104,
+  "minDeltaUs": 20000,
+  "maxDeltaUs": 21000,
+  "medianDeltaUs": 21000,
+  "decoded": 1830,
+  "sameProxyAsPrevious": 627,
+  "positiveDelta": true
+ }
+}

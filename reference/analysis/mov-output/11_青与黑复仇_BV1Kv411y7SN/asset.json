@@ -1,0 +1,24 @@
+{
+ "id": "VID-0011",
+ "title": "青与黑复仇",
+ "bv": "BV1Kv411y7SN",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/17_【火柴人原版】青与黑的亡命相搏2, 复仇篇_Dominate - Revenge (hosted by guz)【Hyun's Dojo】_BV1Kv411y7SN.mp4"
+ ],
+ "sha256": "875accd675f69a85422d7609ca98a61e28b927d02f0bd8d99eb9262cff853d3c",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 369.1,
+  "minDeltaUs": 33000,
+  "maxDeltaUs": 34000,
+  "medianDeltaUs": 33000,
+  "decoded": 11074,
+  "sameProxyAsPrevious": 543,
+  "positiveDelta": true
+ }
+}

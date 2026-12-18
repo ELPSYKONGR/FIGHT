@@ -1,0 +1,24 @@
+{
+ "id": "VID-0028",
+ "title": "武器大师2",
+ "bv": "BV1qK4y187Tg",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/19_【火柴人原版】武器大师2_Weapon Master 2 (by YeonAnims)_BV1qK4y187Tg.mp4"
+ ],
+ "sha256": "1ef2bcf8f0e5536cfe776100d142f24dfb8055fcd1c2f9a6f6a5c3ea9edcfe0e",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 169.583313,
+  "minDeltaUs": 41625,
+  "maxDeltaUs": 41688,
+  "medianDeltaUs": 41687,
+  "decoded": 4071,
+  "sameProxyAsPrevious": 549,
+  "positiveDelta": true
+ }
+}

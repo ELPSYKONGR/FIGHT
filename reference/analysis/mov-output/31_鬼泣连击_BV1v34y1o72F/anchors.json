@@ -1,0 +1,116 @@
+{
+ "interpretation": "107–113 秒两段短人声夹着密集节拍和连续金属扫音，末尾人声又压过伴奏。试拍可让声音先结束一轮，最强声交给身体俯下后的大动作。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 360,
+   "time": 15,
+   "peakSec": 15.165,
+   "rmsDb": -7.6,
+   "lowDb": -9.4,
+   "diffDb": -22.3,
+   "nearestSec": 15.055,
+   "offsetMs": 55
+  },
+  {
+   "event": "E2",
+   "frame": 468,
+   "time": 19.5,
+   "peakSec": 19.605,
+   "rmsDb": -4.1,
+   "lowDb": -4.4,
+   "diffDb": -24.4,
+   "nearestSec": 19.505,
+   "offsetMs": 5
+  },
+  {
+   "event": "E3",
+   "frame": 864,
+   "time": 36,
+   "peakSec": 36.205,
+   "rmsDb": -5.2,
+   "lowDb": -6.5,
+   "diffDb": -28.4,
+   "nearestSec": 35.975,
+   "offsetMs": -25
+  },
+  {
+   "event": "E4",
+   "frame": 1728,
+   "time": 72,
+   "peakSec": 71.845,
+   "rmsDb": -11.3,
+   "lowDb": -12.2,
+   "diffDb": -28.7,
+   "nearestSec": 72.115,
+   "offsetMs": 115
+  },
+  {
+   "event": "E5",
+   "frame": 2030,
+   "time": 84.583313,
+   "peakSec": 84.695,
+   "rmsDb": -9.8,
+   "lowDb": -12,
+   "diffDb": -26.2,
+   "nearestSec": 84.555,
+   "offsetMs": -28.313
+  },
+  {
+   "event": "E6",
+   "frame": 2278,
+   "time": 94.916688,
+   "peakSec": 94.975,
+   "rmsDb": -9.2,
+   "lowDb": -10.5,
+   "diffDb": -26.6,
+   "nearestSec": 94.975,
+   "offsetMs": 58.312
+  },
+  {
+   "event": "E7",
+   "frame": 2597,
+   "time": 108.208313,
+   "peakSec": 108.015,
+   "rmsDb": -10.9,
+   "lowDb": -11.6,
+   "diffDb": -27.5,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E8",
+   "frame": 2616,
+   "time": 109,
+   "peakSec": 108.975,
+   "rmsDb": -17.1,
+   "lowDb": -21.6,
+   "diffDb": -28.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E9",
+   "frame": 2635,
+   "time": 109.791688,
+   "peakSec": 109.835,
+   "rmsDb": -12.1,
+   "lowDb": -14.3,
+   "diffDb": -23.4,
+   "nearestSec": 109.835,
+   "offsetMs": 43.312
+  },
+  {
+   "event": "E10",
+   "frame": 2736,
+   "time": 114,
+   "peakSec": 113.855,
+   "rmsDb": -8.7,
+   "lowDb": -9.4,
+   "diffDb": -30.7,
+   "nearestSec": 113.945,
+   "offsetMs": -55
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

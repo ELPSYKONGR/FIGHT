@@ -1,0 +1,127 @@
+{
+ "interpretation": "65–73 秒可听到短促呼声、急擦声和低频长尾。两人相持后，密集的声音逐渐退去，后段出现单独的低音。66.0–66.5 秒内最响 10 ms 窗约 −6.4 dBFS，71.0–71.5 秒为 −29.7 dBFS。让声音也退出，避免在放下器物时又配一次硬撞。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 246,
+   "time": 13.667,
+   "peakSec": 13.675,
+   "rmsDb": -5.3,
+   "lowDb": -6.2,
+   "diffDb": -35.9,
+   "nearestSec": 13.675,
+   "offsetMs": 8
+  },
+  {
+   "event": "E2",
+   "frame": 464,
+   "time": 25.778,
+   "peakSec": 25.785,
+   "rmsDb": -9.7,
+   "lowDb": -16.8,
+   "diffDb": -22,
+   "nearestSec": 25.785,
+   "offsetMs": 7
+  },
+  {
+   "event": "E3",
+   "frame": 488,
+   "time": 27.111,
+   "peakSec": 27.245,
+   "rmsDb": -7.3,
+   "lowDb": -9.4,
+   "diffDb": -25.7,
+   "nearestSec": 27.245,
+   "offsetMs": 134
+  },
+  {
+   "event": "E4",
+   "frame": 566,
+   "time": 31.444,
+   "peakSec": 31.305,
+   "rmsDb": -8.1,
+   "lowDb": -17,
+   "diffDb": -16.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 810,
+   "time": 45,
+   "peakSec": 45.095,
+   "rmsDb": -7.2,
+   "lowDb": -9.4,
+   "diffDb": -22.2,
+   "nearestSec": 44.935,
+   "offsetMs": -65
+  },
+  {
+   "event": "E6",
+   "frame": 966,
+   "time": 53.667,
+   "peakSec": 53.605,
+   "rmsDb": -4.4,
+   "lowDb": -5.8,
+   "diffDb": -19.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E7",
+   "frame": 1203,
+   "time": 66.833,
+   "peakSec": 66.735,
+   "rmsDb": -8,
+   "lowDb": -16,
+   "diffDb": -16.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E8",
+   "frame": 1249,
+   "time": 69.389,
+   "peakSec": 69.235,
+   "rmsDb": -15.2,
+   "lowDb": -15.4,
+   "diffDb": -59.6,
+   "nearestSec": 69.355,
+   "offsetMs": -34
+  },
+  {
+   "event": "E9",
+   "frame": 1264,
+   "time": 70.222,
+   "peakSec": 70.225,
+   "rmsDb": -16.9,
+   "lowDb": -17.1,
+   "diffDb": -62.9,
+   "nearestSec": 70.225,
+   "offsetMs": 3
+  },
+  {
+   "event": "E10",
+   "frame": 1303,
+   "time": 72.389,
+   "peakSec": 72.535,
+   "rmsDb": -24.8,
+   "lowDb": -26.1,
+   "diffDb": -56.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E11",
+   "frame": 1423,
+   "time": 79.056,
+   "peakSec": 79.065,
+   "rmsDb": -15.3,
+   "lowDb": -24.1,
+   "diffDb": -28.3,
+   "nearestSec": 79.065,
+   "offsetMs": 9
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

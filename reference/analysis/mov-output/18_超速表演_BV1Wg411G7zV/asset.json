@@ -1,0 +1,24 @@
+{
+ "id": "VID-0018",
+ "title": "超速表演",
+ "bv": "BV1Wg411G7zV",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/24_【火柴人】超速表演︱Accelerate Demonstration (by Andoru)_BV1Wg411G7zV.mp4"
+ ],
+ "sha256": "8b9fceef4a8d34935a1b0d0edf17d673338f6171ccdb10996445eda078a9fb06",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 80,
+  "minDeltaUs": 40000,
+  "maxDeltaUs": 40000,
+  "medianDeltaUs": 40000,
+  "decoded": 2001,
+  "sameProxyAsPrevious": 9,
+  "positiveDelta": true
+ }
+}

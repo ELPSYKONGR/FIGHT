@@ -1,0 +1,116 @@
+{
+ "interpretation": "F312–384 的原速音频里，急促的擦响和数次硬重音之后有低沉人声，再接一声较长的扫响。F350 附近无独立清楚的两次落地声。把人声当作段落标点试听，不能据此把音轨解释成对白胜负。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 84,
+   "time": 3.5,
+   "peakSec": 3.335,
+   "rmsDb": -7,
+   "lowDb": -14.6,
+   "diffDb": -25.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E2",
+   "frame": 317,
+   "time": 13.208,
+   "peakSec": 13.375,
+   "rmsDb": -3.6,
+   "lowDb": -6.6,
+   "diffDb": -15.6,
+   "nearestSec": 13.345,
+   "offsetMs": 137
+  },
+  {
+   "event": "E3",
+   "frame": 339,
+   "time": 14.125,
+   "peakSec": 14.285,
+   "rmsDb": -3.6,
+   "lowDb": -8.3,
+   "diffDb": -14.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E4",
+   "frame": 347,
+   "time": 14.458,
+   "peakSec": 14.565,
+   "rmsDb": -2.8,
+   "lowDb": -7.9,
+   "diffDb": -20.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 351,
+   "time": 14.625,
+   "peakSec": 14.565,
+   "rmsDb": -2.8,
+   "lowDb": -7.9,
+   "diffDb": -20.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E6",
+   "frame": 742,
+   "time": 30.917,
+   "peakSec": 30.755,
+   "rmsDb": -1.7,
+   "lowDb": -2,
+   "diffDb": -41.9,
+   "nearestSec": 30.975,
+   "offsetMs": 58
+  },
+  {
+   "event": "E7",
+   "frame": 885,
+   "time": 36.875,
+   "peakSec": 37.035,
+   "rmsDb": -2.5,
+   "lowDb": -5.5,
+   "diffDb": -17.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E8",
+   "frame": 1038,
+   "time": 43.25,
+   "peakSec": 43.235,
+   "rmsDb": -3.6,
+   "lowDb": -7.5,
+   "diffDb": -23.5,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E9",
+   "frame": 1152,
+   "time": 48,
+   "peakSec": 47.885,
+   "rmsDb": -2.8,
+   "lowDb": -4.7,
+   "diffDb": -13.2,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 1278,
+   "time": 53.25,
+   "peakSec": 53.225,
+   "rmsDb": -4.6,
+   "lowDb": -8.9,
+   "diffDb": -28.8,
+   "nearestSec": 53.225,
+   "offsetMs": -25
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

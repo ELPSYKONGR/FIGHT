@@ -1,0 +1,24 @@
+{
+ "id": "VID-0034",
+ "title": "远程与近战",
+ "bv": "BV1zT4y1U7Bb",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/21_【火柴人】一寸长，一寸强？远程武器VS近战武器 _ ASCOG Weekly - Ranged vs Melee_BV1zT4y1U7Bb.mp4"
+ ],
+ "sha256": "4151267e9ae17da79b264a1efc4dbe92923ce5c822314d0307cf662c73883f07",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 289.656313,
+  "minDeltaUs": 33312,
+  "maxDeltaUs": 33375,
+  "medianDeltaUs": 33375,
+  "decoded": 8682,
+  "sameProxyAsPrevious": 304,
+  "positiveDelta": true
+ }
+}

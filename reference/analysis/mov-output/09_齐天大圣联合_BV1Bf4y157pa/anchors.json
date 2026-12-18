@@ -1,0 +1,116 @@
+{
+ "interpretation": "135–141 秒几下短撞声后变成长尾回声，鼓点渐疏，琴声在画面暗下以后还继续。不要把黑场剪成静音。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 610,
+   "time": 20.354,
+   "peakSec": 20.345,
+   "rmsDb": -10.4,
+   "lowDb": -10.6,
+   "diffDb": -37,
+   "nearestSec": 20.345,
+   "offsetMs": -9
+  },
+  {
+   "event": "E2",
+   "frame": 888,
+   "time": 29.63,
+   "peakSec": 29.605,
+   "rmsDb": -11.3,
+   "lowDb": -12.3,
+   "diffDb": -29.7,
+   "nearestSec": 29.605,
+   "offsetMs": -25
+  },
+  {
+   "event": "E3",
+   "frame": 1165,
+   "time": 38.872,
+   "peakSec": 38.825,
+   "rmsDb": -12.9,
+   "lowDb": -14.4,
+   "diffDb": -25.5,
+   "nearestSec": 38.825,
+   "offsetMs": -47
+  },
+  {
+   "event": "E4",
+   "frame": 1497,
+   "time": 49.95,
+   "peakSec": 49.755,
+   "rmsDb": -9.9,
+   "lowDb": -10.5,
+   "diffDb": -31.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 1775,
+   "time": 59.226,
+   "peakSec": 59.355,
+   "rmsDb": -13.9,
+   "lowDb": -18.1,
+   "diffDb": -21.8,
+   "nearestSec": 59.125,
+   "offsetMs": -101
+  },
+  {
+   "event": "E6",
+   "frame": 2551,
+   "time": 85.118,
+   "peakSec": 85.265,
+   "rmsDb": -7.2,
+   "lowDb": -8.6,
+   "diffDb": -29.1,
+   "nearestSec": 85.265,
+   "offsetMs": 147
+  },
+  {
+   "event": "E7",
+   "frame": 3934,
+   "time": 131.264,
+   "peakSec": 131.455,
+   "rmsDb": -11.1,
+   "lowDb": -11.8,
+   "diffDb": -35.4,
+   "nearestSec": 131.155,
+   "offsetMs": -109
+  },
+  {
+   "event": "E8",
+   "frame": 3958,
+   "time": 132.065,
+   "peakSec": 132.075,
+   "rmsDb": -7.7,
+   "lowDb": -8,
+   "diffDb": -38,
+   "nearestSec": 131.985,
+   "offsetMs": -80
+  },
+  {
+   "event": "E9",
+   "frame": 4100,
+   "time": 136.803,
+   "peakSec": 136.655,
+   "rmsDb": -8.1,
+   "lowDb": -8.1,
+   "diffDb": -42.1,
+   "nearestSec": 136.835,
+   "offsetMs": 32
+  },
+  {
+   "event": "E10",
+   "frame": 4491,
+   "time": 149.85,
+   "peakSec": 149.845,
+   "rmsDb": -18.1,
+   "lowDb": -24.9,
+   "diffDb": -26.3,
+   "nearestSec": 149.845,
+   "offsetMs": -5
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

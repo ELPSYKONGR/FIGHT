@@ -1,0 +1,24 @@
+{
+ "id": "VID-0023",
+ "title": "模仿者系列",
+ "bv": "BV1jE411q7Zy",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/02_【火柴人】超节奏感联合：'The Imitator' collab系列_BV1jE411q7Zy.mp4"
+ ],
+ "sha256": "5aeb8c99b87145ed9a92fbe7feaab54e20375926a64306938421f10972ae0a62",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 378.111,
+  "minDeltaUs": 37000,
+  "maxDeltaUs": 38000,
+  "medianDeltaUs": 37000,
+  "decoded": 10210,
+  "sameProxyAsPrevious": 217,
+  "positiveDelta": true
+ }
+}

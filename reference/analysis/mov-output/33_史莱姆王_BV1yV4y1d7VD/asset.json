@@ -1,0 +1,24 @@
+{
+ "id": "VID-0033",
+ "title": "史莱姆王",
+ "bv": "BV1yV4y1d7VD",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/18_【火柴人】火柴人大战史莱姆王 - 泰拉瑞亚动画（JzBoy）_BV1yV4y1d7VD.mp4"
+ ],
+ "sha256": "ba9716ee33a681d0ac084cb98a1bf9276734e71328e2fdb624a669d3d364df10",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 100.392,
+  "minDeltaUs": 41000,
+  "maxDeltaUs": 42000,
+  "medianDeltaUs": 42000,
+  "decoded": 2408,
+  "sameProxyAsPrevious": 53,
+  "positiveDelta": true
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "id": "VID-0030",
+ "title": "悠悠球与喷气刀",
+ "bv": "BV1ss411S7x8",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/【火柴人】晚辈和老者之间的战斗_悠悠球和喷气刀的碰撞——FL‘s RHG精选(4)FL V YOYO_BV1ss411S7x8.mp4"
+ ],
+ "sha256": "beb7410883d7551b0a141368c430eaf9b7ff0c9932973ba85c33caee0f8a9c7d",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 115.333,
+  "minDeltaUs": 55000,
+  "maxDeltaUs": 56000,
+  "medianDeltaUs": 56000,
+  "decoded": 2077,
+  "sameProxyAsPrevious": 481,
+  "positiveDelta": true
+ }
+}

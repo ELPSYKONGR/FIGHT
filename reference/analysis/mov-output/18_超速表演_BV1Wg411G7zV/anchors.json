@@ -1,0 +1,105 @@
+{
+ "interpretation": "51.3–57.3 秒首声很重，电子拍和高音人声变清楚，接着短扫声、脆响与连续轰声叠上来。字幕期间仍有音乐，不把歌词直接分给人物。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 175,
+   "time": 7,
+   "peakSec": 7.015,
+   "rmsDb": -8.4,
+   "lowDb": -9.7,
+   "diffDb": -28.2,
+   "nearestSec": 7.015,
+   "offsetMs": 15
+  },
+  {
+   "event": "E2",
+   "frame": 446,
+   "time": 17.84,
+   "peakSec": 17.915,
+   "rmsDb": -7.2,
+   "lowDb": -9.9,
+   "diffDb": -25.6,
+   "nearestSec": 17.765,
+   "offsetMs": -75
+  },
+  {
+   "event": "E3",
+   "frame": 623,
+   "time": 24.92,
+   "peakSec": 24.865,
+   "rmsDb": -3,
+   "lowDb": -3.7,
+   "diffDb": -27.7,
+   "nearestSec": 24.865,
+   "offsetMs": -55
+  },
+  {
+   "event": "E4",
+   "frame": 750,
+   "time": 30,
+   "peakSec": 30.105,
+   "rmsDb": -3.8,
+   "lowDb": -5,
+   "diffDb": -20.9,
+   "nearestSec": 30.015,
+   "offsetMs": 15
+  },
+  {
+   "event": "E5",
+   "frame": 896,
+   "time": 35.84,
+   "peakSec": 35.705,
+   "rmsDb": -4.9,
+   "lowDb": -5.3,
+   "diffDb": -22.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E6",
+   "frame": 944,
+   "time": 37.76,
+   "peakSec": 37.965,
+   "rmsDb": -6.7,
+   "lowDb": -8,
+   "diffDb": -21.5,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E7",
+   "frame": 975,
+   "time": 39,
+   "peakSec": 39.005,
+   "rmsDb": -2.2,
+   "lowDb": -2.7,
+   "diffDb": -26.5,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E8",
+   "frame": 1335,
+   "time": 53.4,
+   "peakSec": 53.305,
+   "rmsDb": -8.7,
+   "lowDb": -10.7,
+   "diffDb": -26.2,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E9",
+   "frame": 1465,
+   "time": 58.6,
+   "peakSec": 58.405,
+   "rmsDb": -5.2,
+   "lowDb": -6.3,
+   "diffDb": -14.3,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

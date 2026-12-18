@@ -1,0 +1,138 @@
+{
+ "interpretation": "408–415 秒听到英语说话与另一句日语交替，背景有轻的拨弦声，随后留出短空。服从原声与字幕各自的角色分配，交接前不要用重音抢掉追问。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 490,
+   "time": 20.417,
+   "peakSec": 20.595,
+   "rmsDb": -25.8,
+   "lowDb": -29,
+   "diffDb": -50.2,
+   "nearestSec": 20.385,
+   "offsetMs": -32
+  },
+  {
+   "event": "E2",
+   "frame": 1470,
+   "time": 61.25,
+   "peakSec": 61.235,
+   "rmsDb": -25.2,
+   "lowDb": -25.7,
+   "diffDb": -53.5,
+   "nearestSec": 61.235,
+   "offsetMs": -15
+  },
+  {
+   "event": "E3",
+   "frame": 1877,
+   "time": 78.208,
+   "peakSec": 78.015,
+   "rmsDb": -96,
+   "lowDb": -96,
+   "diffDb": -96,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E4",
+   "frame": 2430,
+   "time": 101.25,
+   "peakSec": 101.175,
+   "rmsDb": -18.9,
+   "lowDb": -23.8,
+   "diffDb": -41.9,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 3020,
+   "time": 125.833,
+   "peakSec": 126.035,
+   "rmsDb": -8.6,
+   "lowDb": -8.8,
+   "diffDb": -33,
+   "nearestSec": 125.795,
+   "offsetMs": -38
+  },
+  {
+   "event": "E6",
+   "frame": 3428,
+   "time": 142.833,
+   "peakSec": 142.785,
+   "rmsDb": -17.5,
+   "lowDb": -20,
+   "diffDb": -29,
+   "nearestSec": 142.785,
+   "offsetMs": -48
+  },
+  {
+   "event": "E7",
+   "frame": 5712,
+   "time": 238,
+   "peakSec": 237.965,
+   "rmsDb": -31.3,
+   "lowDb": -34.2,
+   "diffDb": -49.9,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E8",
+   "frame": 6420,
+   "time": 267.5,
+   "peakSec": 267.705,
+   "rmsDb": -4.8,
+   "lowDb": -8.1,
+   "diffDb": -21.2,
+   "nearestSec": 267.345,
+   "offsetMs": -155
+  },
+  {
+   "event": "E9",
+   "frame": 8079,
+   "time": 336.625,
+   "peakSec": 336.525,
+   "rmsDb": -18,
+   "lowDb": -19.2,
+   "diffDb": -35.4,
+   "nearestSec": 336.525,
+   "offsetMs": -100
+  },
+  {
+   "event": "E10",
+   "frame": 9792,
+   "time": 408,
+   "peakSec": 407.895,
+   "rmsDb": -17,
+   "lowDb": -19.8,
+   "diffDb": -32.3,
+   "nearestSec": 408.195,
+   "offsetMs": 195
+  },
+  {
+   "event": "E11",
+   "frame": 9979,
+   "time": 415.792,
+   "peakSec": 415.915,
+   "rmsDb": -10.4,
+   "lowDb": -13.9,
+   "diffDb": -30.5,
+   "nearestSec": 415.915,
+   "offsetMs": 123
+  },
+  {
+   "event": "E12",
+   "frame": 9989,
+   "time": 416.208,
+   "peakSec": 416.415,
+   "rmsDb": -8.2,
+   "lowDb": -8.2,
+   "diffDb": -28.4,
+   "nearestSec": 416.335,
+   "offsetMs": 127
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

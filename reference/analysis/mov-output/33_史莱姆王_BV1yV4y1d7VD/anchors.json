@@ -1,0 +1,105 @@
+{
+ "interpretation": "33.4–39.4 秒先有重响和颗粒散落声，之后短促上滑音反复出现，夹着液体般的咕噜声。可把重音留给被罩住，第二次滑音交给脱离。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 268,
+   "time": 11.178,
+   "peakSec": 11.375,
+   "rmsDb": -21.7,
+   "lowDb": -24,
+   "diffDb": -38,
+   "nearestSec": 11.065,
+   "offsetMs": -113
+  },
+  {
+   "event": "E2",
+   "frame": 565,
+   "time": 23.565,
+   "peakSec": 23.755,
+   "rmsDb": -9.5,
+   "lowDb": -16.3,
+   "diffDb": -18.3,
+   "nearestSec": 23.525,
+   "offsetMs": -40
+  },
+  {
+   "event": "E3",
+   "frame": 797,
+   "time": 33.242,
+   "peakSec": 33.215,
+   "rmsDb": -3.8,
+   "lowDb": -5.2,
+   "diffDb": -26.5,
+   "nearestSec": 33.215,
+   "offsetMs": -27
+  },
+  {
+   "event": "E4",
+   "frame": 901,
+   "time": 37.579,
+   "peakSec": 37.395,
+   "rmsDb": -13.1,
+   "lowDb": -16.7,
+   "diffDb": -29.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 952,
+   "time": 39.706,
+   "peakSec": 39.745,
+   "rmsDb": -15.2,
+   "lowDb": -20.9,
+   "diffDb": -33.7,
+   "nearestSec": 39.745,
+   "offsetMs": 39
+  },
+  {
+   "event": "E6",
+   "frame": 1129,
+   "time": 47.089,
+   "peakSec": 47.275,
+   "rmsDb": -13,
+   "lowDb": -15,
+   "diffDb": -27.6,
+   "nearestSec": 47.035,
+   "offsetMs": -54
+  },
+  {
+   "event": "E7",
+   "frame": 1576,
+   "time": 65.732,
+   "peakSec": 65.895,
+   "rmsDb": -8.5,
+   "lowDb": -15.2,
+   "diffDb": -26,
+   "nearestSec": 65.895,
+   "offsetMs": 163
+  },
+  {
+   "event": "E8",
+   "frame": 1873,
+   "time": 78.12,
+   "peakSec": 78.185,
+   "rmsDb": -11.7,
+   "lowDb": -12.4,
+   "diffDb": -36.6,
+   "nearestSec": 78.105,
+   "offsetMs": -15
+  },
+  {
+   "event": "E9",
+   "frame": 2150,
+   "time": 89.673,
+   "peakSec": 89.535,
+   "rmsDb": -5.8,
+   "lowDb": -7.1,
+   "diffDb": -29.2,
+   "nearestSec": 89.775,
+   "offsetMs": 102
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

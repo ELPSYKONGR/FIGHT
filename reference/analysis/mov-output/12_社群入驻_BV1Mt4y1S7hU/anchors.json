@@ -1,0 +1,105 @@
+{
+ "interpretation": "17.2–23.2 秒英语旁白连续，配乐在下方延续。23.2–31.2 秒可以听到道谢、拖长的尾音，然后是明显的爆裂与散落声。F654 约 27.25 秒，附近候选峰中心 27.325 秒。语音结束和视觉笑点分开，声窗峰值不等于破口起始。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 24,
+   "time": 1,
+   "peakSec": 1.015,
+   "rmsDb": -9.2,
+   "lowDb": -17,
+   "diffDb": -27.8,
+   "nearestSec": 1.015,
+   "offsetMs": 15
+  },
+  {
+   "event": "E2",
+   "frame": 90,
+   "time": 3.75,
+   "peakSec": 3.555,
+   "rmsDb": -20.4,
+   "lowDb": -27.4,
+   "diffDb": -39.1,
+   "nearestSec": 3.945,
+   "offsetMs": 195
+  },
+  {
+   "event": "E3",
+   "frame": 180,
+   "time": 7.5,
+   "peakSec": 7.425,
+   "rmsDb": -8.5,
+   "lowDb": -19.2,
+   "diffDb": -26.3,
+   "nearestSec": 7.425,
+   "offsetMs": -75
+  },
+  {
+   "event": "E4",
+   "frame": 310,
+   "time": 12.917,
+   "peakSec": 12.735,
+   "rmsDb": -29.9,
+   "lowDb": -33,
+   "diffDb": -43.5,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 528,
+   "time": 22,
+   "peakSec": 22.085,
+   "rmsDb": -15.6,
+   "lowDb": -19.9,
+   "diffDb": -29.3,
+   "nearestSec": 21.985,
+   "offsetMs": -15
+  },
+  {
+   "event": "E6",
+   "frame": 588,
+   "time": 24.5,
+   "peakSec": 24.445,
+   "rmsDb": -21.4,
+   "lowDb": -26.6,
+   "diffDb": -40.8,
+   "nearestSec": 24.445,
+   "offsetMs": -55
+  },
+  {
+   "event": "E7",
+   "frame": 636,
+   "time": 26.5,
+   "peakSec": 26.695,
+   "rmsDb": -35.2,
+   "lowDb": -41.1,
+   "diffDb": -54.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E8",
+   "frame": 654,
+   "time": 27.25,
+   "peakSec": 27.415,
+   "rmsDb": -20.6,
+   "lowDb": -22.3,
+   "diffDb": -35.7,
+   "nearestSec": 27.325,
+   "offsetMs": 75
+  },
+  {
+   "event": "E9",
+   "frame": 714,
+   "time": 29.75,
+   "peakSec": 29.795,
+   "rmsDb": -29.8,
+   "lowDb": -32.1,
+   "diffDb": -54,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

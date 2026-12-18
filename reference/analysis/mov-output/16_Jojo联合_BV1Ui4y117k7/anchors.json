@@ -1,0 +1,127 @@
+{
+ "interpretation": "224–230 秒听到持续喊声快速反复，厚重配乐和摩擦般的密集声叠在一起。喊声更适合给一整组动作定长度，不能逐音节配拳。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 420,
+   "time": 16.8,
+   "peakSec": 16.765,
+   "rmsDb": -1.4,
+   "lowDb": -3.3,
+   "diffDb": -19,
+   "nearestSec": 16.625,
+   "offsetMs": -175
+  },
+  {
+   "event": "E2",
+   "frame": 1140,
+   "time": 45.6,
+   "peakSec": 45.485,
+   "rmsDb": -1,
+   "lowDb": -1.7,
+   "diffDb": -25.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E3",
+   "frame": 1800,
+   "time": 72,
+   "peakSec": 71.805,
+   "rmsDb": -9.5,
+   "lowDb": -23.6,
+   "diffDb": -17.2,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E4",
+   "frame": 2580,
+   "time": 103.2,
+   "peakSec": 103.155,
+   "rmsDb": -6.1,
+   "lowDb": -6.5,
+   "diffDb": -31.1,
+   "nearestSec": 103.155,
+   "offsetMs": -45
+  },
+  {
+   "event": "E5",
+   "frame": 3180,
+   "time": 127.2,
+   "peakSec": 127.025,
+   "rmsDb": -20.9,
+   "lowDb": -35.7,
+   "diffDb": -35.1,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E6",
+   "frame": 4260,
+   "time": 170.4,
+   "peakSec": 170.555,
+   "rmsDb": -9.5,
+   "lowDb": -11.9,
+   "diffDb": -30.2,
+   "nearestSec": 170.555,
+   "offsetMs": 155
+  },
+  {
+   "event": "E7",
+   "frame": 4620,
+   "time": 184.8,
+   "peakSec": 184.675,
+   "rmsDb": -4.2,
+   "lowDb": -6.9,
+   "diffDb": -26.6,
+   "nearestSec": 184.765,
+   "offsetMs": -35
+  },
+  {
+   "event": "E8",
+   "frame": 5100,
+   "time": 204,
+   "peakSec": 203.955,
+   "rmsDb": -13.8,
+   "lowDb": -28.8,
+   "diffDb": -23.1,
+   "nearestSec": 203.865,
+   "offsetMs": -135
+  },
+  {
+   "event": "E9",
+   "frame": 5400,
+   "time": 216,
+   "peakSec": 215.965,
+   "rmsDb": -8.5,
+   "lowDb": -17.1,
+   "diffDb": -20.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 5650,
+   "time": 226,
+   "peakSec": 225.825,
+   "rmsDb": -8.1,
+   "lowDb": -15.6,
+   "diffDb": -23.6,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E11",
+   "frame": 5768,
+   "time": 230.72,
+   "peakSec": 230.705,
+   "rmsDb": -8.7,
+   "lowDb": -18,
+   "diffDb": -19.9,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

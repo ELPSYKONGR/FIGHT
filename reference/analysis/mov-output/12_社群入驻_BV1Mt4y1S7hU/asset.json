@@ -1,0 +1,24 @@
+{
+ "id": "VID-0012",
+ "title": "社群入驻",
+ "bv": "BV1Mt4y1S7hU",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/03_火柴人Hyun's Dojo社群正式入驻B站！_BV1Mt4y1S7hU.mp4"
+ ],
+ "sha256": "3fdac2a93d9808da213e66d879f1fbd86f323d7201edfdae072b962bf4034830",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 49.542,
+  "minDeltaUs": 41000,
+  "maxDeltaUs": 42000,
+  "medianDeltaUs": 42000,
+  "decoded": 1190,
+  "sameProxyAsPrevious": 26,
+  "positiveDelta": true
+ }
+}

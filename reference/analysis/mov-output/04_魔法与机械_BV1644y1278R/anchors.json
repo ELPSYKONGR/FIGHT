@@ -1,0 +1,116 @@
+{
+ "interpretation": "130.5–136.5 秒高音旋律下能听到人声短促插入，紧接着多声快速轻击和较沉一声。用一组声音承接画风切换，不用音峰配角色数。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 564,
+   "time": 23.5,
+   "peakSec": 23.695,
+   "rmsDb": -11,
+   "lowDb": -13.7,
+   "diffDb": -25.1,
+   "nearestSec": 23.365,
+   "offsetMs": -135
+  },
+  {
+   "event": "E2",
+   "frame": 1016,
+   "time": 42.333,
+   "peakSec": 42.525,
+   "rmsDb": -9.1,
+   "lowDb": -9.1,
+   "diffDb": -29.2,
+   "nearestSec": 42.215,
+   "offsetMs": -118
+  },
+  {
+   "event": "E3",
+   "frame": 1523,
+   "time": 63.458,
+   "peakSec": 63.435,
+   "rmsDb": -9.4,
+   "lowDb": -10.1,
+   "diffDb": -38.3,
+   "nearestSec": 63.435,
+   "offsetMs": -23
+  },
+  {
+   "event": "E4",
+   "frame": 2425,
+   "time": 101.042,
+   "peakSec": 100.955,
+   "rmsDb": -13.7,
+   "lowDb": -16.9,
+   "diffDb": -26.2,
+   "nearestSec": 100.955,
+   "offsetMs": -87
+  },
+  {
+   "event": "E5",
+   "frame": 3046,
+   "time": 126.917,
+   "peakSec": 127.075,
+   "rmsDb": -11.3,
+   "lowDb": -12.8,
+   "diffDb": -32.7,
+   "nearestSec": 127.075,
+   "offsetMs": 158
+  },
+  {
+   "event": "E6",
+   "frame": 3216,
+   "time": 134,
+   "peakSec": 133.915,
+   "rmsDb": -10.6,
+   "lowDb": -11.2,
+   "diffDb": -31.2,
+   "nearestSec": 133.845,
+   "offsetMs": -155
+  },
+  {
+   "event": "E7",
+   "frame": 3276,
+   "time": 136.5,
+   "peakSec": 136.705,
+   "rmsDb": -10.9,
+   "lowDb": -12.8,
+   "diffDb": -26.8,
+   "nearestSec": 136.555,
+   "offsetMs": 55
+  },
+  {
+   "event": "E8",
+   "frame": 4625,
+   "time": 192.708,
+   "peakSec": 192.695,
+   "rmsDb": -12,
+   "lowDb": -12.7,
+   "diffDb": -28.8,
+   "nearestSec": 192.695,
+   "offsetMs": -13
+  },
+  {
+   "event": "E9",
+   "frame": 5471,
+   "time": 227.958,
+   "peakSec": 227.895,
+   "rmsDb": -10,
+   "lowDb": -11,
+   "diffDb": -32.2,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 5753,
+   "time": 239.708,
+   "peakSec": 239.775,
+   "rmsDb": -14.6,
+   "lowDb": -19.4,
+   "diffDb": -29,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

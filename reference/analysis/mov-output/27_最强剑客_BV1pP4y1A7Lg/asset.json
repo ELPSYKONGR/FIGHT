@@ -1,0 +1,24 @@
+{
+ "id": "VID-0027",
+ "title": "最强剑客",
+ "bv": "BV1pP4y1A7Lg",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/26_【火柴人】最强剑客联合︱The Greatest Swordsman Collab (hosted by Op34)_BV1pP4y1A7Lg.mp4"
+ ],
+ "sha256": "351c3fdf2df2da3732f2d85f4e05d5fa676dab25cbf3c6801198d11dcd4c4e97",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 652.76,
+  "minDeltaUs": 40000,
+  "maxDeltaUs": 40000,
+  "medianDeltaUs": 40000,
+  "decoded": 16320,
+  "sameProxyAsPrevious": 400,
+  "positiveDelta": true
+ }
+}

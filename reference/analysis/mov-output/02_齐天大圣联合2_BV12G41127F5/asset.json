@@ -1,0 +1,24 @@
+{
+ "id": "VID-0002",
+ "title": "齐天大圣联合2",
+ "bv": "BV12G41127F5",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/13_【火柴人】齐天大圣联合2-孙悟空之怒︱The Great Sage Collab 2(hosted by Micromist & I_am__BV12G41127F5.mp4"
+ ],
+ "sha256": "e2d5c8cee00a25336d0755a4b92bd98180a36290e181640566991eb1d919c70d",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 524.433,
+  "minDeltaUs": 33000,
+  "maxDeltaUs": 34000,
+  "medianDeltaUs": 33000,
+  "decoded": 15734,
+  "sameProxyAsPrevious": 323,
+  "positiveDelta": true
+ }
+}

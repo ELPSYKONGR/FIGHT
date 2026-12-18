@@ -1,0 +1,24 @@
+{
+ "id": "VID-0008",
+ "title": "青与黑",
+ "bv": "BV19D4y1o7za",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/23_【火柴人原版】青与黑的亡命相搏_Dominate (hosted by guz)【Hyun's Dojo】_BV19D4y1o7za.mp4"
+ ],
+ "sha256": "e028f3f9fb2edcc3cc22f42793f21403d855f8427022e2e357428fcc006c0548",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 335.04,
+  "minDeltaUs": 40000,
+  "maxDeltaUs": 40000,
+  "medianDeltaUs": 40000,
+  "decoded": 8377,
+  "sameProxyAsPrevious": 166,
+  "positiveDelta": true
+ }
+}

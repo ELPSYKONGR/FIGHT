@@ -1,0 +1,138 @@
+{
+ "interpretation": "88.2–94.2 秒低沉持续音上有数次爆裂和擦响，接近黑底星点后节奏重新拉开。94.4–101.4 秒先有短重音，随后较长的上扬声和密集碎响。可见轮廓接近不动时声音仍在推进，切黑不等于静音。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 844,
+   "time": 35.166688,
+   "peakSec": 35.315,
+   "rmsDb": -12.9,
+   "lowDb": -16.6,
+   "diffDb": -28.4,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E2",
+   "frame": 950,
+   "time": 39.583313,
+   "peakSec": 39.755,
+   "rmsDb": -19.5,
+   "lowDb": -32.4,
+   "diffDb": -29.7,
+   "nearestSec": 39.675,
+   "offsetMs": 91.687
+  },
+  {
+   "event": "E3",
+   "frame": 1041,
+   "time": 43.375,
+   "peakSec": 43.255,
+   "rmsDb": -10.8,
+   "lowDb": -21.5,
+   "diffDb": -17.1,
+   "nearestSec": 43.445,
+   "offsetMs": 70
+  },
+  {
+   "event": "E4",
+   "frame": 1518,
+   "time": 63.25,
+   "peakSec": 63.325,
+   "rmsDb": -8.5,
+   "lowDb": -9.2,
+   "diffDb": -26.6,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 1830,
+   "time": 76.25,
+   "peakSec": 76.195,
+   "rmsDb": -5,
+   "lowDb": -5.6,
+   "diffDb": -30.4,
+   "nearestSec": 76.195,
+   "offsetMs": -55
+  },
+  {
+   "event": "E6",
+   "frame": 2010,
+   "time": 83.75,
+   "peakSec": 83.725,
+   "rmsDb": -10.2,
+   "lowDb": -27.4,
+   "diffDb": -15.2,
+   "nearestSec": 83.725,
+   "offsetMs": -25
+  },
+  {
+   "event": "E7",
+   "frame": 2123,
+   "time": 88.458313,
+   "peakSec": 88.645,
+   "rmsDb": -4.4,
+   "lowDb": -5.2,
+   "diffDb": -27.1,
+   "nearestSec": 88.355,
+   "offsetMs": -103.313
+  },
+  {
+   "event": "E8",
+   "frame": 2265,
+   "time": 94.375,
+   "peakSec": 94.185,
+   "rmsDb": -7.9,
+   "lowDb": -10,
+   "diffDb": -24.2,
+   "nearestSec": 94.185,
+   "offsetMs": -190
+  },
+  {
+   "event": "E9",
+   "frame": 2294,
+   "time": 95.583313,
+   "peakSec": 95.775,
+   "rmsDb": -4.7,
+   "lowDb": -5.7,
+   "diffDb": -24.6,
+   "nearestSec": 95.695,
+   "offsetMs": 111.687
+  },
+  {
+   "event": "E10",
+   "frame": 2304,
+   "time": 96,
+   "peakSec": 95.875,
+   "rmsDb": -2.8,
+   "lowDb": -2.9,
+   "diffDb": -31.6,
+   "nearestSec": 95.875,
+   "offsetMs": -125
+  },
+  {
+   "event": "E11",
+   "frame": 2319,
+   "time": 96.625,
+   "peakSec": 96.785,
+   "rmsDb": -4.4,
+   "lowDb": -5.2,
+   "diffDb": -24.5,
+   "nearestSec": 96.785,
+   "offsetMs": 160
+  },
+  {
+   "event": "E12",
+   "frame": 2395,
+   "time": 99.791688,
+   "peakSec": 99.755,
+   "rmsDb": -5,
+   "lowDb": -5.7,
+   "diffDb": -29.4,
+   "nearestSec": 99.755,
+   "offsetMs": -36.688
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

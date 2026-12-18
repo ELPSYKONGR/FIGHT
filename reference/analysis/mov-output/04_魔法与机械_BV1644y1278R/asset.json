@@ -1,0 +1,24 @@
+{
+ "id": "VID-0004",
+ "title": "魔法与机械",
+ "bv": "BV1644y1278R",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/30_【火柴人】魔法 vs 机械联合︱Magic vs Machine Collab (hosted by Bryio)_BV1644y1278R.mp4"
+ ],
+ "sha256": "5c98f421926e3799e573385a80805b757ee90c38e6ed3842a27eaf1bb33e5304",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 278.667,
+  "minDeltaUs": 41000,
+  "maxDeltaUs": 42000,
+  "medianDeltaUs": 42000,
+  "decoded": 6689,
+  "sameProxyAsPrevious": 74,
+  "positiveDelta": true
+ }
+}

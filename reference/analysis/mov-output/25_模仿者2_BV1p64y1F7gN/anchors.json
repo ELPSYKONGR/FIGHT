@@ -1,0 +1,127 @@
+{
+ "interpretation": "228–234 秒开头有明显空隙，之后几枚分开的高音琴键进入，和门上破口的远景重合。可用较疏的声音给人群重新计数的时间。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 274,
+   "time": 11.428125,
+   "peakSec": 11.625,
+   "rmsDb": -10.2,
+   "lowDb": -11.6,
+   "diffDb": -27.7,
+   "nearestSec": 11.455,
+   "offsetMs": 26.875
+  },
+  {
+   "event": "E2",
+   "frame": 615,
+   "time": 25.650625,
+   "peakSec": 25.515,
+   "rmsDb": -12.6,
+   "lowDb": -17.1,
+   "diffDb": -25.4,
+   "nearestSec": 25.515,
+   "offsetMs": -135.625
+  },
+  {
+   "event": "E3",
+   "frame": 1504,
+   "time": 62.729375,
+   "peakSec": 62.605,
+   "rmsDb": -9.6,
+   "lowDb": -12.6,
+   "diffDb": -22.9,
+   "nearestSec": 62.795,
+   "offsetMs": 65.625
+  },
+  {
+   "event": "E4",
+   "frame": 2050,
+   "time": 85.502188,
+   "peakSec": 85.525,
+   "rmsDb": -11.4,
+   "lowDb": -12.2,
+   "diffDb": -32.1,
+   "nearestSec": 85.525,
+   "offsetMs": 22.812
+  },
+  {
+   "event": "E5",
+   "frame": 3212,
+   "time": 133.967313,
+   "peakSec": 134.065,
+   "rmsDb": -10,
+   "lowDb": -10.4,
+   "diffDb": -30.7,
+   "nearestSec": 133.885,
+   "offsetMs": -82.313
+  },
+  {
+   "event": "E6",
+   "frame": 4070,
+   "time": 169.753063,
+   "peakSec": 169.635,
+   "rmsDb": -14.9,
+   "lowDb": -25.3,
+   "diffDb": -22.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E7",
+   "frame": 4270,
+   "time": 178.09475,
+   "peakSec": 177.925,
+   "rmsDb": -4,
+   "lowDb": -5.3,
+   "diffDb": -24.3,
+   "nearestSec": 178.205,
+   "offsetMs": 110.25
+  },
+  {
+   "event": "E8",
+   "frame": 4510,
+   "time": 188.10475,
+   "peakSec": 187.925,
+   "rmsDb": -11.6,
+   "lowDb": -13,
+   "diffDb": -25.6,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E9",
+   "frame": 5343,
+   "time": 222.847875,
+   "peakSec": 222.755,
+   "rmsDb": -10.5,
+   "lowDb": -12.5,
+   "diffDb": -30.1,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 5553,
+   "time": 231.606625,
+   "peakSec": 231.445,
+   "rmsDb": -21.5,
+   "lowDb": -36.1,
+   "diffDb": -32.5,
+   "nearestSec": 231.445,
+   "offsetMs": -161.625
+  },
+  {
+   "event": "E11",
+   "frame": 5900,
+   "time": 246.079438,
+   "peakSec": 246.135,
+   "rmsDb": -27.4,
+   "lowDb": -36.8,
+   "diffDb": -39.2,
+   "nearestSec": 246.135,
+   "offsetMs": 55.562
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

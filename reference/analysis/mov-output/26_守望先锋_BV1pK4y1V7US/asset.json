@@ -1,0 +1,24 @@
+{
+ "id": "VID-0026",
+ "title": "守望先锋",
+ "bv": "BV1pK4y1V7US",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/15_【火柴人】守望先锋联合Overwatch Collab (hosted by Hichi)_BV1pK4y1V7US.mp4"
+ ],
+ "sha256": "2d67984e64a1b38b574fcaae0c80ef61c43fe3e2db550022f4c7c35686e3d03b",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 281.448125,
+  "minDeltaUs": 33312,
+  "maxDeltaUs": 33375,
+  "medianDeltaUs": 33375,
+  "decoded": 8436,
+  "sameProxyAsPrevious": 568,
+  "positiveDelta": true
+ }
+}

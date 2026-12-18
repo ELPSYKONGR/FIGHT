@@ -1,0 +1,116 @@
+{
+ "interpretation": "177–184 秒试听先接近无声，后有一声突出的短喊。响度窗显示静段跨过抬头时刻，短喊靠近酒字出现。让观众先看到疑惑，再听回答。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 675,
+   "time": 22.5225,
+   "peakSec": 22.625,
+   "rmsDb": -8,
+   "lowDb": -11.6,
+   "diffDb": -28.2,
+   "nearestSec": 22.625,
+   "offsetMs": 102.5
+  },
+  {
+   "event": "E2",
+   "frame": 1424,
+   "time": 47.514188,
+   "peakSec": 47.455,
+   "rmsDb": -9.3,
+   "lowDb": -11.5,
+   "diffDb": -27.4,
+   "nearestSec": 47.455,
+   "offsetMs": -59.188
+  },
+  {
+   "event": "E3",
+   "frame": 1799,
+   "time": 60.026688,
+   "peakSec": 59.965,
+   "rmsDb": -2.6,
+   "lowDb": -3,
+   "diffDb": -28.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E4",
+   "frame": 3447,
+   "time": 115.015,
+   "peakSec": 115.085,
+   "rmsDb": -4.3,
+   "lowDb": -6,
+   "diffDb": -25.6,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 4046,
+   "time": 135.001688,
+   "peakSec": 135.145,
+   "rmsDb": -2.9,
+   "lowDb": -3.5,
+   "diffDb": -27.8,
+   "nearestSec": 135.145,
+   "offsetMs": 143.312
+  },
+  {
+   "event": "E6",
+   "frame": 4645,
+   "time": 154.988313,
+   "peakSec": 155.165,
+   "rmsDb": -1.1,
+   "lowDb": -1.6,
+   "diffDb": -32.3,
+   "nearestSec": 154.975,
+   "offsetMs": -13.313
+  },
+  {
+   "event": "E7",
+   "frame": 4944,
+   "time": 164.964938,
+   "peakSec": 164.935,
+   "rmsDb": -2.3,
+   "lowDb": -2.5,
+   "diffDb": -41.3,
+   "nearestSec": 164.935,
+   "offsetMs": -29.938
+  },
+  {
+   "event": "E8",
+   "frame": 5112,
+   "time": 170.570563,
+   "peakSec": 170.405,
+   "rmsDb": -2.9,
+   "lowDb": -3.5,
+   "diffDb": -32.9,
+   "nearestSec": 170.405,
+   "offsetMs": -165.563
+  },
+  {
+   "event": "E9",
+   "frame": 5392,
+   "time": 179.91325,
+   "peakSec": 179.715,
+   "rmsDb": -96,
+   "lowDb": -96,
+   "diffDb": -96,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 5470,
+   "time": 182.515875,
+   "peakSec": 182.335,
+   "rmsDb": -10.5,
+   "lowDb": -18.4,
+   "diffDb": -21.4,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

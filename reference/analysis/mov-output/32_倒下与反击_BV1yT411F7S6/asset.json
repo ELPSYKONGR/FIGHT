@@ -1,0 +1,24 @@
+{
+ "id": "VID-0032",
+ "title": "倒下与反击",
+ "bv": "BV1yT411F7S6",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/14_【火柴人】倒下不是失败，而是我反击的开始 (by Tokarev)_BV1yT411F7S6.mp4"
+ ],
+ "sha256": "d127b33f3f66e87a8aa2d754e063ecdd8f09595b5eaf438056aaabc01a23e9f5",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 120.125,
+  "minDeltaUs": 41625,
+  "maxDeltaUs": 41688,
+  "medianDeltaUs": 41687,
+  "decoded": 2884,
+  "sameProxyAsPrevious": 199,
+  "positiveDelta": true
+ }
+}

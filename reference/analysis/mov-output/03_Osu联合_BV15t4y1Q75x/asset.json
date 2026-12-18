@@ -1,0 +1,24 @@
+{
+ "id": "VID-0003",
+ "title": "Osu联合",
+ "bv": "BV15t4y1Q75x",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/09_【火柴人】The Osu! Collab (hosted by TArrow)【Hyun's Dojo】_BV15t4y1Q75x.mp4"
+ ],
+ "sha256": "13bf23b0fb6ba1ad8f119955fa2d06403f70035bd9ac6d5bd89b49d229975c9b",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 506.006,
+  "minDeltaUs": 33000,
+  "maxDeltaUs": 34000,
+  "medianDeltaUs": 33000,
+  "decoded": 15166,
+  "sameProxyAsPrevious": 288,
+  "positiveDelta": true
+ }
+}

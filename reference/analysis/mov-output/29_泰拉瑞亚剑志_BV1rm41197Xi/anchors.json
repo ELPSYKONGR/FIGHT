@@ -1,0 +1,237 @@
+{
+ "interpretation": "461–466 秒低沉持续音渐强，后段有湿重的短响。926–931 秒正好跨过蓝人向右移动，10 毫秒窗的最高均方根读数也仅为分析下限 −96 dB。1046–1051 秒有几次急促上扬的高音。不能拿音峰当作每次选择的必要条件。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 1138,
+   "time": 45.52,
+   "peakSec": 45.325,
+   "rmsDb": -14.3,
+   "lowDb": -14.6,
+   "diffDb": -45.1,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E2",
+   "frame": 2975,
+   "time": 119,
+   "peakSec": 119.105,
+   "rmsDb": -50.5,
+   "lowDb": -70.8,
+   "diffDb": -51.5,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E3",
+   "frame": 3675,
+   "time": 147,
+   "peakSec": 147.175,
+   "rmsDb": -50.9,
+   "lowDb": -69.8,
+   "diffDb": -52,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E4",
+   "frame": 5220,
+   "time": 208.8,
+   "peakSec": 208.715,
+   "rmsDb": -13.4,
+   "lowDb": -13.7,
+   "diffDb": -50.9,
+   "nearestSec": 208.845,
+   "offsetMs": 45
+  },
+  {
+   "event": "E5",
+   "frame": 6125,
+   "time": 245,
+   "peakSec": 244.975,
+   "rmsDb": -8.7,
+   "lowDb": -9.5,
+   "diffDb": -29.7,
+   "nearestSec": 244.975,
+   "offsetMs": -25
+  },
+  {
+   "event": "E6",
+   "frame": 7263,
+   "time": 290.52,
+   "peakSec": 290.325,
+   "rmsDb": -11,
+   "lowDb": -12,
+   "diffDb": -33.5,
+   "nearestSec": 290.715,
+   "offsetMs": 195
+  },
+  {
+   "event": "E7",
+   "frame": 10000,
+   "time": 400,
+   "peakSec": 400.155,
+   "rmsDb": -20.3,
+   "lowDb": -20.8,
+   "diffDb": -58.4,
+   "nearestSec": 399.915,
+   "offsetMs": -85
+  },
+  {
+   "event": "E8",
+   "frame": 11645,
+   "time": 465.8,
+   "peakSec": 465.865,
+   "rmsDb": -22.2,
+   "lowDb": -23.4,
+   "diffDb": -48.3,
+   "nearestSec": 465.865,
+   "offsetMs": 65
+  },
+  {
+   "event": "E9",
+   "frame": 11834,
+   "time": 473.36,
+   "peakSec": 473.515,
+   "rmsDb": -23.4,
+   "lowDb": -24.6,
+   "diffDb": -54.6,
+   "nearestSec": 473.305,
+   "offsetMs": -55
+  },
+  {
+   "event": "E10",
+   "frame": 12023,
+   "time": 480.92,
+   "peakSec": 480.845,
+   "rmsDb": -23.5,
+   "lowDb": -25.5,
+   "diffDb": -41.8,
+   "nearestSec": 480.845,
+   "offsetMs": -75
+  },
+  {
+   "event": "E11",
+   "frame": 12613,
+   "time": 504.52,
+   "peakSec": 504.635,
+   "rmsDb": -12.4,
+   "lowDb": -13.7,
+   "diffDb": -31.4,
+   "nearestSec": 504.605,
+   "offsetMs": 85
+  },
+  {
+   "event": "E12",
+   "frame": 14080,
+   "time": 563.2,
+   "peakSec": 563.375,
+   "rmsDb": -6.4,
+   "lowDb": -8.2,
+   "diffDb": -30.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E13",
+   "frame": 15675,
+   "time": 627,
+   "peakSec": 626.955,
+   "rmsDb": -9.6,
+   "lowDb": -10.9,
+   "diffDb": -30.9,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E14",
+   "frame": 17670,
+   "time": 706.8,
+   "peakSec": 706.605,
+   "rmsDb": -24.6,
+   "lowDb": -33,
+   "diffDb": -39.9,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E15",
+   "frame": 17880,
+   "time": 715.2,
+   "peakSec": 715.175,
+   "rmsDb": -23.2,
+   "lowDb": -29.3,
+   "diffDb": -37.2,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E16",
+   "frame": 20413,
+   "time": 816.52,
+   "peakSec": 816.645,
+   "rmsDb": -31.9,
+   "lowDb": -32.4,
+   "diffDb": -66.4,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E17",
+   "frame": 23010,
+   "time": 920.4,
+   "peakSec": 920.205,
+   "rmsDb": -76.4,
+   "lowDb": -78,
+   "diffDb": -96,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E18",
+   "frame": 23220,
+   "time": 928.8,
+   "peakSec": 928.605,
+   "rmsDb": -96,
+   "lowDb": -96,
+   "diffDb": -96,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E19",
+   "frame": 24620,
+   "time": 984.8,
+   "peakSec": 985.005,
+   "rmsDb": -31.8,
+   "lowDb": -33.9,
+   "diffDb": -63.4,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E20",
+   "frame": 25488,
+   "time": 1019.52,
+   "peakSec": 1019.325,
+   "rmsDb": -30.8,
+   "lowDb": -33.9,
+   "diffDb": -55.3,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E21",
+   "frame": 26250,
+   "time": 1050,
+   "peakSec": 1049.825,
+   "rmsDb": -35.8,
+   "lowDb": -49.5,
+   "diffDb": -38.3,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

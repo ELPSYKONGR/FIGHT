@@ -1,0 +1,138 @@
+{
+ "interpretation": "12.2–16.2 秒原速听到起初较稀的键音、较低的节拍和几次突出的短促擦击声。亮响没有逐一对应每个伸肢。先静音找团身与横展，再加声音检查是否把椅子倾斜误当成第三次命中。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 300,
+   "time": 6.25,
+   "peakSec": 6.195,
+   "rmsDb": -15.1,
+   "lowDb": -17.4,
+   "diffDb": -31.3,
+   "nearestSec": 6.195,
+   "offsetMs": -55
+  },
+  {
+   "event": "E2",
+   "frame": 635,
+   "time": 13.229,
+   "peakSec": 13.165,
+   "rmsDb": -11.6,
+   "lowDb": -12.9,
+   "diffDb": -40.8,
+   "nearestSec": 13.165,
+   "offsetMs": -64
+  },
+  {
+   "event": "E3",
+   "frame": 656,
+   "time": 13.667,
+   "peakSec": 13.575,
+   "rmsDb": -9.5,
+   "lowDb": -12,
+   "diffDb": -30.2,
+   "nearestSec": 13.575,
+   "offsetMs": -92
+  },
+  {
+   "event": "E4",
+   "frame": 667,
+   "time": 13.896,
+   "peakSec": 13.765,
+   "rmsDb": -15.2,
+   "lowDb": -20.4,
+   "diffDb": -24.4,
+   "nearestSec": 13.975,
+   "offsetMs": 79
+  },
+  {
+   "event": "E5",
+   "frame": 672,
+   "time": 14,
+   "peakSec": 14.185,
+   "rmsDb": -13.5,
+   "lowDb": -16.4,
+   "diffDb": -29.4,
+   "nearestSec": 13.975,
+   "offsetMs": -25
+  },
+  {
+   "event": "E6",
+   "frame": 686,
+   "time": 14.292,
+   "peakSec": 14.215,
+   "rmsDb": -13.1,
+   "lowDb": -13.7,
+   "diffDb": -40.3,
+   "nearestSec": 14.215,
+   "offsetMs": -77
+  },
+  {
+   "event": "E7",
+   "frame": 780,
+   "time": 16.25,
+   "peakSec": 16.165,
+   "rmsDb": -9.3,
+   "lowDb": -10.4,
+   "diffDb": -30.1,
+   "nearestSec": 16.165,
+   "offsetMs": -85
+  },
+  {
+   "event": "E8",
+   "frame": 1008,
+   "time": 21,
+   "peakSec": 20.995,
+   "rmsDb": -9.2,
+   "lowDb": -11.7,
+   "diffDb": -25.2,
+   "nearestSec": 20.995,
+   "offsetMs": -5
+  },
+  {
+   "event": "E9",
+   "frame": 1382,
+   "time": 28.792,
+   "peakSec": 28.955,
+   "rmsDb": -8.1,
+   "lowDb": -11.8,
+   "diffDb": -15.6,
+   "nearestSec": 28.755,
+   "offsetMs": -37
+  },
+  {
+   "event": "E10",
+   "frame": 1414,
+   "time": 29.458,
+   "peakSec": 29.405,
+   "rmsDb": -12.3,
+   "lowDb": -13.7,
+   "diffDb": -29.6,
+   "nearestSec": 29.405,
+   "offsetMs": -53
+  },
+  {
+   "event": "E11",
+   "frame": 1440,
+   "time": 30,
+   "peakSec": 30.195,
+   "rmsDb": -3.5,
+   "lowDb": -4.3,
+   "diffDb": -19.8,
+   "nearestSec": 29.865,
+   "offsetMs": -135
+  },
+  {
+   "event": "E12",
+   "frame": 1622,
+   "time": 33.792,
+   "peakSec": 33.655,
+   "rmsDb": -20.7,
+   "lowDb": -23.1,
+   "diffDb": -40.4,
+   "nearestSec": 33.655,
+   "offsetMs": -137
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

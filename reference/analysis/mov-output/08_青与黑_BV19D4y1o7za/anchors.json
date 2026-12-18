@@ -1,0 +1,138 @@
+{
+ "interpretation": "314–321 秒能听到持续的高音歌唱，尾音反复，台词以画面文字为准。可借长音容纳一句问话和一次沉默，不强配每个口形。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 560,
+   "time": 22.4,
+   "peakSec": 22.435,
+   "rmsDb": -4.5,
+   "lowDb": -8.4,
+   "diffDb": -25.8,
+   "nearestSec": 22.435,
+   "offsetMs": 35
+  },
+  {
+   "event": "E2",
+   "frame": 1190,
+   "time": 47.6,
+   "peakSec": 47.455,
+   "rmsDb": -1.7,
+   "lowDb": -2.2,
+   "diffDb": -34.8,
+   "nearestSec": 47.455,
+   "offsetMs": -145
+  },
+  {
+   "event": "E3",
+   "frame": 1680,
+   "time": 67.2,
+   "peakSec": 67.035,
+   "rmsDb": -4.6,
+   "lowDb": -5.2,
+   "diffDb": -31.2,
+   "nearestSec": 67.075,
+   "offsetMs": -125
+  },
+  {
+   "event": "E4",
+   "frame": 2360,
+   "time": 94.4,
+   "peakSec": 94.225,
+   "rmsDb": -3.9,
+   "lowDb": -4.5,
+   "diffDb": -26,
+   "nearestSec": 94.225,
+   "offsetMs": -175
+  },
+  {
+   "event": "E5",
+   "frame": 2589,
+   "time": 103.56,
+   "peakSec": 103.505,
+   "rmsDb": -7.6,
+   "lowDb": -8.9,
+   "diffDb": -29.6,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E6",
+   "frame": 2730,
+   "time": 109.2,
+   "peakSec": 109.025,
+   "rmsDb": -5.6,
+   "lowDb": -6.2,
+   "diffDb": -29.1,
+   "nearestSec": 109.335,
+   "offsetMs": 135
+  },
+  {
+   "event": "E7",
+   "frame": 4965,
+   "time": 198.6,
+   "peakSec": 198.745,
+   "rmsDb": -2.2,
+   "lowDb": -2.5,
+   "diffDb": -30.3,
+   "nearestSec": 198.545,
+   "offsetMs": -55
+  },
+  {
+   "event": "E8",
+   "frame": 5190,
+   "time": 207.6,
+   "peakSec": 207.535,
+   "rmsDb": -0.6,
+   "lowDb": -1.1,
+   "diffDb": -39.4,
+   "nearestSec": 207.625,
+   "offsetMs": 25
+  },
+  {
+   "event": "E9",
+   "frame": 5950,
+   "time": 238,
+   "peakSec": 237.825,
+   "rmsDb": -6.3,
+   "lowDb": -8,
+   "diffDb": -27.9,
+   "nearestSec": 238.135,
+   "offsetMs": 135
+  },
+  {
+   "event": "E10",
+   "frame": 6680,
+   "time": 267.2,
+   "peakSec": 267.005,
+   "rmsDb": -3.3,
+   "lowDb": -4.1,
+   "diffDb": -23.3,
+   "nearestSec": 267.235,
+   "offsetMs": 35
+  },
+  {
+   "event": "E11",
+   "frame": 8015,
+   "time": 320.6,
+   "peakSec": 320.805,
+   "rmsDb": -13.9,
+   "lowDb": -16.3,
+   "diffDb": -30.1,
+   "nearestSec": 320.675,
+   "offsetMs": 75
+  },
+  {
+   "event": "E12",
+   "frame": 8105,
+   "time": 324.2,
+   "peakSec": 324.405,
+   "rmsDb": -12.1,
+   "lowDb": -22.7,
+   "diffDb": -28,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

@@ -1,0 +1,24 @@
+{
+ "id": "VID-0031",
+ "title": "鬼泣连击",
+ "bv": "BV1v34y1o72F",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/20_【火柴人】鬼泣连击 _ Devil May Cry - COMBO MAD (by Hexal)_BV1v34y1o72F.mp4"
+ ],
+ "sha256": "0e9cbeaf85e9f0682a7150bdd42cb336fe2857ca17a7d17bbb422c030cfe57df",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 132.166688,
+  "minDeltaUs": 41625,
+  "maxDeltaUs": 41688,
+  "medianDeltaUs": 41687,
+  "decoded": 3173,
+  "sameProxyAsPrevious": 146,
+  "positiveDelta": true
+ }
+}

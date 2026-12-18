@@ -1,0 +1,24 @@
+{
+ "id": "VID-0024",
+ "title": "打斗盛宴",
+ "bv": "BV1mg41127tC",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/11_【火柴人】史诗般的打斗盛宴！ (hosted by Y-Evier)_BV1mg41127tC.mp4"
+ ],
+ "sha256": "95118f9c12469c6be171e6eff481e75df661fe780b7f6cc08704aa74cc8fd3c8",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 171.458313,
+  "minDeltaUs": 41625,
+  "maxDeltaUs": 41688,
+  "medianDeltaUs": 41687,
+  "decoded": 4116,
+  "sameProxyAsPrevious": 120,
+  "positiveDelta": true
+ }
+}

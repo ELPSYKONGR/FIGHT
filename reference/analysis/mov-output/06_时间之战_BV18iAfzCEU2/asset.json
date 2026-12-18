@@ -1,0 +1,24 @@
+{
+ "id": "VID-0006",
+ "title": "时间之战",
+ "bv": "BV18iAfzCEU2",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/08_【火柴人】柴圈老将TK复出作——Time Fight (by Terkoiz)_BV18iAfzCEU2.mp4"
+ ],
+ "sha256": "15b32433fe95faf8e2ac7cb1ea19f0eaedef18abf365419d7270580cdeb23c5b",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 359.958313,
+  "minDeltaUs": 41625,
+  "maxDeltaUs": 41688,
+  "medianDeltaUs": 41687,
+  "decoded": 8640,
+  "sameProxyAsPrevious": 264,
+  "positiveDelta": true
+ }
+}

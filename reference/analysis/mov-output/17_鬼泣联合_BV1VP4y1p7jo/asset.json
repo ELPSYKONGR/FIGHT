@@ -1,0 +1,24 @@
+{
+ "id": "VID-0017",
+ "title": "鬼泣联合",
+ "bv": "BV1VP4y1p7jo",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/07_【火柴人】鬼泣 联合 _ Devil May Cry joint (by Hexal & Djin)_BV1VP4y1p7jo.mp4"
+ ],
+ "sha256": "a31e866ef0b97d08b486b1fd4dc91a04980ab288d39bbbf7e0ea35a58fb4ed97",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 76.125,
+  "minDeltaUs": 41000,
+  "maxDeltaUs": 42000,
+  "medianDeltaUs": 42000,
+  "decoded": 1828,
+  "sameProxyAsPrevious": 38,
+  "positiveDelta": true
+ }
+}

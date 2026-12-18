@@ -1,0 +1,24 @@
+{
+ "id": "VID-0013",
+ "title": "禅宗能力",
+ "bv": "BV1My4y1M7TC",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/29_【火柴人】禅宗能力：重制︱ZENABILITY ： REWORK (by Rit)_BV1My4y1M7TC.mp4"
+ ],
+ "sha256": "2b9011d712882d8ec10db17d63b8435543ae6e075cb7394b3679abac5ddf14c0",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 231.56,
+  "minDeltaUs": 40000,
+  "maxDeltaUs": 40000,
+  "medianDeltaUs": 40000,
+  "decoded": 5790,
+  "sameProxyAsPrevious": 337,
+  "positiveDelta": true
+ }
+}

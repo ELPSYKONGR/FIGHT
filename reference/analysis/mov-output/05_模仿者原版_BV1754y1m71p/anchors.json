@@ -1,0 +1,127 @@
+{
+ "interpretation": "63–69 秒有快速的电子鼓循环，短促高音与重拍相间。反复切落可以借同一节拍，弯腰时略停，把较重一声留给整个车架翻起。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 830,
+   "time": 30.741,
+   "peakSec": 30.925,
+   "rmsDb": -2.2,
+   "lowDb": -3,
+   "diffDb": -20.7,
+   "nearestSec": 30.925,
+   "offsetMs": 184
+  },
+  {
+   "event": "E2",
+   "frame": 1165,
+   "time": 43.148,
+   "peakSec": 43.125,
+   "rmsDb": -4,
+   "lowDb": -4.2,
+   "diffDb": -26.5,
+   "nearestSec": 43.125,
+   "offsetMs": -23
+  },
+  {
+   "event": "E3",
+   "frame": 1584,
+   "time": 58.667,
+   "peakSec": 58.815,
+   "rmsDb": -6.7,
+   "lowDb": -10.9,
+   "diffDb": -20,
+   "nearestSec": 58.815,
+   "offsetMs": 148
+  },
+  {
+   "event": "E4",
+   "frame": 1670,
+   "time": 61.852,
+   "peakSec": 61.995,
+   "rmsDb": -3,
+   "lowDb": -4.2,
+   "diffDb": -31,
+   "nearestSec": 61.945,
+   "offsetMs": 93
+  },
+  {
+   "event": "E5",
+   "frame": 1800,
+   "time": 66.667,
+   "peakSec": 66.535,
+   "rmsDb": -3.5,
+   "lowDb": -4.7,
+   "diffDb": -25.1,
+   "nearestSec": 66.535,
+   "offsetMs": -132
+  },
+  {
+   "event": "E6",
+   "frame": 1836,
+   "time": 68,
+   "peakSec": 67.805,
+   "rmsDb": -4.9,
+   "lowDb": -5.4,
+   "diffDb": -29.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E7",
+   "frame": 1956,
+   "time": 72.444,
+   "peakSec": 72.335,
+   "rmsDb": -5.9,
+   "lowDb": -7.1,
+   "diffDb": -25.2,
+   "nearestSec": 72.545,
+   "offsetMs": 101
+  },
+  {
+   "event": "E8",
+   "frame": 2210,
+   "time": 81.852,
+   "peakSec": 81.895,
+   "rmsDb": -2.6,
+   "lowDb": -4.3,
+   "diffDb": -23.8,
+   "nearestSec": 81.895,
+   "offsetMs": 43
+  },
+  {
+   "event": "E9",
+   "frame": 2980,
+   "time": 110.37,
+   "peakSec": 110.465,
+   "rmsDb": -5,
+   "lowDb": -6.3,
+   "diffDb": -18.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 3580,
+   "time": 132.593,
+   "peakSec": 132.705,
+   "rmsDb": -3.9,
+   "lowDb": -5.2,
+   "diffDb": -24.4,
+   "nearestSec": 132.565,
+   "offsetMs": -28
+  },
+  {
+   "event": "E11",
+   "frame": 7252,
+   "time": 268.593,
+   "peakSec": 268.775,
+   "rmsDb": -11.3,
+   "lowDb": -13,
+   "diffDb": -38.8,
+   "nearestSec": 268.515,
+   "offsetMs": -78
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

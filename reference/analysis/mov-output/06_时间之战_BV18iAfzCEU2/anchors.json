@@ -1,0 +1,149 @@
+{
+ "interpretation": "323.5–330.5 秒连续低频脉冲和密集颗粒声之间，明显能听到相似的短促回扫与重响重来。节奏近似循环，未核实为复制音轨。末段可让底噪延续连接不同队形。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 432,
+   "time": 18,
+   "peakSec": 17.995,
+   "rmsDb": -19.9,
+   "lowDb": -26.5,
+   "diffDb": -30.5,
+   "nearestSec": 17.995,
+   "offsetMs": -5
+  },
+  {
+   "event": "E2",
+   "frame": 792,
+   "time": 33,
+   "peakSec": 32.895,
+   "rmsDb": -8.8,
+   "lowDb": -8.9,
+   "diffDb": -36.1,
+   "nearestSec": 32.895,
+   "offsetMs": -105
+  },
+  {
+   "event": "E3",
+   "frame": 1584,
+   "time": 66,
+   "peakSec": 65.905,
+   "rmsDb": -9.5,
+   "lowDb": -10.3,
+   "diffDb": -38.8,
+   "nearestSec": 65.995,
+   "offsetMs": -5
+  },
+  {
+   "event": "E4",
+   "frame": 2304,
+   "time": 96,
+   "peakSec": 96.105,
+   "rmsDb": -13.1,
+   "lowDb": -14.6,
+   "diffDb": -26.1,
+   "nearestSec": 96.075,
+   "offsetMs": 75
+  },
+  {
+   "event": "E5",
+   "frame": 2640,
+   "time": 110,
+   "peakSec": 109.905,
+   "rmsDb": -11.2,
+   "lowDb": -11.8,
+   "diffDb": -35.1,
+   "nearestSec": 110.025,
+   "offsetMs": 25
+  },
+  {
+   "event": "E6",
+   "frame": 2880,
+   "time": 120,
+   "peakSec": 120.155,
+   "rmsDb": -8.6,
+   "lowDb": -8.9,
+   "diffDb": -28.9,
+   "nearestSec": 119.985,
+   "offsetMs": -15
+  },
+  {
+   "event": "E7",
+   "frame": 3816,
+   "time": 159,
+   "peakSec": 159.095,
+   "rmsDb": -15,
+   "lowDb": -15.9,
+   "diffDb": -38.8,
+   "nearestSec": 158.915,
+   "offsetMs": -85
+  },
+  {
+   "event": "E8",
+   "frame": 4176,
+   "time": 174,
+   "peakSec": 174.045,
+   "rmsDb": -12.9,
+   "lowDb": -13.4,
+   "diffDb": -36.6,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E9",
+   "frame": 5880,
+   "time": 245,
+   "peakSec": 245.165,
+   "rmsDb": -14,
+   "lowDb": -18.1,
+   "diffDb": -32.2,
+   "nearestSec": 244.955,
+   "offsetMs": -45
+  },
+  {
+   "event": "E10",
+   "frame": 6300,
+   "time": 262.5,
+   "peakSec": 262.465,
+   "rmsDb": -11.5,
+   "lowDb": -13.4,
+   "diffDb": -29,
+   "nearestSec": 262.395,
+   "offsetMs": -105
+  },
+  {
+   "event": "E11",
+   "frame": 7768,
+   "time": 323.666688,
+   "peakSec": 323.485,
+   "rmsDb": -12.8,
+   "lowDb": -14,
+   "diffDb": -33.4,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E12",
+   "frame": 7924,
+   "time": 330.166688,
+   "peakSec": 330.025,
+   "rmsDb": -10.7,
+   "lowDb": -10.9,
+   "diffDb": -29.6,
+   "nearestSec": 330.025,
+   "offsetMs": -141.688
+  },
+  {
+   "event": "E13",
+   "frame": 8106,
+   "time": 337.75,
+   "peakSec": 337.835,
+   "rmsDb": -15.7,
+   "lowDb": -16.1,
+   "diffDb": -47.4,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

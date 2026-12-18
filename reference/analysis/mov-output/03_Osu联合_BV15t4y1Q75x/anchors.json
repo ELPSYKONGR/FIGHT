@@ -1,0 +1,171 @@
+{
+ "interpretation": "105–111 秒连续的高音旋律下面有密集而干的短击，重音之间还有小颗粒声。切色可以对大拍，开肘可在拍间完成。混音无法分出每个碎块的响声。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 577,
+   "time": 19.253,
+   "peakSec": 19.335,
+   "rmsDb": -5.8,
+   "lowDb": -11,
+   "diffDb": -16.8,
+   "nearestSec": 19.335,
+   "offsetMs": 82
+  },
+  {
+   "event": "E2",
+   "frame": 1847,
+   "time": 61.628,
+   "peakSec": 61.765,
+   "rmsDb": -9.1,
+   "lowDb": -12.9,
+   "diffDb": -18.8,
+   "nearestSec": 61.765,
+   "offsetMs": 137
+  },
+  {
+   "event": "E3",
+   "frame": 3116,
+   "time": 103.971,
+   "peakSec": 103.865,
+   "rmsDb": -6.8,
+   "lowDb": -11.5,
+   "diffDb": -17.3,
+   "nearestSec": 104.025,
+   "offsetMs": 54
+  },
+  {
+   "event": "E4",
+   "frame": 3226,
+   "time": 107.641,
+   "peakSec": 107.815,
+   "rmsDb": -8.4,
+   "lowDb": -12.5,
+   "diffDb": -18.1,
+   "nearestSec": 107.485,
+   "offsetMs": -156
+  },
+  {
+   "event": "E5",
+   "frame": 3274,
+   "time": 109.242,
+   "peakSec": 109.155,
+   "rmsDb": -8,
+   "lowDb": -11.7,
+   "diffDb": -18.7,
+   "nearestSec": 109.295,
+   "offsetMs": 53
+  },
+  {
+   "event": "E6",
+   "frame": 3346,
+   "time": 111.645,
+   "peakSec": 111.485,
+   "rmsDb": -8.2,
+   "lowDb": -14.8,
+   "diffDb": -17.8,
+   "nearestSec": 111.485,
+   "offsetMs": -160
+  },
+  {
+   "event": "E7",
+   "frame": 5150,
+   "time": 171.838,
+   "peakSec": 171.815,
+   "rmsDb": -9.9,
+   "lowDb": -19.6,
+   "diffDb": -18.4,
+   "nearestSec": 171.815,
+   "offsetMs": -23
+  },
+  {
+   "event": "E8",
+   "frame": 5300,
+   "time": 176.843,
+   "peakSec": 176.945,
+   "rmsDb": -9.7,
+   "lowDb": -18.9,
+   "diffDb": -18.2,
+   "nearestSec": 176.945,
+   "offsetMs": 102
+  },
+  {
+   "event": "E9",
+   "frame": 6808,
+   "time": 227.16,
+   "peakSec": 227.165,
+   "rmsDb": -7.9,
+   "lowDb": -15.2,
+   "diffDb": -17.1,
+   "nearestSec": 227.165,
+   "offsetMs": 5
+  },
+  {
+   "event": "E10",
+   "frame": 9693,
+   "time": 323.423,
+   "peakSec": 323.385,
+   "rmsDb": -9,
+   "lowDb": -16.6,
+   "diffDb": -17.9,
+   "nearestSec": 323.385,
+   "offsetMs": -38
+  },
+  {
+   "event": "E11",
+   "frame": 10650,
+   "time": 355.355,
+   "peakSec": 355.405,
+   "rmsDb": -8.9,
+   "lowDb": -15.1,
+   "diffDb": -18.3,
+   "nearestSec": 355.405,
+   "offsetMs": 50
+  },
+  {
+   "event": "E12",
+   "frame": 10790,
+   "time": 360.026,
+   "peakSec": 360.205,
+   "rmsDb": -7.4,
+   "lowDb": -12.5,
+   "diffDb": -17.4,
+   "nearestSec": 360.035,
+   "offsetMs": 9
+  },
+  {
+   "event": "E13",
+   "frame": 12540,
+   "time": 418.418,
+   "peakSec": 418.395,
+   "rmsDb": -9.7,
+   "lowDb": -17.6,
+   "diffDb": -17.9,
+   "nearestSec": 418.395,
+   "offsetMs": -23
+  },
+  {
+   "event": "E14",
+   "frame": 12690,
+   "time": 423.423,
+   "peakSec": 423.405,
+   "rmsDb": -8.8,
+   "lowDb": -15.3,
+   "diffDb": -17.8,
+   "nearestSec": 423.405,
+   "offsetMs": -18
+  },
+  {
+   "event": "E15",
+   "frame": 12900,
+   "time": 430.43,
+   "peakSec": 430.405,
+   "rmsDb": -8.8,
+   "lowDb": -15.2,
+   "diffDb": -18.3,
+   "nearestSec": 430.405,
+   "offsetMs": -25
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

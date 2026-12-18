@@ -1,0 +1,24 @@
+{
+ "id": "VID-0014",
+ "title": "决斗联合",
+ "bv": "BV1Nf4y1e78k",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/28_【火柴人官方】决斗！火柴人们的联合战斗_(hosted by YeonAnims)_BV1Nf4y1e78k.mp4"
+ ],
+ "sha256": "b022a45d9da260e9b42be5d993e4f433487afa20bde69b1401ebd55a6dba5cbf",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 520.967,
+  "minDeltaUs": 33000,
+  "maxDeltaUs": 34000,
+  "medianDeltaUs": 33000,
+  "decoded": 15630,
+  "sameProxyAsPrevious": 497,
+  "positiveDelta": true
+ }
+}

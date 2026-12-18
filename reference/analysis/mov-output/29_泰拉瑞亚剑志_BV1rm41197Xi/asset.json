@@ -1,0 +1,24 @@
+{
+ "id": "VID-0029",
+ "title": "泰拉瑞亚剑志",
+ "bv": "BV1rm41197Xi",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/16_【火柴人】Terraria Sword's Will - Terraria stickman fan animation (hosted b_BV1rm41197Xi.mp4"
+ ],
+ "sha256": "1c8492258e9302ee4241d7cee67dd4160fe595d1a8d63ae5425ec1e85e203356",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 1113.96,
+  "minDeltaUs": 40000,
+  "maxDeltaUs": 40000,
+  "medianDeltaUs": 40000,
+  "decoded": 27850,
+  "sameProxyAsPrevious": 1033,
+  "positiveDelta": true
+ }
+}

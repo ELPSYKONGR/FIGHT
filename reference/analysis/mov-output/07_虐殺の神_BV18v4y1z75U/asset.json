@@ -1,0 +1,24 @@
+{
+ "id": "VID-0007",
+ "title": "虐殺の神",
+ "bv": "BV18v4y1z75U",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/【火柴人】虐殺の神です_BV18v4y1z75U.mp4"
+ ],
+ "sha256": "87a46fa0f4b9b7a327c7fc598acb7681a80a0d1b46c3220fd22f60f8734a74eb",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 55.458,
+  "minDeltaUs": 41000,
+  "maxDeltaUs": 42000,
+  "medianDeltaUs": 42000,
+  "decoded": 1332,
+  "sameProxyAsPrevious": 6,
+  "positiveDelta": true
+ }
+}

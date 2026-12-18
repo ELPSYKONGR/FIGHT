@@ -1,0 +1,24 @@
+{
+ "id": "VID-0009",
+ "title": "齐天大圣联合",
+ "bv": "BV1Bf4y157pa",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/01_【火柴人】齐天大圣联合︱The Great Sage Synced Collab (hosted by I_am_plant113 & Mi_BV1Bf4y157pa.mp4"
+ ],
+ "sha256": "2be33ce9df2ae1c0ff916aa97d1cadbb8ba75bfef28d02c4c2cf193935aa5fa6",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 174.975,
+  "minDeltaUs": 33000,
+  "maxDeltaUs": 34000,
+  "medianDeltaUs": 33000,
+  "decoded": 5245,
+  "sameProxyAsPrevious": 758,
+  "positiveDelta": true
+ }
+}

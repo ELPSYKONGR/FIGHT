@@ -1,0 +1,149 @@
+{
+ "interpretation": "401–408 秒重拍持续，有高频的划过声与较硬的点状敲响，音乐没有因白坐着而停止。把声音切分在几次起身尝试上，不用每声指认剑尖相碰。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 486,
+   "time": 16.2,
+   "peakSec": 16.395,
+   "rmsDb": -6.3,
+   "lowDb": -9.7,
+   "diffDb": -16.7,
+   "nearestSec": 16.135,
+   "offsetMs": -65
+  },
+  {
+   "event": "E2",
+   "frame": 1701,
+   "time": 56.7,
+   "peakSec": 56.825,
+   "rmsDb": -5.9,
+   "lowDb": -6.5,
+   "diffDb": -24,
+   "nearestSec": 56.605,
+   "offsetMs": -95
+  },
+  {
+   "event": "E3",
+   "frame": 3195,
+   "time": 106.5,
+   "peakSec": 106.685,
+   "rmsDb": -3,
+   "lowDb": -4.4,
+   "diffDb": -27,
+   "nearestSec": 106.685,
+   "offsetMs": 185
+  },
+  {
+   "event": "E4",
+   "frame": 3315,
+   "time": 110.5,
+   "peakSec": 110.435,
+   "rmsDb": -3.4,
+   "lowDb": -4,
+   "diffDb": -36.9,
+   "nearestSec": 110.435,
+   "offsetMs": -65
+  },
+  {
+   "event": "E5",
+   "frame": 5103,
+   "time": 170.1,
+   "peakSec": 170.115,
+   "rmsDb": -5.5,
+   "lowDb": -6.2,
+   "diffDb": -26.8,
+   "nearestSec": 170.115,
+   "offsetMs": 15
+  },
+  {
+   "event": "E6",
+   "frame": 8748,
+   "time": 291.6,
+   "peakSec": 291.405,
+   "rmsDb": -6.7,
+   "lowDb": -7.4,
+   "diffDb": -27,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E7",
+   "frame": 12029,
+   "time": 400.967,
+   "peakSec": 401.105,
+   "rmsDb": -6.5,
+   "lowDb": -9,
+   "diffDb": -21.3,
+   "nearestSec": 400.915,
+   "offsetMs": -52
+  },
+  {
+   "event": "E8",
+   "frame": 12270,
+   "time": 409,
+   "peakSec": 409.085,
+   "rmsDb": -7.9,
+   "lowDb": -8.2,
+   "diffDb": -27.9,
+   "nearestSec": 408.915,
+   "offsetMs": -85
+  },
+  {
+   "event": "E9",
+   "frame": 12375,
+   "time": 412.5,
+   "peakSec": 412.385,
+   "rmsDb": -5.1,
+   "lowDb": -5.5,
+   "diffDb": -27.1,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E10",
+   "frame": 12585,
+   "time": 419.5,
+   "peakSec": 419.435,
+   "rmsDb": -5,
+   "lowDb": -5.8,
+   "diffDb": -27.5,
+   "nearestSec": 419.435,
+   "offsetMs": -65
+  },
+  {
+   "event": "E11",
+   "frame": 12780,
+   "time": 426,
+   "peakSec": 426.135,
+   "rmsDb": -5.7,
+   "lowDb": -7.7,
+   "diffDb": -19.7,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E12",
+   "frame": 12915,
+   "time": 430.5,
+   "peakSec": 430.695,
+   "rmsDb": -5.7,
+   "lowDb": -5.8,
+   "diffDb": -30,
+   "nearestSec": 430.495,
+   "offsetMs": -5
+  },
+  {
+   "event": "E13",
+   "frame": 13245,
+   "time": 441.5,
+   "peakSec": 441.445,
+   "rmsDb": -3.6,
+   "lowDb": -4.1,
+   "diffDb": -26.7,
+   "nearestSec": 441.445,
+   "offsetMs": -55
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

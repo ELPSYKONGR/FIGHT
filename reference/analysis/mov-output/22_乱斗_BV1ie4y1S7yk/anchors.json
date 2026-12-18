@@ -1,0 +1,127 @@
+{
+ "interpretation": "121–127 秒快节拍电子声里穿插成簇的低重响和更尖的扫动声。一层声音延续节奏，另一层强调第一次向两侧同时展开，不给每只手配同等重拍。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 821,
+   "time": 34.208313,
+   "peakSec": 34.335,
+   "rmsDb": -10.7,
+   "lowDb": -13.1,
+   "diffDb": -26,
+   "nearestSec": 34.335,
+   "offsetMs": 126.687
+  },
+  {
+   "event": "E2",
+   "frame": 1335,
+   "time": 55.625,
+   "peakSec": 55.495,
+   "rmsDb": -11.6,
+   "lowDb": -15.6,
+   "diffDb": -24.2,
+   "nearestSec": 55.495,
+   "offsetMs": -130
+  },
+  {
+   "event": "E3",
+   "frame": 1607,
+   "time": 66.958313,
+   "peakSec": 66.825,
+   "rmsDb": -6.3,
+   "lowDb": -7.8,
+   "diffDb": -22.2,
+   "nearestSec": 67.075,
+   "offsetMs": 116.687
+  },
+  {
+   "event": "E4",
+   "frame": 2820,
+   "time": 117.5,
+   "peakSec": 117.405,
+   "rmsDb": -13.1,
+   "lowDb": -15.1,
+   "diffDb": -30,
+   "nearestSec": 117.685,
+   "offsetMs": 185
+  },
+  {
+   "event": "E5",
+   "frame": 2948,
+   "time": 122.833313,
+   "peakSec": 122.675,
+   "rmsDb": -9.2,
+   "lowDb": -10.5,
+   "diffDb": -27.3,
+   "nearestSec": 122.675,
+   "offsetMs": -158.313
+  },
+  {
+   "event": "E6",
+   "frame": 3108,
+   "time": 129.5,
+   "peakSec": 129.365,
+   "rmsDb": -8.4,
+   "lowDb": -9.2,
+   "diffDb": -26.7,
+   "nearestSec": 129.455,
+   "offsetMs": -45
+  },
+  {
+   "event": "E7",
+   "frame": 3220,
+   "time": 134.166688,
+   "peakSec": 133.985,
+   "rmsDb": -10.6,
+   "lowDb": -11.4,
+   "diffDb": -28,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E8",
+   "frame": 4560,
+   "time": 190,
+   "peakSec": 189.955,
+   "rmsDb": -10.8,
+   "lowDb": -13.3,
+   "diffDb": -24.4,
+   "nearestSec": 189.955,
+   "offsetMs": -45
+  },
+  {
+   "event": "E9",
+   "frame": 6020,
+   "time": 250.833313,
+   "peakSec": 250.655,
+   "rmsDb": -7.4,
+   "lowDb": -7.5,
+   "diffDb": -28.3,
+   "nearestSec": 251.005,
+   "offsetMs": 171.687
+  },
+  {
+   "event": "E10",
+   "frame": 9599,
+   "time": 399.958313,
+   "peakSec": 399.945,
+   "rmsDb": -11,
+   "lowDb": -11.3,
+   "diffDb": -23.1,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E11",
+   "frame": 9755,
+   "time": 406.458313,
+   "peakSec": 406.595,
+   "rmsDb": -12.3,
+   "lowDb": -13.9,
+   "diffDb": -23,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

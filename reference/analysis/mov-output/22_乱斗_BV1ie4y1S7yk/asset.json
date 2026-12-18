@@ -1,0 +1,24 @@
+{
+ "id": "VID-0022",
+ "title": "乱斗",
+ "bv": "BV1ie4y1S7yk",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/27_【火柴人】这场华丽的乱斗，谁才能笑到最后？ (hosted by Wedy)_BV1ie4y1S7yk.mp4"
+ ],
+ "sha256": "c891860a811e3d425be79deefe59c3d77919b7bbd42aa6ab73a490f1ee642d75",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 479.958313,
+  "minDeltaUs": 41625,
+  "maxDeltaUs": 41688,
+  "medianDeltaUs": 41687,
+  "decoded": 11520,
+  "sameProxyAsPrevious": 316,
+  "positiveDelta": true
+ }
+}

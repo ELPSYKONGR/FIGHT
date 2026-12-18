@@ -1,0 +1,116 @@
+{
+ "interpretation": "31–37 秒连续低频轰响中有一段短促的人声与节拍露出，随后又被密集扫声盖住。车和亮弧之间可用声音疏密分组，不能逐个重响都写成相碰。",
+ "auto": [
+  {
+   "event": "E1",
+   "frame": 72,
+   "time": 3,
+   "peakSec": 2.955,
+   "rmsDb": -13.7,
+   "lowDb": -15.1,
+   "diffDb": -41.4,
+   "nearestSec": 2.835,
+   "offsetMs": -165
+  },
+  {
+   "event": "E2",
+   "frame": 168,
+   "time": 7,
+   "peakSec": 7.045,
+   "rmsDb": -9.6,
+   "lowDb": -14.2,
+   "diffDb": -16.3,
+   "nearestSec": 6.965,
+   "offsetMs": -35
+  },
+  {
+   "event": "E3",
+   "frame": 288,
+   "time": 12,
+   "peakSec": 12.005,
+   "rmsDb": -9.5,
+   "lowDb": -13.2,
+   "diffDb": -22.8,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E4",
+   "frame": 725,
+   "time": 30.208,
+   "peakSec": 30.215,
+   "rmsDb": -6.7,
+   "lowDb": -7,
+   "diffDb": -35.5,
+   "nearestSec": null,
+   "offsetMs": null
+  },
+  {
+   "event": "E5",
+   "frame": 755,
+   "time": 31.458,
+   "peakSec": 31.645,
+   "rmsDb": -6.5,
+   "lowDb": -6.9,
+   "diffDb": -31.1,
+   "nearestSec": 31.525,
+   "offsetMs": 67
+  },
+  {
+   "event": "E6",
+   "frame": 865,
+   "time": 36.042,
+   "peakSec": 36.195,
+   "rmsDb": -7.1,
+   "lowDb": -8.1,
+   "diffDb": -32.5,
+   "nearestSec": 36.015,
+   "offsetMs": -27
+  },
+  {
+   "event": "E7",
+   "frame": 1032,
+   "time": 43,
+   "peakSec": 43.175,
+   "rmsDb": -8.8,
+   "lowDb": -11,
+   "diffDb": -19,
+   "nearestSec": 43.005,
+   "offsetMs": 5
+  },
+  {
+   "event": "E8",
+   "frame": 1360,
+   "time": 56.667,
+   "peakSec": 56.735,
+   "rmsDb": -13.5,
+   "lowDb": -16.6,
+   "diffDb": -30.2,
+   "nearestSec": 56.735,
+   "offsetMs": 68
+  },
+  {
+   "event": "E9",
+   "frame": 1560,
+   "time": 65,
+   "peakSec": 64.855,
+   "rmsDb": -17.5,
+   "lowDb": -37.6,
+   "diffDb": -24.6,
+   "nearestSec": 64.955,
+   "offsetMs": -45
+  },
+  {
+   "event": "E10",
+   "frame": 1602,
+   "time": 66.75,
+   "peakSec": 66.945,
+   "rmsDb": -29.5,
+   "lowDb": -56.5,
+   "diffDb": -31,
+   "nearestSec": null,
+   "offsetMs": null
+  }
+ ],
+ "limit": "机器候选，偏移正值为声音较晚。近峰不足以判定因果。"
+}

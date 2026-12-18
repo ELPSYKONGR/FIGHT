@@ -1,0 +1,25 @@
+{
+ "id": "VID-0019",
+ "title": "武器大师4",
+ "bv": "BV1Y54y1V7j6",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/22_【火柴人】武器大师4︱Weapon Master 4 (by YeonAnims)_BV1Y54y1V7j6.mp4",
+  "reference/mov/B站火柴人HyunsDojo/【火柴人】武器大师4︱Weapon Master 4 (by YeonAnims)_BV1Y54y1V7j6.mp4"
+ ],
+ "sha256": "348853f74d5f11035e20c26408e54a848c4e74a70273282f71e96acf59821dba",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 69.97,
+  "minDeltaUs": 33000,
+  "maxDeltaUs": 34000,
+  "medianDeltaUs": 33000,
+  "decoded": 2098,
+  "sameProxyAsPrevious": 311,
+  "positiveDelta": true
+ }
+}

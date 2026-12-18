@@ -1,0 +1,24 @@
+{
+ "id": "VID-0016",
+ "title": "Jojo联合",
+ "bv": "BV1Ui4y117k7",
+ "files": [
+  "reference/mov/B站火柴人HyunsDojo/25_【火柴人】火柴人Jojo！欧拉欧拉欧拉！︱The Jojo Project! (by IAmTheOcelot)_BV1Ui4y117k7.mp4"
+ ],
+ "sha256": "8bcd04977630ae0dd73da4344493f851c64fa02739eaad411239b6f2ae2569a4",
+ "analyst": "Codex",
+ "batch": "HyunsDojo 2026-12-18",
+ "permission": "本地研究，外部再分发授权未知",
+ "standard": "分析规则 1.0",
+ "tool": "FFmpeg 8.1.1 · showinfo, copyts, fps_mode passthrough, area 192x108 YUV420P, mono s16le 16000",
+ "timing": {
+  "firstPTS": 0,
+  "lastPTS": 263.52,
+  "minDeltaUs": 40000,
+  "maxDeltaUs": 40000,
+  "medianDeltaUs": 40000,
+  "decoded": 6589,
+  "sameProxyAsPrevious": 726,
+  "positiveDelta": true
+ }
+}
