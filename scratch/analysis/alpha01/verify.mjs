@@ -4,7 +4,7 @@ import {createHash} from 'node:crypto'
 import {pathToFileURL} from 'node:url'
 import path from 'node:path'
 import {chromium} from 'playwright'
-const out='reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742'
+const out='reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742'
 const read=p=>fs.readFileSync(out+'/'+p,'utf8')
 const {segments,actions}=JSON.parse(read('motion_segments.json'))
 const m=JSON.parse(read('metadata.json'))

@@ -47,7 +47,7 @@ assert(Math.abs(err-fr.bone_error)<.001)
 n++
 }}
 assert.equal(rig.cases.length,12)
-const workbook='reference/analysis/output/视频分析索引.xlsx'
+const workbook='reference/analysis/mov-output/视频分析索引.xlsx'
 const sheets=(await SpreadsheetFile.importXlsx(await FileBlob.load(workbook))).worksheets
 const rows=sheets.getItem('视频索引').getRange('A5:P5').values[0]
 assert.equal(rows[0],m.id);assert.equal(rows[1],m.video_name);assert.equal(rows[2],m.source_relative);assert.equal(rows[3],'解析完成');assert.equal(rows[4]+'/',out);assert.equal(rows[15],m.sha256)

@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import {execFileSync} from 'node:child_process'
 import {createHash} from 'node:crypto'
-export const dir='scratch/analysis/alpha01/',out='reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742/'
+export const dir='scratch/analysis/alpha01/',out='reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742/'
 export const read=name=>JSON.parse(fs.readFileSync(out+name))
 export const dump=(name,obj)=>fs.writeFileSync(out+name,typeof obj==='string'?obj:JSON.stringify(obj,null,1)+'\n')
 export const hash=file=>createHash('sha256').update(fs.readFileSync(file)).digest('hex')

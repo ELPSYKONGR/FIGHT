@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 import xlsxwriter
 root=Path(r'D:\codex\newfresh')
-out=root/'reference/analysis/output'
+out=root/'reference/analysis/mov-output'
 run=out/'01_阿尔法vs伞_BV1JZ4y1G742'
 meta=json.loads((run/'metadata.json').read_text(encoding='utf-8'))
 video=next(s for s in meta['probe']['streams'] if s['codec_type']=='video')
@@ -25,7 +25,7 @@ ws.merge_range('A1:L1','FlashManFight 视频分析索引 1.0',title); ws.set_row
 ws.merge_range('A2:L2','维护目录：reference/mov/B站火柴人HyunsDojo。相对地址以仓库根目录为基准。',subtitle); ws.set_row(1,22)
 headers=['视频ID','视频名称','相对地址','分析状态','分析输出目录','时长（秒）','帧率','分辨率','视频编码','音频','分析日期','备注']
 ws.write_row('A4',headers,header); ws.set_row(3,34)
-row=['VID-0001',meta['video_name'],meta['source_relative'],'已分析','reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742',float(fmt['duration']),video.get('avg_frame_rate') or video.get('r_frame_rate'),f"{video['width']}×{video['height']}",video['codec_name'],f"有音频 / {audio['codec_name']}" if audio else '无音频','2026-12-17','首个视频，完成媒体事实、全帧指标、概览图和逐帧导出']
+row=['VID-0001',meta['video_name'],meta['source_relative'],'已分析','reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742',float(fmt['duration']),video.get('avg_frame_rate') or video.get('r_frame_rate'),f"{video['width']}×{video['height']}",video['codec_name'],f"有音频 / {audio['codec_name']}" if audio else '无音频','2026-12-17','首个视频，完成媒体事实、全帧指标、概览图和逐帧导出']
 for c,v in enumerate(row): ws.write(4,c,v,number if c==5 else body)
 ws.set_row(4,44); ws.autofilter('A4:L5'); ws.freeze_panes(4,0)
 for col,width in {'A':14,'B':42,'C':58,'D':12,'E':48,'F':12,'G':18,'H':18,'I':18,'J':18,'K':14,'L':42}.items(): ws.set_column(f'{col}:{col}',width)
@@ -40,7 +40,7 @@ rs.autofilter('A4:I9'); rs.freeze_panes(4,0)
 for col,width in {'A':14,'B':12,'C':18,'D':34,'E':58,'F':14,'G':14,'H':14,'I':38}.items(): rs.set_column(f'{col}:{col}',width)
 g=wb.add_worksheet('字段说明'); g.hide_gridlines(2); g.set_tab_color(gray); g.merge_range('A1:D1','字段说明',title); g.set_row(0,26)
 g.write_row('A3',['字段','含义','填写规则','示例'],guide_header); g.set_row(2,30)
-fields=[['视频ID','视频的稳定索引','新增视频递增编号','VID-0001'],['相对地址','相对于仓库根目录的素材位置','使用正斜杠，保留原始文件名','reference/mov/...'],['分析输出目录','该视频的结果目录','放在 reference/analysis/output 下','reference/analysis/output/01_...'],['证据等级','分析结果的事实或推断层级','L0 媒体事实，L1 画面，L2 轨迹，L3 语义，L4 作者解释','L0/L1'],['分析状态','分析是否完成或需要人工复核','已完成、待人工、失败','待人工'],['备注','限制、下一步或来源说明','记录可复核的信息','身份遮挡需人工确认']]
+fields=[['视频ID','视频的稳定索引','新增视频递增编号','VID-0001'],['相对地址','相对于仓库根目录的素材位置','使用正斜杠，保留原始文件名','reference/mov/...'],['分析输出目录','该视频的结果目录','放在 reference/analysis/mov-output 下','reference/analysis/mov-output/01_...'],['证据等级','分析结果的事实或推断层级','L0 媒体事实，L1 画面，L2 轨迹，L3 语义，L4 作者解释','L0/L1'],['分析状态','分析是否完成或需要人工复核','已完成、待人工、失败','待人工'],['备注','限制、下一步或来源说明','记录可复核的信息','身份遮挡需人工确认']]
 for r,vals in enumerate(fields,3): g.write_row(r,0,vals,body); g.set_row(r,30)
 for col,width in {'A':18,'B':34,'C':42,'D':32}.items(): g.set_column(f'{col}:{col}',width)
 wb.close()

@@ -1,14 +1,19 @@
-# FlashManFight 视频分析 1.0
+# FlashManFight 参考资料分析 1.0
 
-本目录保存可复用的视频分析规则、流程和工具环境说明。临时测量与试筛选放在 `scratch/analysis/`，本批分析结果保存到 [output](output/)。原始视频、原始音频和已经确认的人工标注不在分析脚本中覆盖。
+| 参考来源 | 分析成果 | 主要学习内容 |
+|---|---|---|
+| [原始视频](../mov/) | [mov-output](mov-output/) | 画面与声音证据、动作时序、交互、重建与复核 |
+| [文字参考](../text-discription/) | [text-output](text-output/README.md) | 措辞、动作意图、剧本和改写，区分原意、推断与创作选择 |
+
+两类参考共用 [learn.md](learn.md)、动作规律和剧本笔记。原始材料和已确认的人工标注保持原样。临时测量与试筛选放在 `scratch/analysis/`。
 
 ## 视频分析记录
 
 - [从原片到原创视频](learn.md#从原片到原创视频) · [代码控制与提示词控制](learn.md#同一个动作怎样走两条路径)。分析新素材前先读 `learn.md`，完成后按证据修订。
 - [剧本与交互创作笔记](剧本与交互.md) · [交付前查漏](视频分析流程大纲-1.0.md#交付前查漏) · [下一部片怎样选](视频分析流程大纲-1.0.md#下一部片怎样选)
-- [视频分析索引](output/视频分析索引.xlsx) 按视频 ID 维护原片、结果目录、时间分段、单人动作和复核记录。原片和结果目录相对仓库根目录。
-- VID-0001 阿尔法 vs 伞 · [动作描述与提示词](output/01_阿尔法vs伞_BV1JZ4y1G742/动作描述与提示词.md) · [全片解析](output/01_阿尔法vs伞_BV1JZ4y1G742/analysis_summary.md) · [重建与声音对照](output/01_阿尔法vs伞_BV1JZ4y1G742/review.html) · [原画逐帧查看](output/01_阿尔法vs伞_BV1JZ4y1G742/index.html) · [标准骨架试算](output/01_阿尔法vs伞_BV1JZ4y1G742/rig_comparison.png)
-  - [剧本与交互拆解](output/01_阿尔法vs伞_BV1JZ4y1G742/剧本与交互拆解.md) · [循环看反扑](output/01_阿尔法vs伞_BV1JZ4y1G742/review.html#story=2) · [循环看相持](output/01_阿尔法vs伞_BV1JZ4y1G742/review.html#story=3) · [原创习作](output/01_阿尔法vs伞_BV1JZ4y1G742/剧本与交互拆解.md#最后一响)
+- [视频分析索引](mov-output/视频分析索引.xlsx) 按视频 ID 维护原片、结果目录、时间分段、单人动作和复核记录。原片和结果目录相对仓库根目录。
+- VID-0001 阿尔法 vs 伞 · [动作描述与提示词](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/动作描述与提示词.md) · [全片解析](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/analysis_summary.md) · [重建与声音对照](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/review.html) · [原画逐帧查看](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/index.html) · [标准骨架试算](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/rig_comparison.png)
+  - [剧本与交互拆解](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/剧本与交互拆解.md) · [循环看反扑](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/review.html#story=2) · [循环看相持](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/review.html#story=3) · [原创习作](mov-output/01_阿尔法vs伞_BV1JZ4y1G742/剧本与交互拆解.md#最后一响)
 
 ## 文档入口
 

@@ -1,5 +1,5 @@
 import fs from 'node:fs'
-const out='reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742'
+const out='reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742'
 const {segments}=JSON.parse(fs.readFileSync(out+'/motion_segments.json'))
 const m=JSON.parse(fs.readFileSync(out+'/metadata.json'))
 const t=m.video_pts_ticks.map(x=>x/16000).concat(+m.probe.streams[0].duration)

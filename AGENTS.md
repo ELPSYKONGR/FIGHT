@@ -58,6 +58,10 @@
 
 ---
 
+### 文字参考学习
+
+分析参考资料或开展创作前，先读 [learn.md](reference/analysis/learn.md)，检查 [文字参考目录](reference/text-discription/) 有无新增或修订的原文。保留原文，按[文字学习流程](reference/analysis/text-output/README.md)更新单篇笔记与索引。区分原文明说、解读、创作补充和实测结果。把理解变化、反例和待验证问题同步到学习记录及相关专题。
+
 ### 视频分析
 
 分析视频前先读 [learn.md](reference/analysis/learn.md)。每次新增或修订分析时，在对应视频的结果目录维护 `动作描述与提示词.md`，同步将新证据、反例与待验证问题记入学习记录。区分原片观察、创作选择与实际生成结果。

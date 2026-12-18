@@ -1,7 +1,7 @@
 import {Workbook,SpreadsheetFile,FileBlob} from '@oai/artifact-tool'
 import fs from 'node:fs'
-const out='reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742'
-const dest='reference/analysis/output/视频分析索引.xlsx'
+const out='reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742'
+const dest='reference/analysis/mov-output/视频分析索引.xlsx'
 const dir='scratch/analysis/alpha01/'
 const m=JSON.parse(fs.readFileSync(out+'/metadata.json'))
 const {segments,actions}=JSON.parse(fs.readFileSync(out+'/motion_segments.json'))

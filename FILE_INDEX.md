@@ -10,7 +10,7 @@
 | 产品范围与规则 | `立项/` | 记录需求、规则、验收和审定状态。单次观察不能直接改变规则 |
 | 架构与设计 | `docs/` | 架构说明分层和调用，设计定稿保存可复用参数，研究报告注明建议与证据边界 |
 | 实现与验证 | `src/`、`tests/`、`scripts/`、`config/`、`tools/` | 模块 README 只写职责、接口、依赖与操作方式 |
-| 共享素材与正式分析 | `reference/` | 视频、FBX 用 Git LFS。分析方法放 `analysis/`，成果按视频归档到 `analysis/output/`，索引使用仓库相对路径 |
+| 共享素材与正式分析 | `reference/` | 视频、FBX 用 Git LFS。视频成果放 `analysis/mov-output/`，文字原文放 `text-discription/`，文字学习成果放 `analysis/text-output/` |
 | 工作资料与归档 | `scratch/<主题>/` | 默认由 Git 忽略。指定的归档原片、历史记录和分析脚本随仓库保存。缓存、日志和临时导出保留在本机 |
 | 便携运行环境 | `.runtime/` | 工具、依赖与缓存由工程脚本维护 |
 
@@ -26,7 +26,8 @@
 | 核心状态、编排与投影 | [核心层](src/core/README.md) · [ECS](src/core/ECS/README.md) · [双人编排](src/core/Duel/README.md) · [3D 重定向](src/core/Motion3D/README.md) |
 | 数据与画面 | [数据层](src/data/README.md) · [桌面宿主](src/desktop/README.md) · [公共绘制](src/desktop/drawing/README.md) · [独立场景](src/desktop/experiments/README.md) |
 | 启动、检查与协作 | [便携工具链](scripts/README.md) · [核心测试](tests/core/README.md) · [提交说明模板](.github/pull_request_template.md) |
-| 参考视频分析 | [规则、流程与成果目录](reference/analysis/README.md) · [动作描述与跨片学习](reference/analysis/learn.md) · [剧本与交互](reference/analysis/剧本与交互.md) · [视频分析索引](reference/analysis/output/视频分析索引.xlsx) |
+| 参考视频分析 | [规则、流程与成果目录](reference/analysis/README.md) · [动作描述与跨片学习](reference/analysis/learn.md) · [剧本与交互](reference/analysis/剧本与交互.md) · [视频分析索引](reference/analysis/mov-output/视频分析索引.xlsx) |
+| 文字参考学习 | [原文](reference/text-discription/) · [单篇笔记与索引](reference/analysis/text-output/README.md) · [文字与画面对照](reference/analysis/learn.md#怎样结合文字与画面) |
 | 编排与编辑工作流 | [动作编排与导演工作台研究报告](docs/FlashManFight-动作编排与导演工作台研究报告.md) |
 | 产品设计与证据 | [立项资料](立项/README.md) · [主题规则](立项/rules/README.md) · [可执行规则包](立项/AIrules/README.md) |
 
@@ -40,7 +41,7 @@
 | `config/` | [config/README.md](config/README.md) | 便携工具锁与仓库级通用配置 |
 | `docs/` | [docs/README.md](docs/README.md) | 框架总览、ADR、类与函数调用链、角色/武器定稿 |
 | `立项/` | [立项/README.md](立项/README.md) | 立项书、需求汇编、AIrules 与主题规则草案 |
-| `reference/` | [视频分析](reference/analysis/README.md) | 共享视频、FBX、分析方法与成果 |
+| `reference/` | [参考资料分析](reference/analysis/README.md) | 共享视频、文字、FBX、分析方法与成果 |
 | `tools/` | [动作工作台](tools/motion3d-workbench/README.md) | 独立工具及其使用说明 |
 
 ## 工程入口与职责

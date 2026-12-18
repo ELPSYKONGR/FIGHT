@@ -1,5 +1,5 @@
 import fs from 'node:fs'
-export const out='reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742'
+export const out='reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742'
 export const meta=JSON.parse(fs.readFileSync(out+'/metadata.json'))
 const save=(file,x)=>fs.writeFileSync(out+'/'+file,typeof x==='string'?x:JSON.stringify(x,null,2)+'\n')
 const t=meta.video_pts_ticks.map(x=>x/16000).concat(+meta.probe.streams[0].duration)

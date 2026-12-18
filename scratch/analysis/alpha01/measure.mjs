@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import path from 'node:path';
-const out='reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742';
+const out='reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742';
 const data=JSON.parse(fs.readFileSync(out+'/metadata.json'));
 const src=data.source_relative;
 const ffmpeg='.runtime/tools/ffmpeg/'+JSON.parse(fs.readFileSync('config/toolchain-lock.json','utf8').replace(/^\uFEFF/,'')).ffmpeg.entry;

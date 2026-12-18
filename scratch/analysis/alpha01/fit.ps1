@@ -1,5 +1,5 @@
 $ErrorActionPreference = 'Stop'
-$dest = 'reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742'
+$dest = 'reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742'
 $assembly = [Reflection.Assembly]::LoadFrom((Resolve-Path 'src/core/bin/Debug/net10.0/FlashManFight.Core.dll'))
 $ctor = $assembly.GetType('FlashManFight.Core.Solo.SparkyTrack+Mark').GetConstructors()[0]
 $solve = $assembly.GetType('FlashManFight.Core.Solo.SparkyStudy').GetMethod('solve',[Reflection.BindingFlags]'Static, NonPublic')

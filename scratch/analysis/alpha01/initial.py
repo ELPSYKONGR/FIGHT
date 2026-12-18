@@ -1,7 +1,7 @@
 import csv, json, math, subprocess, sys, wave
 from pathlib import Path
 root=Path(r"D:\codex\newfresh")
-out=root/'reference/analysis/output/01_阿尔法vs伞_BV1JZ4y1G742'
+out=root/'reference/analysis/mov-output/01_阿尔法vs伞_BV1JZ4y1G742'
 source=root/'reference/mov/B站火柴人HyunsDojo/【火柴人】阿尔法vs伞_BV1JZ4y1G742.mp4'
 lock=json.loads((root/'config/toolchain-lock.json').read_text(encoding='utf-8-sig'))
 ffmpeg=root/'.runtime/tools/ffmpeg'/lock['ffmpeg']['entry']
