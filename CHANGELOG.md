@@ -1,5 +1,15 @@
 # FlashManFight 改动记录
 
+> **已知校验基线**：`立项/AIrules/validate_rules.py` 当前固定输出 31 条跨主题规则引用与待起草回退模板 `WARN`（属立项规则包既定基线，非新增异常）；以下条目仅记录新增变动与非基线结果。
+
+## 2026-12-18 需求总结 1.1、审美宪章、规则卡与首轮实验收口
+
+- 新增[项目需求总结 1.1](docs/项目需求总结-1.1.md)，明确“仓库规则卡与可执行资产优先”、三层架构（节拍事件层 → 2D/3D 姿态层 → 渲染换皮层）、“两主力 + 一实验线”、三层评判边界、视频与游戏手感张力及产出止损铁律。
+- 在 `reference/analysis/` 新增[审美宪章](reference/analysis/审美宪章.md)、[规则卡模板与失败案例库](reference/analysis/规则卡模板.md)和[首轮实验与回归考题](reference/analysis/首轮实验与回归考题.md)（从 `6bf6824` 抽回近/远间距对照实验与六视角核对表，并补入盲传话测试、2 秒持械换皮准入测试与 5 道固定回归考题）。
+- 同步修订 `分析规则-1.0.md`（补取消窗、顿帧、观众/玩家视角差异）、`视频分析流程大纲-1.0.md`（补去源检查、跨体型/次级运动检查与产出止损铁律）、`learn.md`、`text-output/README.md`、`AGENTS.md`、`docs/README.md` 与 `FILE_INDEX.md`。
+- 修正拼写目录 `reference/text-discription/` → `reference/text-description/`，同步清理全部引用。
+- 验证：12 份触及文档相对链接 0 断链、`text-discription` 残留 0 处；`.\scripts\fight.cmd test` 返回 0，构建 0 警告 0 错误，`CORE_SMOKE_OK`、`check_docs.py`（0 错误 0 警告）、格式检查、`DESKTOP_SMOKE_OK` 及两套 Flow 场景全部通过（规则包维持既定 31 条基线提示）。
+
 ## 2026-12-18 文字参考与视频成果分目录
 
 - 新增[文字学习入口](reference/analysis/text-output/README.md)，将原文、单篇拆解和共同学习记录分开。视频成果目录改为 `mov-output/`，同步文档链接、索引和分析脚本。历史生成日志保留当时的命令。

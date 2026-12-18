@@ -60,11 +60,11 @@
 
 ### 文字参考学习
 
-分析参考资料或开展创作前，先读 [learn.md](reference/analysis/learn.md)，检查 [文字参考目录](reference/text-discription/) 有无新增或修订的原文。保留原文，按[文字学习流程](reference/analysis/text-output/README.md)更新单篇笔记与索引。区分原文明说、解读、创作补充和实测结果。把理解变化、反例和待验证问题同步到学习记录及相关专题。
+分析参考资料或开展创作前，先读 [learn.md](reference/analysis/learn.md) 与 [审美宪章](reference/analysis/审美宪章.md)，检查 [文字参考目录](reference/text-description/) 有无新增或修订的原文。保留原文，按[文字学习流程](reference/analysis/text-output/README.md)更新单篇笔记与索引。区分原文明说、解读、创作补充和实测结果。把理解变化、反例和待验证问题同步到学习记录、[规则卡模板](reference/analysis/规则卡模板.md)及相关专题。
 
 ### 视频分析
 
-分析视频前先读 [learn.md](reference/analysis/learn.md)。每次新增或修订分析时，在对应视频的结果目录维护 `动作描述与提示词.md`，同步将新证据、反例与待验证问题记入学习记录。区分原片观察、创作选择与实际生成结果。
+分析视频前先读 [learn.md](reference/analysis/learn.md) 与 [审美宪章](reference/analysis/审美宪章.md)。遵守[产出止损铁律](docs/项目需求总结-1.1.md#3-产出止损铁律防止只分析不产出)：每片只围绕 1–2 个创作问题拆解，每次分析以可运行产出收尾，连续两次无产出即暂停拆新素材；原创成片交付前完成去源检查。每次新增或修订分析时，在对应视频的结果目录维护 `动作描述与提示词.md`，同步将新证据、反例与待验证问题记入学习记录与规则卡。区分原片观察、创作选择与实际生成结果。
 
 按[身体与武器分表](reference/analysis/learn.md#身体和武器分开积累)记录身体通用动作和持械共性。每种武器独立维护对身体的影响与自身动作，分别说明代码控制、提示词控制及核验方法。
 
