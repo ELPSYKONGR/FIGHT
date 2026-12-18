@@ -22,13 +22,15 @@
 
 | 要查的问题 | 目录说明 |
 |---|---|
-| 总体目标、路线与验收 | [项目需求总结 1.1](docs/项目需求总结-1.1.md) · [审美宪章](reference/analysis/审美宪章.md) · [规则卡模板](reference/analysis/规则卡模板.md) · [首轮实验与回归考题](reference/analysis/首轮实验与回归考题.md) |
+| 需求与路线 | [视频版需求 1.2（主线）](docs/视频版需求-1.2.md) · [游戏版需求 1.2（储备）](docs/游戏版需求-1.2.md) · [独立路线图 1.2](docs/路线图-1.2.md) |
+| 创作与验证 | [审美宪章](reference/analysis/审美宪章.md) · [规则卡模板](reference/analysis/规则卡模板.md) · [首轮实验与回归考题](reference/analysis/首轮实验与回归考题.md) |
 | 分层、依赖与关键调用 | [架构总览](docs/ARCHITECTURE.md) · [类与函数](docs/当前架构-类与函数.md) · [工程经验](LESSONS.md) |
 | 核心状态、编排与投影 | [核心层](src/core/README.md) · [ECS](src/core/ECS/README.md) · [双人编排](src/core/Duel/README.md) · [3D 重定向](src/core/Motion3D/README.md) |
 | 数据与画面 | [数据层](src/data/README.md) · [桌面宿主](src/desktop/README.md) · [公共绘制](src/desktop/drawing/README.md) · [独立场景](src/desktop/experiments/README.md) |
 | 启动、检查与协作 | [便携工具链](scripts/README.md) · [核心测试](tests/core/README.md) · [提交说明模板](.github/pull_request_template.md) |
 | 参考视频分析 | [规则、流程与成果目录](reference/analysis/README.md) · [动作描述与跨片学习](reference/analysis/learn.md) · [剧本与交互](reference/analysis/剧本与交互.md) · [视频分析索引](reference/analysis/mov-output/视频分析索引.xlsx) |
-| 文字参考学习 | [原文](reference/text-description/) · [单篇笔记与索引](reference/analysis/text-output/README.md) · [文字与画面对照](reference/analysis/learn.md#怎样结合文字与画面) |
+| 文字参考学习 | [原文](reference/text-description/)（本地武侠资料入口为其下的 `github/README.md`，快照不随 Git 分发） · [文字分析索引](reference/analysis/text-output/文字分析索引.xlsx) · [守线对照](reference/analysis/text-output/守线-接触与落空.md) · [单篇笔记](reference/analysis/text-output/README.md) · [文字与画面对照](reference/analysis/learn.md#怎样结合文字与画面) |
+| 四库交手研究 | [四库结论与实验](reference/analysis/text-output/四库交手研究.md) · [逐文件解析](reference/analysis/text-output/逐文件解析.tsv) · [八份明细说明](reference/analysis/text-output/四库交手研究.md#明细与复核方法) · [棍棒](reference/analysis/动作规律/棍棒.md) · [锤](reference/analysis/动作规律/锤.md) · [鞭](reference/analysis/动作规律/鞭.md) |
 | 编排与编辑工作流 | [动作编排与导演工作台研究报告](docs/FlashManFight-动作编排与导演工作台研究报告.md) |
 | 产品设计与证据 | [立项资料](立项/README.md) · [主题规则](立项/rules/README.md) · [可执行规则包](立项/AIrules/README.md) |
 
